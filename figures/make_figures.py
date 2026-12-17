@@ -639,7 +639,7 @@ def fig6_dial(out: Path):
         arrowprops=dict(arrowstyle="-|>", lw=0.65, color=BLUE, mutation_scale=6),
     )
 
-    ax.set_xlabel("Answers decided by cited evidence alone (%)")
+    ax.set_xlabel("Tier A share: answers decided by the evidence route alone (%)", fontsize=6.7)
     ax.set_ylabel("Accuracy (%)")
     ax.set_xlim(76, 100)
     ax.set_ylim(70, 90)
