@@ -1,0 +1,7 @@
+img_id,crop_id,target_box_index,covering_box_index,label,covering_class,answer,covered_share,seed
+002318,002318_1,1,0,ore carrier,bulk cargo carrier,bulk cargo carrier,1.0,0
+002345,002345_1,1,0,ore carrier,bulk cargo carrier,bulk cargo carrier,1.0,0
+002498,002498_1,1,0,fishing boat,ore carrier,ore carrier,1.0,0
+002499,002499_1,1,0,fishing boat,ore carrier,ore carrier,1.0,0
+002500,002500_1,1,0,fishing boat,ore carrier,ore carrier,1.0,0
+002577,002577_0,0,1,fishing boat,bulk cargo carrier,bulk cargo carrier,1.0,0

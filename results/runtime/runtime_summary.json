@@ -1,0 +1,75 @@
+{
+ "info": {
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "gpu_memory_gb": 11.99951171875,
+  "torch": "2.5.1+cu121",
+  "transformers": "5.8.0",
+  "python": "3.11.13",
+  "model": "Qwen/Qwen3-VL-2B-Instruct",
+  "four_bit": false,
+  "dino": "facebook/dinov2-giant",
+  "weights_gb": {
+   "vlm": 3.9638285636901855,
+   "dino": 2.1185827255249023
+  },
+  "max_side": 448,
+  "cue_heads": true
+ },
+ "pipelines": {
+  "fides_er_core": {
+   "n": 100,
+   "median_s": 0.14616474998183548,
+   "p90_s": 0.15354491992620753,
+   "mean_s": 0.14778744199546054,
+   "crops_per_s": 6.7664747863402095,
+   "peak_gb": 6.198660850524902,
+   "mean_new_tokens": null
+  },
+  "fides_er_no_dino": {
+   "n": 100,
+   "median_s": 0.09594600001582876,
+   "p90_s": 0.1027478099684231,
+   "mean_s": 0.09757834299351088,
+   "crops_per_s": 10.248175664004682,
+   "peak_gb": 6.186360836029053,
+   "mean_new_tokens": null
+  },
+  "fides_er": {
+   "n": 100,
+   "median_s": 0.3332935500657186,
+   "p90_s": 0.38353504000697286,
+   "mean_s": 0.33598119399975984,
+   "crops_per_s": 2.97635706360611,
+   "peak_gb": 6.227179050445557,
+   "mean_new_tokens": null
+  },
+  "free_plain": {
+   "n": 100,
+   "median_s": 0.2358503500581719,
+   "p90_s": 0.2750765700591728,
+   "mean_s": 0.23477199100656435,
+   "crops_per_s": 4.259451886541438,
+   "peak_gb": 6.133823394775391,
+   "mean_new_tokens": 3.64
+  },
+  "teacher_16": {
+   "n": 100,
+   "median_s": 1.6508610500604846,
+   "p90_s": 1.7649394099600615,
+   "mean_s": 1.6562070290034172,
+   "crops_per_s": 0.6037892500684084,
+   "peak_gb": 6.161182403564453,
+   "mean_new_tokens": null
+  },
+  "free_cue": {
+   "n": 100,
+   "median_s": 4.293930199986789,
+   "p90_s": 9.985668109986,
+   "mean_s": 5.440283111004391,
+   "crops_per_s": 0.18381396328019017,
+   "peak_gb": 6.222029209136963,
+   "mean_new_tokens": 114.8
+  }
+ },
+ "errors": {}
+}

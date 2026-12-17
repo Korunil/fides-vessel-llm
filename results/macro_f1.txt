@@ -1,0 +1,17 @@
+seed0: n=4600  FIDES acc 82.7  macro-F1 80.6  evidence route macro-F1 70.6
+seed1: n=4599  FIDES acc 82.7  macro-F1 80.7  evidence route macro-F1 69.6
+seed2: n=4606  FIDES acc 82.3  macro-F1 80.2  evidence route macro-F1 70.6
+seed3: n=4606  FIDES acc 84.7  macro-F1 84.6  evidence route macro-F1 70.1
+seed4: n=4603  FIDES acc 83.9  macro-F1 84.1  evidence route macro-F1 71.0
+
+FIDES: macro-F1 82.0 +- 1.9
+Evidence route alone: macro-F1 70.4 +- 0.5
+
+FIDES per class over splits: recall and F1, mean +- population SD | +- sample SD
+(recall should reproduce Table H.2; use the SD convention that matches it)
+  bulk cargo carrier   recall 74.7 +- 1.7 | 1.9   F1 76.4 +- 0.8 | 0.8
+  container ship       recall 86.8 +- 0.7 | 0.8   F1 92.3 +- 0.4 | 0.5
+  fishing boat         recall 92.8 +- 2.3 | 2.6   F1 87.2 +- 1.6 | 1.7
+  general cargo ship   recall 78.9 +- 0.6 | 0.7   F1 80.1 +- 0.5 | 0.6
+  ore carrier          recall 87.0 +- 1.0 | 1.2   F1 85.3 +- 0.3 | 0.4
+  passenger ship       recall 62.5 +- 14.3 | 16.0   F1 70.9 +- 9.2 | 10.3
