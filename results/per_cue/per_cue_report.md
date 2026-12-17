@@ -1,8 +1,8 @@
 # Per-cue diagnostics over splits
 
-Splits: seed0, seed1, seed2, seed3, seed4. Usable: at least 5 present and 5 absent calibration annotations; citable: usable and training AUROC >= 0.75. AUROC against the annotations (train = calibration crops; test = annotated test crops); r = 5-fold block-CV correlation of the distilled head with the teacher. Values: mean (min–max) over splits.
+Splits: seed0, seed1, seed2, seed3, seed4. Usable: at least 5 present and 5 absent calibration annotations; citable: usable and non-test AUROC >= 0.75. AUROC against the annotations (non-test = calibration crops; test = annotated test crops); r = 5-fold block-CV correlation of the distilled head with the teacher. Values: mean (min–max) over splits.
 
-| Cue | Usable (splits) | Citable (splits) | Calibration P/A (seed 0) | AUROC train | AUROC test | Distillation r |
+| Cue | Usable (splits) | Citable (splits) | Calibration P/A (seed 0) | AUROC non-test | AUROC test | Distillation r |
 | --- | --- | --- | --- | --- | --- | --- |
 | H1 | 5/5 | 5/5 | 147P/124A | 0.95 (0.95–0.95) | 0.93 (0.92–0.93) | 0.89 (0.89–0.90) |
 | H2 | 5/5 | 5/5 | 217P/54A | 0.88 (0.86–0.90) | 0.76 (0.73–0.78) | 0.86 (0.86–0.87) |
