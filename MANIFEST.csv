@@ -76,7 +76,7 @@ figures/examples_fig7_cached.csv,424,a379c5318a86405083f676a66869452d
 figures/fig4_logit_lens.csv,760,05a0950cc9337f955981aec0639ac757
 figures/fig7_overlap_bins.csv,346,d352ac8c0c6164884aea6f382acef076
 figures/fig8_risk_coverage.csv,7048,3f005e6409cb1c702333da4dec718323
-figures/make_figures.py,42409,510dcd8c152f891914623522698b50e4
+figures/make_figures.py,42441,cf1c5730869bf537c9d2dd02b24d16cd
 figures/worked_examples_ann.csv,201,63634dee8d456e34a8ed330b3973e980
 figures/worked_examples_cues.csv,639,fa8a3b46fedc726932db0cb9cf404f63
 NOTICE,771,b74906337d2d36949246b4b50708fab1
@@ -160,7 +160,7 @@ results/contrastive_cues/seed4/evidence_per_crop_extra.csv,870891,b95b674d175a7c
 results/contrastive_cues/seed4/evidence_report.md,4025,78e0173131f3405f49b5130611a0e5fe
 results/contrastive_cues/seed4/evidence_summary.json,12114,2725507287d6a9b8f8bc44e682d58910
 results/contrastive_cues/siglip_per_cue/per_cue.json,7422,2d8af8020550c3bfc8e98a04b2bb3730
-results/contrastive_cues/siglip_per_cue/per_cue_report.md,2805,2807c6ba9938e955f0e5bc56ddda5a1d
+results/contrastive_cues/siglip_per_cue/per_cue_report.md,2811,45f63443d63c99a4da21eaf26b00c5c3
 results/contrastive_cues/siglip_report.md,1731,b3dd36227f3fdcc6466ca056193e63cb
 results/contrastive_cues/siglip_significance/significance_report.md,2646,b4850ea68eb033eefebe7b160ffcaf4b
 results/contrastive_cues/siglip_significance/significance_summary.json,7400,995d88b360b135de519e1f7747aa3626
@@ -175,7 +175,7 @@ results/paired_free_text/lora_qwen3vl2b/paired_hallucination_report.md,1515,526b
 results/paired_free_text/zero_shot/paired_hallucination.json,1070,a01e429d12247ac3ddb0fbcb3a60b376
 results/paired_free_text/zero_shot/paired_hallucination_report.md,1531,721bdc77bee456d45eaade30cdaf7a58
 results/per_cue/per_cue.json,7418,ef356fe989304e6eb13dc0a31b0b752d
-results/per_cue/per_cue_report.md,2731,907479ad3abd8ff7a5c03362eccd60f1
+results/per_cue/per_cue_report.md,2737,6102bfbe33deb1ab31f3a64398b2b12f
 results/runtime/runtime_per_crop.csv,17336,4d4b871826faf75f04946a12b388625d
 results/runtime/runtime_report.md,1091,edbba081fbb325fb96260e8383538215
 results/runtime/runtime_summary.json,1900,29e89ea0a14955a6f7f10ef9c002c678
@@ -196,7 +196,7 @@ scripts/05_zeroshot_vlm.py,24121,da64926ae452c21b9c1baf330d548075
 scripts/06_cue_annotation.py,13108,5b1f29c308626c3e61b8c86fdbf5fceb
 scripts/07_finetune.py,10780,f9bf1d8e01fc9e6b883be0d606bf6e9c
 scripts/08_compare_baseline.py,12438,d07a8645f024fa0289b7a70359a4349b
-scripts/10_cue_bottleneck.py,23683,e75eeefc6bc96434cdf60c3516049791
+scripts/10_cue_bottleneck.py,23683,7cb97f477323af1e9ed57346883193ef
 scripts/11_layer_probe.py,10629,111a54cb7cd01ac03e9fdeaeab02f16a
 scripts/14_expert_prompt.py,11779,45418355a4b2e884904184386e398726
 scripts/15_split_summary.py,5778,5cc674d655d15b4f11caaee463f6cac8
@@ -207,7 +207,7 @@ scripts/19_complex_repair.py,13754,8ff71e3cc8fe3d09ea18b5516ad89941
 scripts/20_dino_variants.py,7888,2ea1bec78ee61da26b4c06cb3a2d08f0
 scripts/20b_giant_npy.py,1380,d48bd94e2503139234723a553e346a3f
 scripts/21_logit_lens.py,8371,225798f2a25a6e03204189ffc6eed472
-scripts/22_evidence_model.py,44934,7c809a76af51d3bf370c4879f0c0897a
+scripts/22_evidence_model.py,44934,64620f0249267202724ca542f2ca4a0d
 scripts/23_evidence_summary.py,4115,e17b3b407da774cf61246765172c926d
 scripts/25_similarity_bands.py,7085,1b3a7cfd4f6b5c278ac5a25ec72dce6d
 scripts/27_gold_v2.py,18522,b8894e82b9b7ed06896d8460fa076797
@@ -220,7 +220,7 @@ scripts/33_annotation_counts.py,3054,52ffd0d484db682f688e68b6ff0198d6
 scripts/34_val_threshold.py,2517,1c1d5bf32a9cae81a25000161c5d8c4a
 scripts/35_confusion.py,3990,b2891f3815b1b3a8d6503e525060f58f
 scripts/36_paired_hallucination.py,7996,ea670988a6bcfa1a9507b4849c690b60
-scripts/37_per_cue.py,3382,4252a1c07a9d3aea7cbde5f99c17e6d8
+scripts/37_per_cue.py,3454,7f57b9532b66ce6dbbb09a908324408d
 scripts/38_alt_crops.py,6309,932179d835d4967de612bcf6257079a6
 scripts/39_camera_split.py,19149,0b4adc340cb45e00d99830d719997d88
 scripts/40_variant_table.py,3887,1ac3d6f2bcfbb95c1ce7c86e4cf28173
