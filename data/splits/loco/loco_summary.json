@@ -1,0 +1,121 @@
+{
+ "HJ005": {
+  "test_images": 1035,
+  "excluded_shared_block_images": 193,
+  "train_images": 2971,
+  "val_images": 2801,
+  "test_vessels": {
+   "ore carrier": 402,
+   "passenger ship": 58,
+   "container ship": 165,
+   "bulk cargo carrier": 331,
+   "general cargo ship": 245,
+   "fishing boat": 55
+  },
+  "train_vessels": {
+   "general cargo ship": 630,
+   "bulk cargo carrier": 768,
+   "ore carrier": 834,
+   "fishing boat": 1068,
+   "container ship": 392,
+   "passenger ship": 206
+  },
+  "val_vessels": {
+   "ore carrier": 833,
+   "fishing boat": 1067,
+   "bulk cargo carrier": 768,
+   "container ship": 344,
+   "general cargo ship": 630,
+   "passenger ship": 208
+  }
+ },
+ "HQ002": {
+  "test_images": 1010,
+  "excluded_shared_block_images": 724,
+  "train_images": 2613,
+  "val_images": 2653,
+  "test_vessels": {
+   "ore carrier": 437,
+   "bulk cargo carrier": 180,
+   "general cargo ship": 304,
+   "passenger ship": 55,
+   "container ship": 31,
+   "fishing boat": 47
+  },
+  "train_vessels": {
+   "general cargo ship": 508,
+   "bulk cargo carrier": 736,
+   "ore carrier": 766,
+   "fishing boat": 1068,
+   "container ship": 392,
+   "passenger ship": 205
+  },
+  "val_vessels": {
+   "ore carrier": 765,
+   "fishing boat": 1067,
+   "bulk cargo carrier": 736,
+   "container ship": 313,
+   "general cargo ship": 508,
+   "passenger ship": 200
+  }
+ },
+ "HQ010+HQ011": {
+  "test_images": 1091,
+  "excluded_shared_block_images": 21,
+  "train_images": 2975,
+  "val_images": 2913,
+  "test_vessels": {
+   "ore carrier": 393,
+   "fishing boat": 84,
+   "bulk cargo carrier": 409,
+   "general cargo ship": 102,
+   "container ship": 287
+  },
+  "train_vessels": {
+   "general cargo ship": 702,
+   "bulk cargo carrier": 763,
+   "ore carrier": 902,
+   "fishing boat": 1053,
+   "container ship": 392,
+   "passenger ship": 237
+  },
+  "val_vessels": {
+   "ore carrier": 901,
+   "passenger ship": 237,
+   "container ship": 222,
+   "bulk cargo carrier": 762,
+   "general cargo ship": 701,
+   "fishing boat": 1053
+  }
+ },
+ "HQ211": {
+  "test_images": 3610,
+  "excluded_shared_block_images": 27,
+  "train_images": 1605,
+  "val_images": 1758,
+  "test_vessels": {
+   "general cargo ship": 829,
+   "fishing boat": 1815,
+   "bulk cargo carrier": 992,
+   "ore carrier": 908,
+   "passenger ship": 327,
+   "container ship": 416
+  },
+  "train_vessels": {
+   "ore carrier": 648,
+   "passenger ship": 73,
+   "container ship": 198,
+   "bulk cargo carrier": 481,
+   "general cargo ship": 332,
+   "fishing boat": 165
+  },
+  "val_vessels": {
+   "ore carrier": 643,
+   "fishing boat": 162,
+   "bulk cargo carrier": 479,
+   "container ship": 287,
+   "general cargo ship": 344,
+   "passenger ship": 74
+  }
+ }
+}

@@ -1,0 +1,286 @@
+page,number,task,cue,crop_id,stratum,model_p,label,answer,tier,abstain_score
+1,1,cue,L1,004643_1,absent,0.00,bulk cargo carrier,bulk cargo carrier,B,0.878
+1,2,cue,L1,002680_1,absent,0.00,fishing boat,fishing boat,A,0.997
+1,3,cue,L1,003311_0,cited,1.00,ore carrier,ore carrier,A,1.000
+1,4,cue,L1,002309_0,cited,0.98,ore carrier,ore carrier,A,0.999
+1,5,cue,L1,006701_0,absent,0.00,passenger ship,passenger ship,B,0.559
+1,6,cue,L1,003963_0,absent,0.00,fishing boat,fishing boat,A,0.998
+1,7,cue,L1,003055_0,cited,0.94,bulk cargo carrier,ore carrier,A,0.984
+1,8,cue,L1,002240_0,present_not_cited,0.93,bulk cargo carrier,bulk cargo carrier,B,0.946
+1,9,cue,L1,003574_0,absent,0.04,bulk cargo carrier,bulk cargo carrier,A,0.953
+1,10,cue,L1,004100_0,absent,0.00,container ship,container ship,A,0.996
+1,11,cue,L1,002657_0,present_not_cited,0.72,bulk cargo carrier,bulk cargo carrier,B,0.924
+1,12,cue,L1,002581_0,present_not_cited,0.64,fishing boat,bulk cargo carrier,B,0.992
+1,13,cue,L1,003146_0,cited,0.99,ore carrier,ore carrier,A,1.000
+1,14,cue,L1,003571_0,present_not_cited,0.70,bulk cargo carrier,bulk cargo carrier,B,0.997
+1,15,cue,L1,003153_0,cited,1.00,ore carrier,ore carrier,A,1.000
+1,16,cue,L1,002308_0,cited,1.00,ore carrier,ore carrier,A,0.981
+1,17,cue,L1,005153_0,absent,0.04,bulk cargo carrier,fishing boat,B,0.674
+1,18,cue,L1,003053_1,cited,1.00,ore carrier,ore carrier,A,1.000
+1,19,cue,L1,002397_1,present_not_cited,0.63,bulk cargo carrier,bulk cargo carrier,B,0.999
+1,20,cue,L1,005245_1,absent,0.00,fishing boat,fishing boat,B,0.961
+1,21,cue,L1,003381_0,cited,0.99,ore carrier,ore carrier,A,1.000
+1,22,cue,L1,002341_0,present_not_cited,1.00,bulk cargo carrier,bulk cargo carrier,B,0.707
+1,23,cue,L1,000178_0,cited,0.99,ore carrier,ore carrier,A,1.000
+1,24,cue,L1,002335_0,cited,0.83,bulk cargo carrier,ore carrier,A,0.527
+2,1,cue,C1,003942_0,cited,0.80,container ship,container ship,A,0.996
+2,2,cue,C1,006931_0,present_not_cited,0.99,container ship,general cargo ship,B,0.574
+2,3,cue,C1,003975_0,present_not_cited,0.59,container ship,general cargo ship,A,0.911
+2,4,cue,C1,002953_0,absent,0.00,fishing boat,fishing boat,B,0.977
+2,5,cue,C1,004197_0,present_not_cited,0.80,fishing boat,fishing boat,B,0.999
+2,6,cue,C1,003826_0,present_not_cited,0.53,container ship,general cargo ship,A,0.845
+2,7,cue,C1,002134_0,absent,0.00,fishing boat,fishing boat,A,1.000
+2,8,cue,C1,000970_0,absent,0.00,fishing boat,fishing boat,A,0.999
+2,9,cue,C1,003868_2,cited,1.00,container ship,container ship,A,0.994
+2,10,cue,C1,003928_1,cited,0.96,container ship,container ship,A,0.994
+2,11,cue,C1,001853_0,cited,0.84,container ship,container ship,A,0.979
+2,12,cue,C1,006650_0,absent,0.00,passenger ship,passenger ship,A,1.000
+2,13,cue,C1,002107_2,absent,0.00,fishing boat,fishing boat,A,1.000
+2,14,cue,C1,003969_0,present_not_cited,0.66,container ship,general cargo ship,A,0.584
+2,15,cue,C1,002938_1,absent,0.00,ore carrier,ore carrier,A,0.987
+2,16,cue,C1,001872_0,cited,0.78,container ship,container ship,A,0.990
+2,17,cue,C1,001799_0,cited,0.66,container ship,container ship,A,1.000
+2,18,cue,C1,006896_0,cited,0.96,container ship,container ship,A,0.998
+2,19,cue,C1,006943_0,cited,0.80,container ship,container ship,A,0.919
+2,20,cue,C1,004067_0,cited,0.99,container ship,container ship,A,0.970
+2,21,cue,C1,002940_1,absent,0.00,ore carrier,bulk cargo carrier,A,0.477
+2,22,cue,C1,004011_0,cited,0.99,container ship,container ship,A,1.000
+2,23,cue,C1,003984_0,present_not_cited,0.50,container ship,general cargo ship,B,0.536
+2,24,cue,C1,004203_0,absent,0.00,fishing boat,fishing boat,A,1.000
+3,1,cue,C2,002802_1,absent,0.02,bulk cargo carrier,bulk cargo carrier,A,0.999
+3,2,cue,C2,001826_0,present_not_cited,0.50,container ship,container ship,A,1.000
+3,3,cue,C2,005131_0,present_not_cited,0.73,bulk cargo carrier,fishing boat,B,0.933
+3,4,cue,C2,006444_0,present_not_cited,0.86,fishing boat,fishing boat,B,0.927
+3,5,cue,C2,006815_0,present_not_cited,0.50,fishing boat,fishing boat,B,1.000
+3,6,cue,C2,001842_0,cited,0.88,container ship,container ship,A,1.000
+3,7,cue,C2,004089_1,cited,0.81,container ship,container ship,A,0.992
+3,8,cue,C2,004131_0,cited,0.64,container ship,container ship,A,0.999
+3,9,cue,C2,003952_0,absent,0.15,container ship,container ship,A,0.995
+3,10,cue,C2,006603_0,absent,0.00,passenger ship,fishing boat,B,0.999
+3,11,cue,C2,004740_1,present_not_cited,0.66,fishing boat,fishing boat,B,0.908
+3,12,cue,C2,004452_0,absent,0.05,fishing boat,fishing boat,B,0.928
+3,13,cue,C2,005607_0,absent,0.00,ore carrier,ore carrier,A,1.000
+3,14,cue,C2,001852_0,cited,0.81,container ship,container ship,A,1.000
+3,15,cue,C2,002948_1,absent,0.00,ore carrier,bulk cargo carrier,B,0.915
+3,16,cue,C2,003835_0,cited,0.76,container ship,container ship,A,0.661
+3,17,cue,C2,002106_0,absent,0.02,fishing boat,fishing boat,A,1.000
+3,18,cue,C2,001837_0,cited,0.64,container ship,container ship,A,1.000
+3,19,cue,C2,004267_1,cited,0.77,fishing boat,fishing boat,B,0.736
+3,20,cue,C2,004760_0,absent,0.01,general cargo ship,general cargo ship,A,1.000
+3,21,cue,C2,001836_0,cited,0.94,container ship,container ship,A,1.000
+3,22,cue,C2,003844_0,cited,0.61,container ship,container ship,A,0.998
+3,23,cue,C2,001840_0,cited,0.73,container ship,container ship,A,1.000
+3,24,cue,C2,004888_0,present_not_cited,0.51,general cargo ship,general cargo ship,A,0.763
+4,1,cue,H4,003012_0,cited,0.63,general cargo ship,fishing boat,A,0.607
+4,2,cue,H4,002111_0,cited,0.99,fishing boat,fishing boat,A,1.000
+4,3,cue,H4,002615_0,cited,0.79,fishing boat,fishing boat,A,1.000
+4,4,cue,H4,001868_0,absent,0.07,container ship,container ship,A,0.990
+4,5,cue,H4,004173_0,cited,0.89,fishing boat,fishing boat,A,1.000
+4,6,cue,H4,001919_0,absent,0.34,fishing boat,fishing boat,A,0.992
+4,7,cue,H4,000975_0,cited,0.92,fishing boat,fishing boat,A,1.000
+4,8,cue,H4,002366_1,present_not_cited,0.51,ore carrier,ore carrier,A,1.000
+4,9,cue,H4,006918_0,present_not_cited,0.50,container ship,container ship,A,1.000
+4,10,cue,H4,002580_0,present_not_cited,0.51,fishing boat,bulk cargo carrier,B,0.808
+4,11,cue,H4,003962_1,cited,0.77,fishing boat,fishing boat,A,0.966
+4,12,cue,H4,000968_0,cited,0.86,fishing boat,fishing boat,A,0.993
+4,13,cue,H4,002609_0,cited,0.90,fishing boat,fishing boat,A,1.000
+4,14,cue,H4,006667_0,absent,0.07,passenger ship,passenger ship,A,1.000
+4,15,cue,H4,004548_0,absent,0.31,passenger ship,fishing boat,B,0.751
+4,16,cue,H4,003955_1,absent,0.39,container ship,container ship,A,0.982
+4,17,cue,H4,002128_1,cited,0.99,fishing boat,fishing boat,A,1.000
+4,18,cue,H4,001032_0,present_not_cited,0.82,passenger ship,passenger ship,B,0.891
+4,19,cue,H4,004118_0,present_not_cited,0.77,container ship,container ship,A,0.994
+4,20,cue,H4,002252_1,absent,0.44,ore carrier,ore carrier,A,1.000
+4,21,cue,H4,003946_0,absent,0.26,container ship,container ship,A,0.960
+4,22,cue,H4,005978_0,absent,0.03,general cargo ship,general cargo ship,A,0.990
+4,23,cue,H4,001798_0,present_not_cited,0.54,container ship,container ship,A,1.000
+4,24,cue,H4,004282_0,cited,0.96,fishing boat,fishing boat,A,1.000
+5,1,cue,S3,006672_1,cited,0.93,passenger ship,passenger ship,A,1.000
+5,2,cue,S3,004532_0,cited,0.86,passenger ship,passenger ship,A,1.000
+5,3,cue,S3,002624_0,absent,0.00,fishing boat,fishing boat,A,1.000
+5,4,cue,S3,005756_1,present_not_cited,0.50,passenger ship,passenger ship,A,1.000
+5,5,cue,S3,004531_0,cited,0.72,passenger ship,passenger ship,A,1.000
+5,6,cue,S3,002955_1,absent,0.00,ore carrier,ore carrier,A,0.993
+5,7,cue,S3,006651_0,cited,0.85,passenger ship,passenger ship,A,1.000
+5,8,cue,S3,002372_2,cited,0.50,ore carrier,bulk cargo carrier,B,0.497
+5,9,cue,S3,002399_0,absent,0.00,fishing boat,fishing boat,A,1.000
+5,10,cue,S3,005757_1,present_not_cited,0.77,passenger ship,passenger ship,A,1.000
+5,11,cue,S3,006671_1,present_not_cited,0.99,passenger ship,passenger ship,A,1.000
+5,12,cue,S3,004186_0,absent,0.00,fishing boat,fishing boat,A,1.000
+5,13,cue,S3,002446_0,cited,0.87,passenger ship,passenger ship,A,1.000
+5,14,cue,S3,006671_0,cited,0.87,passenger ship,passenger ship,A,1.000
+5,15,cue,S3,002130_0,absent,0.00,fishing boat,fishing boat,A,0.860
+5,16,cue,S3,003859_2,absent,0.00,fishing boat,general cargo ship,A,0.516
+5,17,cue,S3,002985_0,cited,0.57,bulk cargo carrier,bulk cargo carrier,A,0.963
+5,18,cue,S3,006612_0,cited,0.85,passenger ship,passenger ship,A,1.000
+5,19,cue,S3,006831_0,absent,0.00,fishing boat,fishing boat,A,1.000
+5,20,cue,S3,003305_0,absent,0.00,ore carrier,ore carrier,A,1.000
+5,21,cue,S3,004533_0,present_not_cited,0.95,passenger ship,passenger ship,A,1.000
+5,22,cue,S3,006670_0,cited,0.68,passenger ship,passenger ship,A,1.000
+6,1,cue,S4,003346_0,absent,0.00,ore carrier,ore carrier,A,1.000
+6,2,cue,S4,004781_0,absent,0.00,general cargo ship,fishing boat,A,0.840
+6,3,cue,S4,003120_0,absent,0.00,ore carrier,ore carrier,A,1.000
+6,4,cue,S4,006684_0,present_not_cited,0.83,passenger ship,passenger ship,A,0.982
+6,5,cue,S4,003001_0,cited,1.00,fishing boat,fishing boat,B,0.974
+6,6,cue,S4,002279_1,absent,0.00,bulk cargo carrier,bulk cargo carrier,A,1.000
+6,7,cue,S4,002547_2,present_not_cited,0.59,passenger ship,passenger ship,A,0.960
+6,8,cue,S4,004343_0,cited,0.80,fishing boat,fishing boat,A,1.000
+6,9,cue,S4,002621_1,absent,0.08,passenger ship,fishing boat,A,0.998
+6,10,cue,S4,004683_0,cited,0.59,general cargo ship,general cargo ship,B,0.860
+6,11,cue,S4,002205_0,cited,0.68,fishing boat,fishing boat,A,0.823
+6,12,cue,S4,006987_0,cited,0.76,fishing boat,fishing boat,A,0.693
+6,13,cue,S4,006683_0,present_not_cited,0.86,passenger ship,passenger ship,A,0.986
+6,14,cue,S4,005156_0,absent,0.00,bulk cargo carrier,fishing boat,B,0.656
+6,15,cue,S4,005241_0,absent,0.00,fishing boat,fishing boat,B,0.757
+6,16,cue,S4,002996_0,cited,0.99,fishing boat,fishing boat,A,0.875
+6,17,cue,S4,006646_0,present_not_cited,0.65,passenger ship,passenger ship,A,0.955
+6,18,cue,S4,006656_0,present_not_cited,0.69,passenger ship,passenger ship,A,1.000
+6,19,cue,S4,006687_0,present_not_cited,0.85,passenger ship,passenger ship,A,1.000
+6,20,cue,S4,005236_1,cited,0.80,passenger ship,fishing boat,B,0.536
+6,21,cue,S4,006989_0,cited,0.95,fishing boat,fishing boat,B,0.514
+6,22,cue,S4,006666_0,cited,0.76,passenger ship,fishing boat,A,0.377
+6,23,cue,S4,004156_0,absent,0.00,container ship,container ship,A,0.764
+7,1,cue,G3,005243_0,absent,0.02,fishing boat,fishing boat,A,0.996
+7,2,cue,G3,002362_1,cited,1.00,ore carrier,ore carrier,A,0.947
+7,3,cue,G3,004909_0,absent,0.06,general cargo ship,general cargo ship,B,0.930
+7,4,cue,G3,003219_0,cited,0.95,ore carrier,ore carrier,A,1.000
+7,5,cue,G3,003364_0,absent,0.04,ore carrier,ore carrier,A,1.000
+7,6,cue,G3,003267_0,cited,0.97,ore carrier,ore carrier,A,0.987
+7,7,cue,G3,005117_0,present_not_cited,0.68,bulk cargo carrier,bulk cargo carrier,B,1.000
+7,8,cue,G3,005577_0,cited,0.85,ore carrier,ore carrier,A,0.997
+7,9,cue,G3,002797_1,absent,0.07,fishing boat,fishing boat,A,1.000
+7,10,cue,G3,002621_0,absent,0.01,fishing boat,fishing boat,A,1.000
+7,11,cue,G3,001484_0,present_not_cited,0.63,bulk cargo carrier,bulk cargo carrier,A,1.000
+7,12,cue,G3,002276_0,cited,0.91,ore carrier,ore carrier,A,1.000
+7,13,cue,G3,004786_0,absent,0.13,general cargo ship,general cargo ship,A,0.997
+7,14,cue,G3,002295_0,cited,0.92,ore carrier,ore carrier,A,0.999
+7,15,cue,G3,005575_0,present_not_cited,0.55,ore carrier,ore carrier,A,1.000
+7,16,cue,G3,001804_0,absent,0.01,container ship,container ship,A,1.000
+7,17,cue,G3,004811_0,absent,0.02,general cargo ship,general cargo ship,B,0.603
+7,18,cue,G3,002443_1,cited,0.71,ore carrier,ore carrier,A,1.000
+7,19,cue,G3,002360_1,cited,0.99,ore carrier,ore carrier,A,0.996
+7,20,cue,G3,003778_0,present_not_cited,0.67,bulk cargo carrier,bulk cargo carrier,A,1.000
+7,21,cue,G3,002363_2,cited,0.99,ore carrier,ore carrier,A,0.998
+7,22,cue,G3,000259_0,present_not_cited,0.65,ore carrier,ore carrier,A,1.000
+7,23,cue,G3,002994_0,cited,0.70,ore carrier,ore carrier,A,0.908
+7,24,cue,G3,002242_1,present_not_cited,0.87,ore carrier,bulk cargo carrier,B,0.616
+8,1,cue,H1,003241_0,absent,0.12,ore carrier,ore carrier,B,0.800
+8,2,cue,H1,002484_1,cited,0.98,general cargo ship,general cargo ship,B,0.638
+8,3,cue,H1,006924_0,cited,0.61,container ship,container ship,A,0.975
+8,4,cue,H1,002369_0,absent,0.48,ore carrier,ore carrier,A,0.999
+8,5,cue,H1,002219_1,cited,0.99,bulk cargo carrier,bulk cargo carrier,A,0.985
+8,6,cue,H1,004681_0,cited,1.00,general cargo ship,general cargo ship,A,1.000
+8,7,cue,H1,001968_0,cited,1.00,general cargo ship,general cargo ship,A,0.998
+8,8,cue,H1,003425_0,absent,0.09,ore carrier,fishing boat,A,0.854
+8,9,cue,H1,005096_0,cited,0.98,general cargo ship,general cargo ship,A,0.965
+8,10,cue,H1,003838_0,present_not_cited,0.99,container ship,container ship,A,0.988
+8,11,cue,H1,006754_0,absent,0.14,fishing boat,fishing boat,A,1.000
+8,12,cue,H1,002139_0,absent,0.00,fishing boat,fishing boat,A,0.993
+8,13,cue,H1,005899_0,cited,0.99,general cargo ship,general cargo ship,A,0.997
+8,14,cue,H1,002996_2,present_not_cited,1.00,ore carrier,ore carrier,A,0.985
+8,15,cue,H1,004545_0,absent,0.32,passenger ship,fishing boat,A,0.682
+8,16,cue,H1,002462_1,present_not_cited,0.91,ore carrier,ore carrier,A,0.999
+8,17,cue,H1,003951_0,cited,0.52,container ship,container ship,B,0.807
+8,18,cue,H1,004180_0,present_not_cited,0.75,fishing boat,fishing boat,A,0.634
+8,19,cue,H1,006762_0,absent,0.21,fishing boat,fishing boat,A,1.000
+8,20,cue,H1,003918_0,cited,0.79,container ship,container ship,A,0.995
+8,21,cue,H1,002490_0,absent,0.03,fishing boat,fishing boat,A,1.000
+8,22,cue,H1,005933_0,cited,1.00,general cargo ship,general cargo ship,A,0.992
+8,23,cue,H1,002458_1,present_not_cited,0.99,ore carrier,ore carrier,A,0.939
+8,24,cue,H1,002221_1,present_not_cited,0.90,ore carrier,ore carrier,A,1.000
+9,1,taxonomy,,002418_1,random,,bulk cargo carrier,bulk cargo carrier,B,0.587
+9,2,taxonomy,,001026_0,random,,passenger ship,passenger ship,A,0.996
+9,3,taxonomy,,002945_1,random,,ore carrier,fishing boat,A,0.826
+9,4,taxonomy,,005883_0,random,,general cargo ship,general cargo ship,A,1.000
+9,5,taxonomy,,003794_0,random,,bulk cargo carrier,bulk cargo carrier,A,1.000
+9,6,taxonomy,,002677_1,random,,fishing boat,fishing boat,A,0.994
+9,7,taxonomy,,004655_0,random,,general cargo ship,general cargo ship,A,0.998
+9,8,taxonomy,,004157_0,random,,container ship,container ship,A,0.998
+9,9,taxonomy,,006501_1,random,,bulk cargo carrier,bulk cargo carrier,B,0.988
+9,10,taxonomy,,004654_0,random,,general cargo ship,general cargo ship,A,0.963
+9,11,taxonomy,,003384_0,random,,ore carrier,ore carrier,A,1.000
+9,12,taxonomy,,004707_0,random,,general cargo ship,general cargo ship,A,1.000
+9,13,taxonomy,,002486_2,random,,general cargo ship,ore carrier,A,0.997
+9,14,taxonomy,,004696_0,random,,general cargo ship,general cargo ship,B,0.986
+9,15,taxonomy,,006266_0,random,,passenger ship,fishing boat,A,0.980
+9,16,taxonomy,,003981_0,random,,ore carrier,fishing boat,A,0.606
+9,17,taxonomy,,002298_0,random,,bulk cargo carrier,bulk cargo carrier,A,0.997
+9,18,taxonomy,,002278_0,random,,bulk cargo carrier,bulk cargo carrier,A,0.958
+9,19,taxonomy,,002949_1,random,,ore carrier,bulk cargo carrier,A,0.784
+9,20,taxonomy,,002614_1,random,,fishing boat,fishing boat,B,0.999
+9,21,taxonomy,,003316_1,random,,fishing boat,fishing boat,A,0.875
+9,22,taxonomy,,004703_0,random,,general cargo ship,general cargo ship,B,0.890
+9,23,taxonomy,,006903_0,random,,container ship,container ship,A,0.960
+9,24,taxonomy,,000237_0,random,,ore carrier,ore carrier,A,0.988
+10,1,taxonomy,,005155_0,random,,bulk cargo carrier,fishing boat,B,0.651
+10,2,taxonomy,,006895_0,random,,container ship,container ship,A,0.996
+10,3,taxonomy,,004843_1,random,,general cargo ship,general cargo ship,A,1.000
+10,4,taxonomy,,005084_0,random,,general cargo ship,bulk cargo carrier,B,0.500
+10,5,taxonomy,,004644_0,random,,general cargo ship,general cargo ship,A,0.992
+10,6,taxonomy,,003772_0,random,,bulk cargo carrier,bulk cargo carrier,A,0.997
+10,7,taxonomy,,000184_0,random,,ore carrier,ore carrier,A,1.000
+10,8,taxonomy,,002380_1,random,,ore carrier,ore carrier,A,0.999
+10,9,taxonomy,,003000_1,random,,fishing boat,bulk cargo carrier,B,0.975
+10,10,taxonomy,,002625_1,random,,passenger ship,fishing boat,A,0.978
+10,11,taxonomy,,004073_0,random,,container ship,general cargo ship,A,0.957
+10,12,taxonomy,,004060_0,random,,container ship,container ship,A,0.996
+10,13,taxonomy,,004552_0,random,,passenger ship,passenger ship,B,0.843
+10,14,taxonomy,,005132_0,random,,bulk cargo carrier,fishing boat,B,0.747
+10,15,taxonomy,,003031_1,random,,ore carrier,ore carrier,A,1.000
+10,16,taxonomy,,003605_0,random,,bulk cargo carrier,bulk cargo carrier,B,0.958
+10,17,taxonomy,,004348_0,random,,fishing boat,fishing boat,A,0.986
+10,18,taxonomy,,004235_0,random,,fishing boat,fishing boat,A,0.995
+10,19,taxonomy,,004061_0,random,,container ship,container ship,A,0.995
+10,20,taxonomy,,001306_0,random,,bulk cargo carrier,bulk cargo carrier,A,0.937
+10,21,taxonomy,,002546_0,random,,passenger ship,fishing boat,A,0.990
+10,22,taxonomy,,005217_0,random,,bulk cargo carrier,bulk cargo carrier,B,0.868
+10,23,taxonomy,,002145_2,random,,fishing boat,fishing boat,A,0.864
+10,24,taxonomy,,001927_0,random,,fishing boat,fishing boat,A,0.974
+11,1,taxonomy,,003846_0,random,,container ship,container ship,A,0.974
+11,2,taxonomy,,001297_0,random,,bulk cargo carrier,bulk cargo carrier,B,0.909
+11,3,taxonomy,,004441_0,random,,fishing boat,fishing boat,A,1.000
+11,4,taxonomy,,006692_0,random,,passenger ship,passenger ship,A,0.996
+11,5,taxonomy,,004586_0,random,,passenger ship,fishing boat,A,0.748
+11,6,taxonomy,,002690_1,random,,fishing boat,ore carrier,B,0.772
+11,7,taxonomy,,005611_0,random,,ore carrier,ore carrier,A,1.000
+11,8,taxonomy,,006928_0,random,,container ship,general cargo ship,A,0.859
+11,9,taxonomy,,004555_0,random,,passenger ship,fishing boat,A,0.992
+11,10,taxonomy,,003400_1,random,,ore carrier,ore carrier,A,1.000
+11,11,taxonomy,,001851_0,random,,container ship,container ship,A,1.000
+11,12,taxonomy,,003148_0,random,,ore carrier,ore carrier,A,1.000
+11,13,taxonomy,,001543_0,random,,general cargo ship,general cargo ship,B,0.786
+11,14,taxonomy,,003081_0,random,,ore carrier,ore carrier,A,1.000
+11,15,taxonomy,,003825_0,random,,container ship,general cargo ship,A,0.759
+11,16,taxonomy,,004809_0,random,,general cargo ship,general cargo ship,B,0.766
+11,17,taxonomy,,000437_0,random,,general cargo ship,general cargo ship,A,0.864
+11,18,taxonomy,,004528_0,random,,passenger ship,passenger ship,A,1.000
+11,19,taxonomy,,002972_0,random,,fishing boat,fishing boat,A,0.997
+11,20,taxonomy,,003911_0,random,,container ship,general cargo ship,A,0.693
+11,21,taxonomy,,002575_1,random,,bulk cargo carrier,bulk cargo carrier,A,1.000
+11,22,taxonomy,,004820_0,random,,general cargo ship,general cargo ship,A,0.998
+11,23,taxonomy,,002571_0,random,,fishing boat,fishing boat,A,1.000
+11,24,taxonomy,,003088_0,random,,bulk cargo carrier,bulk cargo carrier,A,0.996
+12,1,taxonomy,,004986_0,random,,general cargo ship,general cargo ship,A,0.984
+12,2,taxonomy,,006638_0,random,,passenger ship,passenger ship,A,0.999
+12,3,taxonomy,,002544_0,random,,passenger ship,fishing boat,A,0.966
+12,4,taxonomy,,004527_0,random,,passenger ship,passenger ship,A,1.000
+12,5,taxonomy,,004225_0,random,,fishing boat,fishing boat,B,0.999
+12,6,taxonomy,,001793_0,random,,container ship,container ship,A,1.000
+12,7,taxonomy,,005163_1,random,,fishing boat,fishing boat,A,0.998
+12,8,taxonomy,,001792_0,random,,container ship,container ship,A,1.000
+12,9,taxonomy,,006696_0,random,,passenger ship,fishing boat,A,0.817
+12,10,taxonomy,,002553_0,random,,passenger ship,passenger ship,A,0.988
+12,11,taxonomy,,003809_0,random,,container ship,container ship,A,0.905
+12,12,taxonomy,,004098_1,random,,container ship,general cargo ship,A,0.454
+12,13,taxonomy,,000967_0,random,,fishing boat,fishing boat,A,0.988
+12,14,taxonomy,,001300_0,random,,bulk cargo carrier,fishing boat,B,0.575
+12,15,taxonomy,,006270_0,random,,passenger ship,fishing boat,A,0.939
+12,16,taxonomy,,002445_0,random,,passenger ship,passenger ship,A,1.000
+12,17,taxonomy,,004468_0,random,,fishing boat,fishing boat,A,0.999
+12,18,taxonomy,,000671_0,random,,bulk cargo carrier,bulk cargo carrier,B,0.998
+12,19,taxonomy,,004116_0,random,,container ship,container ship,A,0.999
+12,20,taxonomy,,003170_0,random,,ore carrier,ore carrier,A,1.000
+12,21,taxonomy,,000126_0,random,,ore carrier,ore carrier,A,1.000
+12,22,taxonomy,,000136_0,random,,ore carrier,ore carrier,A,1.000
+12,23,taxonomy,,004708_0,random,,general cargo ship,general cargo ship,A,1.000
+12,24,taxonomy,,003160_0,random,,ore carrier,ore carrier,A,1.000

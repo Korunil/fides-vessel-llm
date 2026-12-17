@@ -1,0 +1,158 @@
+{
+ "campaigns": {
+  "20170103-0105": {
+   "images": 1519,
+   "dates": [
+    "2017-01-03",
+    "2017-01-05"
+   ],
+   "classes": {
+    "ore carrier": 646,
+    "bulk cargo carrier": 480,
+    "general cargo ship": 162,
+    "container ship": 289,
+    "fishing boat": 131,
+    "passenger ship": 46
+   }
+  },
+  "20170805-0805": {
+   "images": 57,
+   "dates": [
+    "2017-08-05",
+    "2017-08-05"
+   ],
+   "classes": {
+    "general cargo ship": 25,
+    "passenger ship": 32
+   }
+  },
+  "20170818-0822": {
+   "images": 3578,
+   "dates": [
+    "2017-08-18",
+    "2017-08-22"
+   ],
+   "classes": {
+    "general cargo ship": 803,
+    "fishing boat": 1872,
+    "bulk cargo carrier": 973,
+    "ore carrier": 893,
+    "passenger ship": 322,
+    "container ship": 416
+   }
+  },
+  "20171012-1012": {
+   "images": 815,
+   "dates": [
+    "2017-10-12",
+    "2017-10-12"
+   ],
+   "classes": {
+    "ore carrier": 305,
+    "general cargo ship": 304,
+    "passenger ship": 55,
+    "bulk cargo carrier": 95,
+    "container ship": 31,
+    "fishing boat": 47
+   }
+  }
+ },
+ "left_out": {
+  "straddling_blocks": 1,
+  "straddling_images": 896,
+  "untimed_blocks": 40,
+  "untimed_images": 135
+ },
+ "splits": {
+  "hold_20170103-0105": {
+   "gap_days": 211.67694444444444,
+   "nn1": 0.7776510832383124,
+   "crops": {
+    "train": {
+     "general cargo ship": 481,
+     "fishing boat": 712,
+     "bulk cargo carrier": 524,
+     "passenger ship": 207,
+     "ore carrier": 508,
+     "container ship": 34
+    },
+    "val": {
+     "general cargo ship": 651,
+     "bulk cargo carrier": 544,
+     "passenger ship": 202,
+     "fishing boat": 1207,
+     "ore carrier": 690,
+     "container ship": 413
+    },
+    "test": {
+     "ore carrier": 646,
+     "bulk cargo carrier": 480,
+     "general cargo ship": 162,
+     "container ship": 289,
+     "fishing boat": 131,
+     "passenger ship": 46
+    }
+   }
+  },
+  "hold_20170818-0822": {
+   "gap_days": 12.460127314814814,
+   "nn1": 0.7228641788217466,
+   "crops": {
+    "train": {
+     "ore carrier": 621,
+     "bulk cargo carrier": 387,
+     "general cargo ship": 313,
+     "fishing boat": 123,
+     "passenger ship": 55,
+     "container ship": 191
+    },
+    "val": {
+     "ore carrier": 330,
+     "general cargo ship": 178,
+     "bulk cargo carrier": 188,
+     "container ship": 129,
+     "passenger ship": 78,
+     "fishing boat": 55
+    },
+    "test": {
+     "general cargo ship": 803,
+     "fishing boat": 1872,
+     "bulk cargo carrier": 973,
+     "ore carrier": 893,
+     "passenger ship": 322,
+     "container ship": 416
+    }
+   }
+  },
+  "hold_20171012-1012": {
+   "gap_days": 50.63747685185185,
+   "nn1": 0.8279569892473119,
+   "crops": {
+    "train": {
+     "ore carrier": 1047,
+     "bulk cargo carrier": 1010,
+     "general cargo ship": 574,
+     "fishing boat": 1278,
+     "passenger ship": 217,
+     "container ship": 679
+    },
+    "val": {
+     "ore carrier": 492,
+     "general cargo ship": 416,
+     "bulk cargo carrier": 443,
+     "container ship": 26,
+     "fishing boat": 725,
+     "passenger ship": 183
+    },
+    "test": {
+     "ore carrier": 305,
+     "general cargo ship": 304,
+     "passenger ship": 55,
+     "bulk cargo carrier": 95,
+     "container ship": 31,
+     "fishing boat": 47
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,142 @@
+pilot_id,crop_id,img_id,cls
+P01,003656_0,003656,bulk cargo carrier
+P02,005560_0,005560,ore carrier
+P03,005348_0,005348,ore carrier
+P04,005048_0,005048,general cargo ship
+P05,006807_0,006807,fishing boat
+P06,002403_1,002403,ore carrier
+P07,005068_1,005068,bulk cargo carrier
+P08,000057_0,000057,ore carrier
+P09,002724_1,002724,bulk cargo carrier
+P10,001992_1,001992,bulk cargo carrier
+P11,004369_0,004369,fishing boat
+P12,006221_0,006221,container ship
+P13,000352_0,000352,ore carrier
+P14,002604_1,002604,ore carrier
+P15,006872_0,006872,fishing boat
+P16,003640_0,003640,bulk cargo carrier
+P17,004415_1,004415,fishing boat
+P18,005352_0,005352,ore carrier
+P19,006272_1,006272,bulk cargo carrier
+P20,004410_1,004410,fishing boat
+P21,006623_0,006623,passenger ship
+P22,000038_0,000038,ore carrier
+P23,004409_0,004409,fishing boat
+P24,003123_0,003123,ore carrier
+P25,006528_0,006528,bulk cargo carrier
+P26,003683_0,003683,bulk cargo carrier
+P27,004228_0,004228,fishing boat
+P28,004136_0,004136,container ship
+P29,004362_0,004362,fishing boat
+P30,005054_0,005054,general cargo ship
+P31,005556_0,005556,ore carrier
+P32,006626_0,006626,passenger ship
+P33,002626_0,002626,bulk cargo carrier
+P34,002557_1,002557,fishing boat
+P35,004142_0,004142,container ship
+P36,003134_0,003134,ore carrier
+P37,004411_1,004411,fishing boat
+P38,003138_0,003138,ore carrier
+P39,002774_0,002774,bulk cargo carrier
+P40,002165_0,002165,fishing boat
+P41,005542_0,005542,ore carrier
+P42,005500_0,005500,ore carrier
+P43,002630_0,002630,bulk cargo carrier
+P44,006472_0,006472,ore carrier
+P45,002627_0,002627,bulk cargo carrier
+P46,001140_0,001140,ore carrier
+P47,004134_0,004134,container ship
+P48,004578_0,004578,passenger ship
+P49,002558_0,002558,fishing boat
+P50,005392_0,005392,ore carrier
+P51,002700_2,002700,bulk cargo carrier
+P52,001575_0,001575,general cargo ship
+P53,000323_0,000323,ore carrier
+P54,002262_1,002262,ore carrier
+P55,002845_0,002845,bulk cargo carrier
+P56,006552_1,006552,fishing boat
+P57,002560_0,002560,container ship
+P58,006882_0,006882,fishing boat
+P59,005195_0,005195,bulk cargo carrier
+P60,002402_1,002402,ore carrier
+P61,001271_0,001271,ore carrier
+P62,004323_0,004323,fishing boat
+P63,004374_0,004374,fishing boat
+P64,006808_0,006808,fishing boat
+P65,002631_1,002631,bulk cargo carrier
+P66,005532_0,005532,ore carrier
+P67,000313_0,000313,ore carrier
+P68,001578_1,001578,general cargo ship
+P69,004361_0,004361,fishing boat
+P70,002637_0,002637,ore carrier
+P71,000276_0,000276,ore carrier
+P72,002512_2,002512,fishing boat
+P73,003125_0,003125,ore carrier
+P74,000062_0,000062,ore carrier
+P75,005711_0,005711,ore carrier
+P76,002095_0,002095,passenger ship
+P77,002754_2,002754,bulk cargo carrier
+P78,001595_0,001595,general cargo ship
+P79,006090_0,006090,bulk cargo carrier
+P80,002874_0,002874,bulk cargo carrier
+P81,002401_1,002401,ore carrier
+P82,006304_0,006304,bulk cargo carrier
+P83,002638_1,002638,ore carrier
+P84,002713_1,002713,bulk cargo carrier
+P85,001260_0,001260,ore carrier
+P86,002632_1,002632,bulk cargo carrier
+P87,005680_0,005680,ore carrier
+P88,006290_0,006290,passenger ship
+P89,004319_0,004319,fishing boat
+P90,001995_1,001995,bulk cargo carrier
+P91,004230_0,004230,fishing boat
+P92,003127_0,003127,ore carrier
+P93,005495_0,005495,ore carrier
+P94,004577_0,004577,passenger ship
+P95,005533_0,005533,ore carrier
+P96,002600_1,002600,ore carrier
+P97,000679_0,000679,bulk cargo carrier
+P98,006556_1,006556,fishing boat
+P99,006785_0,006785,fishing boat
+P100,006213_0,006213,container ship
+P101,006796_0,006796,fishing boat
+P102,002510_0,002510,fishing boat
+P103,006806_0,006806,fishing boat
+P104,000294_0,000294,ore carrier
+P105,001509_0,001509,bulk cargo carrier
+P106,004329_0,004329,fishing boat
+P107,006344_0,006344,ore carrier
+P108,004576_0,004576,passenger ship
+P109,002634_1,002634,bulk cargo carrier
+P110,002870_0,002870,bulk cargo carrier
+P111,000365_0,000365,ore carrier
+P112,005428_0,005428,ore carrier
+P113,005530_0,005530,ore carrier
+P114,006620_0,006620,passenger ship
+P115,006634_1,006634,fishing boat
+P116,000683_0,000683,bulk cargo carrier
+P117,004364_0,004364,fishing boat
+P118,006867_0,006867,fishing boat
+P119,003140_0,003140,ore carrier
+P120,001287_0,001287,ore carrier
+P121,006284_0,006284,passenger ship
+P122,004370_0,004370,fishing boat
+P123,006567_1,006567,fishing boat
+P124,002765_2,002765,bulk cargo carrier
+P125,002594_1,002594,ore carrier
+P126,000681_0,000681,bulk cargo carrier
+P127,006983_0,006983,fishing boat
+P128,002195_0,002195,fishing boat
+P129,004402_0,004402,fishing boat
+P130,002170_0,002170,fishing boat
+P131,005197_0,005197,bulk cargo carrier
+P132,002555_1,002555,fishing boat
+P133,001519_0,001519,bulk cargo carrier
+P134,002157_1,002157,fishing boat
+P135,004214_1,004214,fishing boat
+P136,006300_0,006300,passenger ship
+P137,006207_0,006207,container ship
+P138,005038_0,005038,general cargo ship
+P139,002559_1,002559,container ship
+P140,004516_1,004516,fishing boat
+P141,000071_0,000071,ore carrier

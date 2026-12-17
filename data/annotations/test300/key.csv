@@ -1,0 +1,301 @@
+ann_id,crop_id,img_id,cls
+T001,001032_0,001032,passenger ship
+T002,006667_0,006667,passenger ship
+T003,004585_0,004585,passenger ship
+T004,004653_0,004653,general cargo ship
+T005,002617_0,002617,passenger ship
+T006,005892_0,005892,general cargo ship
+T007,002974_1,002974,ore carrier
+T008,003863_0,003863,container ship
+T009,003555_0,003555,bulk cargo carrier
+T010,002424_0,002424,ore carrier
+T011,004125_0,004125,container ship
+T012,002488_0,002488,fishing boat
+T013,002299_1,002299,ore carrier
+T014,004063_0,004063,container ship
+T015,002109_1,002109,fishing boat
+T016,003851_0,003851,container ship
+T017,004216_0,004216,fishing boat
+T018,002454_0,002454,bulk cargo carrier
+T019,002458_0,002458,bulk cargo carrier
+T020,006672_1,006672,passenger ship
+T021,006731_0,006731,fishing boat
+T022,003989_0,003989,container ship
+T023,003013_0,003013,general cargo ship
+T024,003875_0,003875,container ship
+T025,001335_0,001335,bulk cargo carrier
+T026,003063_0,003063,bulk cargo carrier
+T027,002219_1,002219,bulk cargo carrier
+T028,000335_0,000335,ore carrier
+T029,006687_0,006687,passenger ship
+T030,002393_0,002393,fishing boat
+T031,004118_0,004118,container ship
+T032,003998_1,003998,ore carrier
+T033,002366_0,002366,ore carrier
+T034,001328_0,001328,bulk cargo carrier
+T035,004091_0,004091,fishing boat
+T036,006649_0,006649,passenger ship
+T037,006536_0,006536,bulk cargo carrier
+T038,004834_0,004834,general cargo ship
+T039,003034_0,003034,general cargo ship
+T040,003183_0,003183,ore carrier
+T041,006991_0,006991,fishing boat
+T042,006654_0,006654,passenger ship
+T043,006936_0,006936,container ship
+T044,002786_0,002786,bulk cargo carrier
+T045,006599_0,006599,passenger ship
+T046,002803_0,002803,bulk cargo carrier
+T047,002235_1,002235,passenger ship
+T048,004677_0,004677,general cargo ship
+T049,003896_0,003896,container ship
+T050,004153_0,004153,container ship
+T051,004541_0,004541,passenger ship
+T052,003159_0,003159,ore carrier
+T053,003083_0,003083,ore carrier
+T054,000980_1,000980,general cargo ship
+T055,004546_0,004546,passenger ship
+T056,001487_0,001487,bulk cargo carrier
+T057,004988_0,004988,general cargo ship
+T058,004383_0,004383,fishing boat
+T059,002285_1,002285,bulk cargo carrier
+T060,003901_0,003901,container ship
+T061,004895_0,004895,general cargo ship
+T062,005108_0,005108,bulk cargo carrier
+T063,004194_0,004194,fishing boat
+T064,005978_0,005978,general cargo ship
+T065,000113_0,000113,ore carrier
+T066,004562_0,004562,passenger ship
+T067,004593_0,004593,passenger ship
+T068,006443_0,006443,bulk cargo carrier
+T069,003814_0,003814,container ship
+T070,003960_1,003960,container ship
+T071,006421_0,006421,bulk cargo carrier
+T072,006684_0,006684,passenger ship
+T073,002120_0,002120,fishing boat
+T074,003553_0,003553,bulk cargo carrier
+T075,004567_0,004567,passenger ship
+T076,004662_2,004662,fishing boat
+T077,003039_0,003039,general cargo ship
+T078,003430_0,003430,ore carrier
+T079,003975_0,003975,container ship
+T080,003845_0,003845,fishing boat
+T081,004100_0,004100,container ship
+T082,004781_1,004781,general cargo ship
+T083,003686_0,003686,bulk cargo carrier
+T084,001794_1,001794,bulk cargo carrier
+T085,006475_0,006475,bulk cargo carrier
+T086,002990_1,002990,fishing boat
+T087,005665_0,005665,ore carrier
+T088,006388_0,006388,bulk cargo carrier
+T089,003951_0,003951,container ship
+T090,005620_0,005620,ore carrier
+T091,004755_0,004755,general cargo ship
+T092,005959_0,005959,general cargo ship
+T093,005166_1,005166,fishing boat
+T094,006673_0,006673,passenger ship
+T095,005577_0,005577,ore carrier
+T096,004492_0,004492,fishing boat
+T097,003801_0,003801,bulk cargo carrier
+T098,002373_2,002373,bulk cargo carrier
+T099,003623_1,003623,fishing boat
+T100,005606_0,005606,ore carrier
+T101,006767_0,006767,passenger ship
+T102,005081_0,005081,general cargo ship
+T103,004645_0,004645,general cargo ship
+T104,001543_0,001543,general cargo ship
+T105,002802_1,002802,bulk cargo carrier
+T106,002109_3,002109,fishing boat
+T107,002269_0,002269,bulk cargo carrier
+T108,003853_0,003853,fishing boat
+T109,003403_0,003403,ore carrier
+T110,002289_1,002289,bulk cargo carrier
+T111,005755_0,005755,general cargo ship
+T112,003569_0,003569,bulk cargo carrier
+T113,001026_0,001026,passenger ship
+T114,006646_0,006646,passenger ship
+T115,006596_0,006596,passenger ship
+T116,005234_0,005234,fishing boat
+T117,002472_1,002472,ore carrier
+T118,002473_0,002473,bulk cargo carrier
+T119,002187_0,002187,fishing boat
+T120,004056_0,004056,container ship
+T121,002378_2,002378,ore carrier
+T122,005086_0,005086,general cargo ship
+T123,006600_0,006600,passenger ship
+T124,006844_0,006844,fishing boat
+T125,002234_1,002234,ore carrier
+T126,002988_0,002988,passenger ship
+T127,002369_1,002369,ore carrier
+T128,004572_0,004572,passenger ship
+T129,005673_0,005673,ore carrier
+T130,002470_0,002470,ore carrier
+T131,003823_2,003823,fishing boat
+T132,003307_0,003307,ore carrier
+T133,004767_0,004767,general cargo ship
+T134,003991_0,003991,container ship
+T135,006666_0,006666,passenger ship
+T136,001433_1,001433,bulk cargo carrier
+T137,002254_0,002254,bulk cargo carrier
+T138,002672_2,002672,fishing boat
+T139,001319_0,001319,bulk cargo carrier
+T140,004570_0,004570,passenger ship
+T141,006669_0,006669,passenger ship
+T142,006431_0,006431,bulk cargo carrier
+T143,002795_1,002795,fishing boat
+T144,004312_0,004312,fishing boat
+T145,004744_0,004744,fishing boat
+T146,003086_1,003086,ore carrier
+T147,004460_0,004460,fishing boat
+T148,004451_0,004451,fishing boat
+T149,001835_0,001835,container ship
+T150,003931_1,003931,fishing boat
+T151,005990_0,005990,general cargo ship
+T152,004030_0,004030,container ship
+T153,004307_0,004307,fishing boat
+T154,003110_0,003110,ore carrier
+T155,002443_0,002443,passenger ship
+T156,006482_0,006482,bulk cargo carrier
+T157,003940_0,003940,container ship
+T158,001935_0,001935,fishing boat
+T159,004900_0,004900,general cargo ship
+T160,004000_0,004000,container ship
+T161,004075_0,004075,container ship
+T162,003409_0,003409,ore carrier
+T163,004899_0,004899,general cargo ship
+T164,006463_0,006463,ore carrier
+T165,005761_0,005761,general cargo ship
+T166,004556_0,004556,passenger ship
+T167,006437_0,006437,bulk cargo carrier
+T168,004743_1,004743,fishing boat
+T169,003255_0,003255,ore carrier
+T170,004860_0,004860,general cargo ship
+T171,003908_0,003908,container ship
+T172,002938_0,002938,fishing boat
+T173,006716_0,006716,fishing boat
+T174,004057_0,004057,container ship
+T175,004681_0,004681,general cargo ship
+T176,003028_1,003028,ore carrier
+T177,002239_1,002239,ore carrier
+T178,003921_0,003921,container ship
+T179,003789_0,003789,bulk cargo carrier
+T180,004573_0,004573,passenger ship
+T181,001865_0,001865,container ship
+T182,006611_0,006611,passenger ship
+T183,005143_0,005143,bulk cargo carrier
+T184,002960_1,002960,ore carrier
+T185,003868_0,003868,fishing boat
+T186,004791_0,004791,general cargo ship
+T187,003702_0,003702,bulk cargo carrier
+T188,003314_1,003314,fishing boat
+T189,003244_0,003244,ore carrier
+T190,002542_0,002542,passenger ship
+T191,006640_1,006640,passenger ship
+T192,004048_0,004048,container ship
+T193,002422_0,002422,ore carrier
+T194,003384_0,003384,ore carrier
+T195,001810_0,001810,container ship
+T196,003947_0,003947,container ship
+T197,002975_1,002975,ore carrier
+T198,004581_0,004581,passenger ship
+T199,005912_0,005912,general cargo ship
+T200,000980_2,000980,general cargo ship
+T201,001493_0,001493,bulk cargo carrier
+T202,005284_0,005284,general cargo ship
+T203,002948_1,002948,ore carrier
+T204,002053_0,002053,general cargo ship
+T205,003885_0,003885,container ship
+T206,005030_0,005030,general cargo ship
+T207,002547_0,002547,passenger ship
+T208,001820_0,001820,container ship
+T209,003036_0,003036,general cargo ship
+T210,004779_1,004779,general cargo ship
+T211,001879_0,001879,container ship
+T212,003371_0,003371,ore carrier
+T213,001802_0,001802,container ship
+T214,004047_0,004047,container ship
+T215,004255_0,004255,fishing boat
+T216,001966_0,001966,general cargo ship
+T217,002374_0,002374,bulk cargo carrier
+T218,003866_2,003866,container ship
+T219,005886_0,005886,general cargo ship
+T220,006679_0,006679,passenger ship
+T221,004243_0,004243,fishing boat
+T222,004981_0,004981,general cargo ship
+T223,005406_0,005406,ore carrier
+T224,005159_0,005159,bulk cargo carrier
+T225,005928_0,005928,general cargo ship
+T226,002620_0,002620,fishing boat
+T227,004584_0,004584,passenger ship
+T228,006707_0,006707,passenger ship
+T229,003756_2,003756,fishing boat
+T230,006638_0,006638,passenger ship
+T231,003433_0,003433,ore carrier
+T232,004292_0,004292,fishing boat
+T233,002484_1,002484,general cargo ship
+T234,004760_0,004760,general cargo ship
+T235,005170_0,005170,bulk cargo carrier
+T236,003178_0,003178,ore carrier
+T237,003058_0,003058,bulk cargo carrier
+T238,002548_0,002548,passenger ship
+T239,004740_3,004740,general cargo ship
+T240,002050_0,002050,general cargo ship
+T241,002363_1,002363,ore carrier
+T242,002116_0,002116,fishing boat
+T243,006604_0,006604,passenger ship
+T244,002383_2,002383,ore carrier
+T245,003624_0,003624,fishing boat
+T246,003054_1,003054,ore carrier
+T247,006613_0,006613,passenger ship
+T248,001834_0,001834,container ship
+T249,003984_0,003984,container ship
+T250,006598_0,006598,passenger ship
+T251,002543_0,002543,passenger ship
+T252,005136_0,005136,bulk cargo carrier
+T253,002379_0,002379,ore carrier
+T254,001840_0,001840,container ship
+T255,003997_0,003997,container ship
+T256,005957_0,005957,general cargo ship
+T257,005933_0,005933,general cargo ship
+T258,002472_0,002472,bulk cargo carrier
+T259,003978_0,003978,container ship
+T260,005655_0,005655,ore carrier
+T261,001012_0,001012,passenger ship
+T262,006680_1,006680,passenger ship
+T263,006841_0,006841,fishing boat
+T264,006268_0,006268,passenger ship
+T265,005948_0,005948,general cargo ship
+T266,003858_0,003858,container ship
+T267,004669_0,004669,general cargo ship
+T268,001799_1,001799,bulk cargo carrier
+T269,002965_1,002965,ore carrier
+T270,002622_1,002622,passenger ship
+T271,002440_0,002440,general cargo ship
+T272,004558_0,004558,passenger ship
+T273,003914_0,003914,container ship
+T274,005215_0,005215,bulk cargo carrier
+T275,004174_0,004174,fishing boat
+T276,004722_0,004722,general cargo ship
+T277,003888_0,003888,container ship
+T278,004806_0,004806,general cargo ship
+T279,004094_2,004094,container ship
+T280,004525_0,004525,passenger ship
+T281,002370_2,002370,ore carrier
+T282,003854_0,003854,fishing boat
+T283,002959_1,002959,ore carrier
+T284,003845_1,003845,container ship
+T285,005161_0,005161,bulk cargo carrier
+T286,001817_0,001817,container ship
+T287,005113_0,005113,bulk cargo carrier
+T288,000219_0,000219,ore carrier
+T289,006462_0,006462,bulk cargo carrier
+T290,004084_0,004084,container ship
+T291,006924_0,006924,container ship
+T292,002983_0,002983,bulk cargo carrier
+T293,002278_1,002278,ore carrier
+T294,003399_1,003399,fishing boat
+T295,003317_2,003317,fishing boat
+T296,003842_0,003842,container ship
+T297,005884_0,005884,general cargo ship
+T298,003558_0,003558,bulk cargo carrier
+T299,004720_1,004720,fishing boat
+T300,004283_0,004283,fishing boat

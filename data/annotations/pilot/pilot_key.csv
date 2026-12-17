@@ -1,0 +1,23 @@
+pilot_id,crop_id,img_id,cls
+P01,006204_0,006204,container ship
+P02,002842_2,002842,bulk cargo carrier
+P03,001574_0,001574,general cargo ship
+P04,002560_1,002560,fishing boat
+P05,006279_0,006279,passenger ship
+P06,006568_1,006568,fishing boat
+P07,004412_0,004412,fishing boat
+P08,000268_0,000268,ore carrier
+P09,003136_0,003136,ore carrier
+P10,000682_1,000682,bulk cargo carrier
+P11,005706_0,005706,ore carrier
+P12,005066_1,005066,bulk cargo carrier
+P13,005531_0,005531,ore carrier
+P14,005565_0,005565,ore carrier
+P15,002162_2,002162,fishing boat
+P16,002715_0,002715,bulk cargo carrier
+P17,002633_1,002633,bulk cargo carrier
+P18,006984_1,006984,fishing boat
+P19,004368_0,004368,fishing boat
+P20,000093_0,000093,ore carrier
+P21,004394_0,004394,fishing boat
+P22,001284_0,001284,ore carrier

@@ -1,0 +1,120 @@
+ann_id,crop_id,img_id,cls
+R001,006033_0,006033,general cargo ship
+R002,002642_1,002642,fishing boat
+R003,000311_0,000311,ore carrier
+R004,006864_0,006864,fishing boat
+R005,004211_1,004211,fishing boat
+R006,002100_0,002100,passenger ship
+R007,002598_1,002598,ore carrier
+R008,002101_0,002101,passenger ship
+R009,004221_0,004221,fishing boat
+R010,001021_0,001021,passenger ship
+R011,006495_0,006495,bulk cargo carrier
+R012,004212_1,004212,fishing boat
+R013,001357_0,001357,bulk cargo carrier
+R014,001523_0,001523,bulk cargo carrier
+R015,001023_0,001023,passenger ship
+R016,002775_1,002775,bulk cargo carrier
+R017,002556_1,002556,fishing boat
+R018,006633_0,006633,passenger ship
+R019,005318_0,005318,ore carrier
+R020,005360_0,005360,ore carrier
+R021,002745_1,002745,fishing boat
+R022,001015_0,001015,passenger ship
+R023,005307_0,005307,general cargo ship
+R024,002628_0,002628,bulk cargo carrier
+R025,004213_2,004213,fishing boat
+R026,002400_0,002400,ore carrier
+R027,006263_0,006263,fishing boat
+R028,005310_0,005310,fishing boat
+R029,002758_1,002758,bulk cargo carrier
+R030,006786_0,006786,fishing boat
+R031,002638_0,002638,passenger ship
+R032,006051_0,006051,bulk cargo carrier
+R033,006064_0,006064,bulk cargo carrier
+R034,004145_0,004145,container ship
+R035,003126_0,003126,ore carrier
+R036,005049_0,005049,general cargo ship
+R037,000065_0,000065,ore carrier
+R038,006256_0,006256,fishing boat
+R039,000055_0,000055,ore carrier
+R040,001208_0,001208,ore carrier
+R041,006874_0,006874,fishing boat
+R042,004331_0,004331,fishing boat
+R043,006013_0,006013,general cargo ship
+R044,001120_0,001120,ore carrier
+R045,002262_0,002262,bulk cargo carrier
+R046,003514_2,003514,bulk cargo carrier
+R047,006637_0,006637,passenger ship
+R048,000298_0,000298,ore carrier
+R049,001728_0,001728,container ship
+R050,004363_0,004363,fishing boat
+R051,003122_0,003122,ore carrier
+R052,006352_0,006352,ore carrier
+R053,002772_1,002772,fishing boat
+R054,004298_0,004298,fishing boat
+R055,002522_2,002522,fishing boat
+R056,004912_0,004912,general cargo ship
+R057,006618_1,006618,passenger ship
+R058,005233_0,005233,fishing boat
+R059,004135_0,004135,container ship
+R060,002744_0,002744,fishing boat
+R061,002099_0,002099,passenger ship
+R062,004613_0,004613,general cargo ship
+R063,004229_0,004229,fishing boat
+R064,002555_0,002555,fishing boat
+R065,001512_0,001512,general cargo ship
+R066,002629_0,002629,bulk cargo carrier
+R067,005186_0,005186,bulk cargo carrier
+R068,001753_0,001753,container ship
+R069,002602_1,002602,ore carrier
+R070,002402_0,002402,passenger ship
+R071,005031_0,005031,general cargo ship
+R072,002517_1,002517,fishing boat
+R073,002589_0,002589,fishing boat
+R074,006798_0,006798,fishing boat
+R075,001515_0,001515,general cargo ship
+R076,002527_2,002527,fishing boat
+R077,002400_1,002400,passenger ship
+R078,005280_0,005280,fishing boat
+R079,006620_1,006620,fishing boat
+R080,002599_1,002599,ore carrier
+R081,004138_0,004138,container ship
+R082,000060_0,000060,ore carrier
+R083,004977_0,004977,general cargo ship
+R084,002045_0,002045,general cargo ship
+R085,004332_0,004332,fishing boat
+R086,002557_0,002557,fishing boat
+R087,001702_0,001702,container ship
+R088,002644_2,002644,fishing boat
+R089,003662_0,003662,bulk cargo carrier
+R090,002595_1,002595,fishing boat
+R091,005249_0,005249,fishing boat
+R092,006072_0,006072,bulk cargo carrier
+R093,001960_0,001960,general cargo ship
+R094,005864_0,005864,general cargo ship
+R095,002404_1,002404,ore carrier
+R096,002650_1,002650,fishing boat
+R097,006886_0,006886,fishing boat
+R098,005193_0,005193,bulk cargo carrier
+R099,002508_1,002508,passenger ship
+R100,005267_0,005267,fishing boat
+R101,002637_1,002637,passenger ship
+R102,001531_0,001531,general cargo ship
+R103,000316_0,000316,ore carrier
+R104,006519_0,006519,bulk cargo carrier
+R105,003484_0,003484,bulk cargo carrier
+R106,003124_0,003124,ore carrier
+R107,004295_0,004295,fishing boat
+R108,002194_0,002194,fishing boat
+R109,002771_2,002771,bulk cargo carrier
+R110,002601_0,002601,fishing boat
+R111,001358_0,001358,bulk cargo carrier
+R112,005396_0,005396,ore carrier
+R113,006259_0,006259,fishing boat
+R114,005056_0,005056,general cargo ship
+R115,006794_0,006794,fishing boat
+R116,002401_0,002401,passenger ship
+R117,006505_0,006505,bulk cargo carrier
+R118,006627_0,006627,passenger ship
+R119,002503_0,002503,passenger ship
