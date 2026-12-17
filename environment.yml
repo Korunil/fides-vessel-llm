@@ -1,0 +1,24 @@
+# Environment for fides-vessel-llm (Python 3.11, CUDA 12.1 build of PyTorch).
+# Versions are those with which all results were produced.
+# Create with:  conda env create -f environment.yml   then:  conda activate fides
+name: fides
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - torch==2.5.1
+      - torchvision==0.20.1     # image processors of the Qwen-VL models
+      - transformers==5.8.0
+      - accelerate==1.13.0      # device_map loading (steps 05, 07, 21)
+      - peft==0.22.0            # LoRA baselines (step 07)
+      - bitsandbytes==0.49.2    # 4-bit loading of the 8B models (step 05, --4bit only)
+      - numpy==2.3.5
+      - pandas==2.2.3           # figures/make_figures.py
+      - matplotlib==3.10.8
+      - pillow==12.3.0
+      - tqdm==4.67.3
+      - sentencepiece==0.2.1
+      - protobuf==6.32.1

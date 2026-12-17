@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below and this repository."
+title: "fides-vessel-llm: FIDES, Faithful IDentification and Evidence-based explanation of Ships with a multimodal LLM"
+type: software
+authors:
+  - family-names: Korupoju
+    given-names: Anil Kumar
+    affiliation: "Research and Development, Indian Register of Shipping, Mumbai, India"
+    email: anil.korupoju@irclass.org
+repository-code: "https://github.com/Korunil/fides-vessel-llm"
+license: Apache-2.0
+version: "1.1.0"
+date-released: "2026-12-17"
+keywords:
+  - multimodal large language model
+  - vessel traffic services
+  - ship identification
+  - faithful explanation
+  - SeaShips
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Korupoju
+      given-names: Anil Kumar
+  title: "An evidence-routed multimodal large language model for faithful identification and explanation of ships in vessel traffic surveillance"
+  journal: "Ocean Engineering"
+  notes: "Submitted. Volume, pages and DOI to be added on publication."

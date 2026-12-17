@@ -1,0 +1,4 @@
+img_id,label,answer,other_class,covered_pct,oth_px0,oth_py0,oth_px1,oth_py1,tgt_px0,tgt_py0,tgt_px1,tgt_py1
+002318,ore carrier,bulk cargo carrier,bulk cargo carrier,100,45.8,126.3,765.6,249.1,173.0,172.1,765.6,228.4
+002410,ore carrier,fishing boat,fishing boat,45,66.2,169.2,224.1,211.1,0.4,158.0,177.8,196.3
+002437,general cargo ship,bulk cargo carrier,bulk cargo carrier,78,279.5,100.7,765.6,197.6,293.5,117.8,702.2,219.5
