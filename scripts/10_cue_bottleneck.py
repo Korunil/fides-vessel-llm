@@ -371,7 +371,7 @@ def main():
           "it is cited when calibrated P(present) >= 0.5 and its weight for the predicted class is positive "
           f"(at most {a.cite_max}, largest contribution first). Threshold = the raw P(yes) where calibrated P = 0.5. "
           "Non-citable cues still enter the decision layer.", "",
-          "| Cue | Training AUROC | Citable | Threshold (training annotations) | Cited | Supported (P) | Hallucinated (A) | "
+          "| Cue | Non-test AUROC | Citable | Threshold (training annotations) | Cited | Supported (P) | Hallucinated (A) | "
           "Not verifiable (N) | Balanced acc. on test300 at threshold |",
           "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
     for q in CUES:
@@ -392,7 +392,7 @@ def main():
                   f"supported {tot['P'] / n:.0%}, hallucinated {tot['A'] / n:.0%}, not verifiable {tot['N'] / n:.0%} "
                   f"(unsupported = hallucinated + not verifiable = {(tot['A'] + tot['N']) / n:.0%})."]
         L.append("Crops citing nothing: " + str(sum(1 for c in ann_te if not cite[c])) + ".")
-    L += ["", "## Sensitivity: citability cut-off (training AUROC)", "",
+    L += ["", "## Sensitivity: citability cut-off (non-test AUROC)", "",
           "| Cut-off | Citable cues | Citations per crop | Supported | Hallucinated | Unsupported | Crops citing nothing |",
           "| --- | --- | --- | --- | --- | --- | --- |"]
     for m in (0.0, 0.6, 0.7, 0.75, 0.8, 0.85, 0.9):

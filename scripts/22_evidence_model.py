@@ -14,7 +14,7 @@ One frozen forward pass of the VLM (the Step-11 hidden states + the Step-16 clas
                   distilled into ridge heads on ONE hidden state -> cue scores for every crop in a single
                   pass. Layer and ridge strength by 5-fold block CV on the training crops. Each cue is then
                   calibrated on annotated non-test crops (base-rate Platt, as Step 10); a cue is used only with
-                  >= --min-ann present and absent annotations and cited only with training AUROC >= 0.75.
+                  >= --min-ann present and absent annotations and cited only with non-test AUROC >= 0.75.
   2 evidence      E = cue probabilities @ Wc + b        (the cue bottleneck; this is what gets cited)
   3 residual      R = [own class word scores, hidden states, DINOv2] @ Wr   (the Step 16/19 readout repair)
                   logits = E + R, fitted jointly; Wr carries its own L2 penalty. Sweeping that penalty gives

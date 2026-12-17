@@ -3,7 +3,7 @@
 
 Reads the 'per_cue' block that Step 22 writes to evidence_summary.json (Step 22 of 5 Dec or later) and tabulates,
 for each of the sixteen cues: on how many splits it was usable and citable, its annotated present/absent counts used
-for calibration, its training and test AUROC against the annotations, and the cross-validated correlation of its
+for calibration, its non-test and test AUROC against the annotations, and the cross-validated correlation of its
 distilled head with the teacher (mean, min-max over splits). Also lists the usable and citable cues per split.
 
 Usage (from D:\\FIDES):
@@ -40,10 +40,10 @@ def main():
     cues = list(S[0][1]["per_cue"])
     L = ["# Per-cue diagnostics over splits", "",
          f"Splits: {', '.join(n for n, _ in S)}. Usable: at least 5 present and 5 absent calibration annotations; "
-         "citable: usable and training AUROC >= 0.75. AUROC against the annotations (train = calibration crops; "
+         "citable: usable and non-test AUROC >= 0.75. AUROC against the annotations (non-test = calibration crops; "
          "test = annotated test crops); r = 5-fold block-CV correlation of the distilled head with the teacher. "
          "Values: mean (min–max) over splits.", "",
-         "| Cue | Usable (splits) | Citable (splits) | Calibration P/A (seed 0) | AUROC train | AUROC test | Distillation r |",
+         "| Cue | Usable (splits) | Citable (splits) | Calibration P/A (seed 0) | AUROC non-test | AUROC test | Distillation r |",
          "| --- | --- | --- | --- | --- | --- | --- |"]
     rows = {}
     for q in cues:
