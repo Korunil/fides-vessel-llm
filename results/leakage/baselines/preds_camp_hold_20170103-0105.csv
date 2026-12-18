@@ -1,0 +1,1755 @@
+crop_id,img_id,label,nn1_dinov2_base,probe_dinov2_base,probe_dinov2_giant,probe_llm
+000001_0,000001,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000002_0,000002,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000003_0,000003,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+000006_0,000006,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000007_0,000007,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000008_0,000008,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000009_0,000009,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000046_0,000046,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000047_0,000047,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000048_0,000048,ore carrier,ore carrier,ore carrier,ore carrier,fishing boat
+000049_0,000049,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000050_0,000050,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000051_0,000051,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000052_0,000052,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000053_0,000053,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000054_0,000054,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000055_0,000055,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000056_0,000056,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000057_0,000057,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000058_0,000058,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000059_0,000059,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000060_0,000060,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000061_0,000061,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000062_0,000062,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000063_0,000063,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000064_0,000064,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000065_0,000065,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000066_0,000066,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000067_0,000067,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000068_0,000068,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000069_0,000069,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000070_0,000070,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000071_0,000071,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000113_0,000113,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+000114_0,000114,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000115_0,000115,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000116_0,000116,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000117_0,000117,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000118_0,000118,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000119_0,000119,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000120_0,000120,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000121_0,000121,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000122_0,000122,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000123_0,000123,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000124_0,000124,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000125_0,000125,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000126_0,000126,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000127_0,000127,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+000128_0,000128,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000129_0,000129,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000130_0,000130,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000131_0,000131,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000132_0,000132,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000133_0,000133,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000134_0,000134,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000135_0,000135,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000136_0,000136,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000137_0,000137,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000138_0,000138,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000139_0,000139,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000140_0,000140,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000159_0,000159,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000160_0,000160,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000161_0,000161,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000162_0,000162,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000177_0,000177,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000178_0,000178,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000179_0,000179,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000180_0,000180,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000181_0,000181,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000183_0,000183,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000184_0,000184,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000186_0,000186,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000188_0,000188,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000189_0,000189,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000190_0,000190,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000195_0,000195,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000196_0,000196,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000205_0,000205,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000206_0,000206,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000210_0,000210,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000211_0,000211,ore carrier,ore carrier,ore carrier,bulk cargo carrier,ore carrier
+000212_0,000212,ore carrier,ore carrier,ore carrier,bulk cargo carrier,bulk cargo carrier
+000213_0,000213,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+000215_0,000215,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000217_0,000217,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000218_0,000218,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000219_0,000219,ore carrier,ore carrier,ore carrier,ore carrier,general cargo ship
+000220_0,000220,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000221_0,000221,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+000229_0,000229,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000230_0,000230,ore carrier,ore carrier,ore carrier,bulk cargo carrier,bulk cargo carrier
+000231_0,000231,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000232_0,000232,ore carrier,ore carrier,ore carrier,bulk cargo carrier,bulk cargo carrier
+000233_0,000233,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000235_0,000235,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000237_0,000237,ore carrier,ore carrier,general cargo ship,ore carrier,ore carrier
+000238_0,000238,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000239_0,000239,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000247_0,000247,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+000249_0,000249,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000250_0,000250,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000256_0,000256,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000257_0,000257,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000258_0,000258,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000259_0,000259,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000260_0,000260,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000261_0,000261,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000262_0,000262,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000263_0,000263,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000264_0,000264,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000265_0,000265,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000266_0,000266,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000267_0,000267,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000268_0,000268,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000269_0,000269,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000270_0,000270,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000271_0,000271,ore carrier,ore carrier,general cargo ship,ore carrier,ore carrier
+000272_0,000272,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000273_0,000273,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000274_0,000274,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000275_0,000275,ore carrier,ore carrier,ore carrier,ore carrier,fishing boat
+000276_0,000276,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000277_0,000277,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000277_1,000277,ore carrier,general cargo ship,general cargo ship,ore carrier,ore carrier
+000278_0,000278,ore carrier,general cargo ship,general cargo ship,ore carrier,ore carrier
+000278_1,000278,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000279_0,000279,ore carrier,general cargo ship,general cargo ship,ore carrier,ore carrier
+000279_1,000279,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000280_0,000280,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000281_0,000281,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000282_0,000282,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000283_0,000283,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000284_0,000284,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000285_0,000285,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000286_0,000286,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000287_0,000287,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000288_0,000288,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000289_0,000289,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000290_0,000290,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000291_0,000291,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+000292_0,000292,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000293_0,000293,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000294_0,000294,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000295_0,000295,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000296_0,000296,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000297_0,000297,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000298_0,000298,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000299_0,000299,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000300_0,000300,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000301_0,000301,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000302_0,000302,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000303_0,000303,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000304_0,000304,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000305_0,000305,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+000306_0,000306,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000307_0,000307,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000308_0,000308,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000309_0,000309,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000310_0,000310,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+000311_0,000311,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000312_0,000312,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000313_0,000313,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+000314_0,000314,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000315_0,000315,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000316_0,000316,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+000317_0,000317,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000318_0,000318,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000319_0,000319,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000320_0,000320,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000321_0,000321,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+000322_0,000322,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000323_0,000323,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000324_0,000324,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000325_0,000325,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000326_0,000326,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000327_0,000327,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000328_0,000328,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+000329_0,000329,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000330_0,000330,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+000331_0,000331,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+000332_0,000332,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+000333_0,000333,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+000334_0,000334,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000335_0,000335,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000336_0,000336,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000337_0,000337,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+000338_0,000338,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000339_0,000339,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+000350_0,000350,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000351_0,000351,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000352_0,000352,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000353_0,000353,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000353_1,000353,bulk cargo carrier,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier
+000354_0,000354,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000355_0,000355,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000355_1,000355,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+000356_0,000356,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000356_1,000356,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+000357_0,000357,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000357_1,000357,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+000358_0,000358,bulk cargo carrier,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier
+000358_1,000358,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000359_0,000359,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000360_0,000360,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000361_0,000361,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000362_0,000362,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000362_1,000362,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship,fishing boat
+000363_0,000363,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+000363_1,000363,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000364_0,000364,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000364_1,000364,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship,bulk cargo carrier
+000365_0,000365,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000366_0,000366,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000367_0,000367,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000368_0,000368,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000369_0,000369,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000370_0,000370,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000371_0,000371,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000372_0,000372,ore carrier,general cargo ship,general cargo ship,ore carrier,ore carrier
+000373_0,000373,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000374_0,000374,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+000431_0,000431,general cargo ship,general cargo ship,general cargo ship,container ship,fishing boat
+000437_0,000437,general cargo ship,container ship,general cargo ship,general cargo ship,general cargo ship
+000438_0,000438,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000439_0,000439,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000476_0,000476,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+000484_0,000484,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000485_0,000485,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000486_0,000486,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000487_0,000487,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000488_0,000488,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000489_0,000489,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000490_0,000490,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000496_0,000496,general cargo ship,general cargo ship,general cargo ship,general cargo ship,bulk cargo carrier
+000497_0,000497,general cargo ship,general cargo ship,general cargo ship,general cargo ship,ore carrier
+000498_0,000498,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000507_0,000507,general cargo ship,container ship,general cargo ship,general cargo ship,bulk cargo carrier
+000508_0,000508,general cargo ship,container ship,general cargo ship,general cargo ship,bulk cargo carrier
+000509_0,000509,general cargo ship,container ship,container ship,general cargo ship,ore carrier
+000510_0,000510,general cargo ship,general cargo ship,general cargo ship,general cargo ship,bulk cargo carrier
+000514_0,000514,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000515_0,000515,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000516_0,000516,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000517_0,000517,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000518_0,000518,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000519_0,000519,general cargo ship,general cargo ship,general cargo ship,general cargo ship,bulk cargo carrier
+000520_0,000520,general cargo ship,container ship,general cargo ship,general cargo ship,bulk cargo carrier
+000530_0,000530,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000531_0,000531,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000532_0,000532,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000533_0,000533,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000534_0,000534,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000535_0,000535,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000536_0,000536,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000537_0,000537,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000537_1,000537,bulk cargo carrier,bulk cargo carrier,general cargo ship,fishing boat,fishing boat
+000538_0,000538,bulk cargo carrier,ore carrier,fishing boat,fishing boat,fishing boat
+000538_1,000538,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000539_0,000539,bulk cargo carrier,bulk cargo carrier,general cargo ship,fishing boat,fishing boat
+000539_1,000539,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000540_0,000540,bulk cargo carrier,bulk cargo carrier,general cargo ship,fishing boat,fishing boat
+000540_1,000540,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000541_0,000541,bulk cargo carrier,bulk cargo carrier,general cargo ship,fishing boat,fishing boat
+000541_1,000541,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000542_0,000542,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+000543_0,000543,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000544_0,000544,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000545_0,000545,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000545_1,000545,bulk cargo carrier,fishing boat,fishing boat,fishing boat,fishing boat
+000546_0,000546,bulk cargo carrier,fishing boat,fishing boat,fishing boat,fishing boat
+000546_1,000546,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000547_0,000547,bulk cargo carrier,fishing boat,general cargo ship,fishing boat,fishing boat
+000547_1,000547,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000548_0,000548,bulk cargo carrier,fishing boat,fishing boat,fishing boat,fishing boat
+000548_1,000548,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000549_0,000549,bulk cargo carrier,bulk cargo carrier,fishing boat,fishing boat,fishing boat
+000549_1,000549,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000550_0,000550,bulk cargo carrier,bulk cargo carrier,general cargo ship,fishing boat,fishing boat
+000550_1,000550,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000551_0,000551,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+000552_0,000552,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000552_1,000552,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+000553_0,000553,bulk cargo carrier,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship
+000553_1,000553,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000554_0,000554,bulk cargo carrier,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship
+000554_1,000554,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000555_0,000555,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+000555_1,000555,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000556_0,000556,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000557_0,000557,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000558_0,000558,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000559_0,000559,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000560_0,000560,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000561_0,000561,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000562_0,000562,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000670_0,000670,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+000671_0,000671,bulk cargo carrier,ore carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier
+000679_0,000679,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+000679_1,000679,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,fishing boat
+000679_2,000679,container ship,fishing boat,fishing boat,container ship,fishing boat
+000680_0,000680,container ship,container ship,container ship,container ship,fishing boat
+000680_1,000680,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+000680_2,000680,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+000681_0,000681,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+000681_1,000681,bulk cargo carrier,bulk cargo carrier,fishing boat,bulk cargo carrier,fishing boat
+000682_0,000682,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+000682_1,000682,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+000683_0,000683,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+000683_1,000683,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+000687_0,000687,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+000688_0,000688,bulk cargo carrier,bulk cargo carrier,ore carrier,fishing boat,fishing boat
+000774_0,000774,bulk cargo carrier,bulk cargo carrier,general cargo ship,ore carrier,general cargo ship
+000775_0,000775,bulk cargo carrier,bulk cargo carrier,ore carrier,ore carrier,general cargo ship
+000776_0,000776,bulk cargo carrier,bulk cargo carrier,general cargo ship,ore carrier,general cargo ship
+000777_0,000777,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+000778_0,000778,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+000966_0,000966,fishing boat,container ship,container ship,passenger ship,passenger ship
+000966_1,000966,fishing boat,bulk cargo carrier,general cargo ship,bulk cargo carrier,passenger ship
+000967_0,000967,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000968_0,000968,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000969_0,000969,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000970_0,000970,fishing boat,fishing boat,fishing boat,fishing boat,general cargo ship
+000971_0,000971,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000972_0,000972,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000973_0,000973,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000974_0,000974,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000975_0,000975,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000976_0,000976,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000977_0,000977,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000978_0,000978,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000979_0,000979,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000980_0,000980,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000980_1,000980,general cargo ship,passenger ship,fishing boat,fishing boat,fishing boat
+000980_2,000980,general cargo ship,general cargo ship,general cargo ship,fishing boat,fishing boat
+000989_0,000989,fishing boat,ore carrier,fishing boat,passenger ship,fishing boat
+000990_0,000990,fishing boat,ore carrier,fishing boat,passenger ship,fishing boat
+000991_0,000991,fishing boat,fishing boat,passenger ship,passenger ship,fishing boat
+000992_0,000992,passenger ship,general cargo ship,general cargo ship,passenger ship,passenger ship
+000992_1,000992,passenger ship,fishing boat,fishing boat,fishing boat,fishing boat
+000993_0,000993,passenger ship,passenger ship,fishing boat,fishing boat,fishing boat
+000994_0,000994,passenger ship,ore carrier,passenger ship,passenger ship,fishing boat
+000995_0,000995,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+000996_0,000996,passenger ship,passenger ship,passenger ship,fishing boat,fishing boat
+000997_0,000997,passenger ship,ore carrier,passenger ship,fishing boat,fishing boat
+000997_1,000997,passenger ship,general cargo ship,general cargo ship,container ship,fishing boat
+000998_0,000998,passenger ship,general cargo ship,passenger ship,passenger ship,passenger ship
+000998_1,000998,passenger ship,fishing boat,fishing boat,fishing boat,fishing boat
+000999_0,000999,passenger ship,general cargo ship,general cargo ship,passenger ship,fishing boat
+000999_1,000999,passenger ship,general cargo ship,passenger ship,fishing boat,fishing boat
+001009_0,001009,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001010_0,001010,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001011_0,001011,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001012_0,001012,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001013_0,001013,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001014_0,001014,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001015_0,001015,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001016_0,001016,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001017_0,001017,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001018_0,001018,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001019_0,001019,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001019_1,001019,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001020_0,001020,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001020_1,001020,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001021_0,001021,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001022_0,001022,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001022_1,001022,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001023_0,001023,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001023_1,001023,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001024_0,001024,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001024_1,001024,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001025_0,001025,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001025_1,001025,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001026_0,001026,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001027_0,001027,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001028_0,001028,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001029_0,001029,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001030_0,001030,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001031_0,001031,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001032_0,001032,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001033_0,001033,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001034_0,001034,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001035_0,001035,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+001036_0,001036,ore carrier,ore carrier,ore carrier,general cargo ship,ore carrier
+001037_0,001037,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001038_0,001038,ore carrier,ore carrier,ore carrier,general cargo ship,ore carrier
+001039_0,001039,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001040_0,001040,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001041_0,001041,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+001042_0,001042,ore carrier,ore carrier,ore carrier,general cargo ship,ore carrier
+001043_0,001043,ore carrier,ore carrier,ore carrier,general cargo ship,ore carrier
+001044_0,001044,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001045_0,001045,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001046_0,001046,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001047_0,001047,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001048_0,001048,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001049_0,001049,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001050_0,001050,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001051_0,001051,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001052_0,001052,ore carrier,general cargo ship,general cargo ship,ore carrier,ore carrier
+001053_0,001053,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+001054_0,001054,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001055_0,001055,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001056_0,001056,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001057_0,001057,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001058_0,001058,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001059_0,001059,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001060_0,001060,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001061_0,001061,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001062_0,001062,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001063_0,001063,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001064_0,001064,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001065_0,001065,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001066_0,001066,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001067_0,001067,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001068_0,001068,ore carrier,ore carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier
+001069_0,001069,ore carrier,ore carrier,ore carrier,bulk cargo carrier,passenger ship
+001070_0,001070,ore carrier,general cargo ship,ore carrier,ore carrier,bulk cargo carrier
+001070_1,001070,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001071_0,001071,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001071_1,001071,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001072_0,001072,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001072_1,001072,ore carrier,bulk cargo carrier,ore carrier,general cargo ship,general cargo ship
+001073_0,001073,ore carrier,general cargo ship,bulk cargo carrier,ore carrier,bulk cargo carrier
+001073_1,001073,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001074_0,001074,ore carrier,ore carrier,bulk cargo carrier,ore carrier,ore carrier
+001074_1,001074,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001075_0,001075,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001075_1,001075,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001076_0,001076,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001076_1,001076,ore carrier,bulk cargo carrier,ore carrier,bulk cargo carrier,general cargo ship
+001077_0,001077,ore carrier,bulk cargo carrier,ore carrier,general cargo ship,bulk cargo carrier
+001077_1,001077,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,ore carrier
+001078_0,001078,ore carrier,bulk cargo carrier,ore carrier,bulk cargo carrier,ore carrier
+001078_1,001078,ore carrier,bulk cargo carrier,ore carrier,ore carrier,bulk cargo carrier
+001079_0,001079,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001079_1,001079,ore carrier,ore carrier,ore carrier,general cargo ship,ore carrier
+001080_0,001080,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001080_1,001080,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001081_0,001081,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001081_1,001081,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001082_0,001082,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001082_1,001082,ore carrier,ore carrier,bulk cargo carrier,general cargo ship,ore carrier
+001083_0,001083,ore carrier,bulk cargo carrier,general cargo ship,general cargo ship,fishing boat
+001083_1,001083,ore carrier,ore carrier,ore carrier,general cargo ship,ore carrier
+001084_0,001084,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001084_1,001084,ore carrier,ore carrier,bulk cargo carrier,ore carrier,fishing boat
+001085_0,001085,ore carrier,bulk cargo carrier,bulk cargo carrier,ore carrier,fishing boat
+001085_1,001085,ore carrier,bulk cargo carrier,ore carrier,general cargo ship,ore carrier
+001086_0,001086,ore carrier,bulk cargo carrier,ore carrier,bulk cargo carrier,ore carrier
+001087_0,001087,ore carrier,bulk cargo carrier,ore carrier,ore carrier,bulk cargo carrier
+001088_0,001088,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001089_0,001089,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001090_0,001090,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001090_1,001090,ore carrier,fishing boat,fishing boat,ore carrier,fishing boat
+001091_0,001091,ore carrier,ore carrier,ore carrier,fishing boat,fishing boat
+001091_1,001091,ore carrier,ore carrier,ore carrier,general cargo ship,ore carrier
+001092_0,001092,ore carrier,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier
+001092_1,001092,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001093_0,001093,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001093_1,001093,ore carrier,bulk cargo carrier,ore carrier,fishing boat,bulk cargo carrier
+001094_0,001094,ore carrier,bulk cargo carrier,fishing boat,ore carrier,bulk cargo carrier
+001094_1,001094,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001095_0,001095,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001095_1,001095,ore carrier,ore carrier,general cargo ship,general cargo ship,fishing boat
+001096_0,001096,ore carrier,fishing boat,fishing boat,fishing boat,fishing boat
+001096_1,001096,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001097_0,001097,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001098_0,001098,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001099_0,001099,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001100_0,001100,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001101_0,001101,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001102_0,001102,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001103_0,001103,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001104_0,001104,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001105_0,001105,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001106_0,001106,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001107_0,001107,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001108_0,001108,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001109_0,001109,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001110_0,001110,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001111_0,001111,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001112_0,001112,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001113_0,001113,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001114_0,001114,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001115_0,001115,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001116_0,001116,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001117_0,001117,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001118_0,001118,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001119_0,001119,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001120_0,001120,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001121_0,001121,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001121_1,001121,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+001122_0,001122,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001122_1,001122,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001123_0,001123,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001123_1,001123,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001124_0,001124,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001124_1,001124,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001125_0,001125,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001125_1,001125,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001126_0,001126,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001127_0,001127,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001128_0,001128,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001129_0,001129,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001130_0,001130,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001131_0,001131,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001132_0,001132,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001132_1,001132,ore carrier,fishing boat,general cargo ship,general cargo ship,fishing boat
+001133_0,001133,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001133_1,001133,ore carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001134_0,001134,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001134_1,001134,ore carrier,bulk cargo carrier,ore carrier,general cargo ship,fishing boat
+001135_0,001135,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001136_0,001136,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001137_0,001137,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001138_0,001138,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001139_0,001139,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001140_0,001140,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001141_0,001141,ore carrier,ore carrier,ore carrier,ore carrier,fishing boat
+001142_0,001142,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+001143_0,001143,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001144_0,001144,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001145_0,001145,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001146_0,001146,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001147_0,001147,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001148_0,001148,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001149_0,001149,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001150_0,001150,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001151_0,001151,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001151_1,001151,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001152_0,001152,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001152_1,001152,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001153_0,001153,ore carrier,general cargo ship,general cargo ship,general cargo ship,bulk cargo carrier
+001153_1,001153,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001154_0,001154,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001154_1,001154,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+001155_0,001155,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001156_0,001156,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001157_0,001157,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001158_0,001158,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001159_0,001159,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001160_0,001160,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001161_0,001161,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001162_0,001162,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001163_0,001163,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001164_0,001164,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001165_0,001165,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001165_1,001165,ore carrier,fishing boat,ore carrier,ore carrier,fishing boat
+001166_0,001166,ore carrier,ore carrier,ore carrier,ore carrier,fishing boat
+001166_1,001166,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001167_0,001167,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001168_0,001168,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001169_0,001169,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001170_0,001170,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001170_1,001170,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001171_0,001171,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001172_0,001172,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001173_0,001173,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001174_0,001174,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+001175_0,001175,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+001176_0,001176,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001177_0,001177,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001178_0,001178,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001179_0,001179,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001180_0,001180,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001181_0,001181,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001182_0,001182,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001183_0,001183,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001184_0,001184,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001185_0,001185,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001186_0,001186,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001187_0,001187,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001188_0,001188,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001189_0,001189,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001190_0,001190,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001191_0,001191,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001192_0,001192,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001193_0,001193,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001194_0,001194,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001195_0,001195,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001196_0,001196,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001197_0,001197,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001198_0,001198,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001199_0,001199,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001200_0,001200,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001201_0,001201,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001202_0,001202,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001203_0,001203,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001204_0,001204,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+001205_0,001205,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,fishing boat
+001206_0,001206,ore carrier,ore carrier,passenger ship,fishing boat,fishing boat
+001207_0,001207,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001208_0,001208,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001209_0,001209,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001210_0,001210,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001210_1,001210,ore carrier,ore carrier,fishing boat,ore carrier,fishing boat
+001211_0,001211,ore carrier,ore carrier,fishing boat,ore carrier,fishing boat
+001211_1,001211,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001212_0,001212,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001213_0,001213,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001213_1,001213,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001214_0,001214,ore carrier,ore carrier,ore carrier,general cargo ship,bulk cargo carrier
+001214_1,001214,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001215_0,001215,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001216_0,001216,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001217_0,001217,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001217_1,001217,ore carrier,ore carrier,ore carrier,ore carrier,fishing boat
+001218_0,001218,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001218_1,001218,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001219_0,001219,ore carrier,ore carrier,ore carrier,ore carrier,fishing boat
+001219_1,001219,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001220_0,001220,ore carrier,ore carrier,ore carrier,general cargo ship,bulk cargo carrier
+001220_1,001220,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001221_0,001221,ore carrier,bulk cargo carrier,ore carrier,ore carrier,bulk cargo carrier
+001221_1,001221,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001222_0,001222,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001222_1,001222,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001223_0,001223,ore carrier,ore carrier,ore carrier,general cargo ship,fishing boat
+001223_1,001223,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001224_0,001224,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001224_1,001224,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001225_0,001225,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001225_1,001225,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+001226_0,001226,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001226_1,001226,ore carrier,bulk cargo carrier,ore carrier,ore carrier,fishing boat
+001227_0,001227,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001228_0,001228,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001228_1,001228,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001229_0,001229,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001229_1,001229,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+001230_0,001230,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001231_0,001231,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001232_0,001232,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001233_0,001233,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001234_0,001234,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001235_0,001235,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001236_0,001236,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001237_0,001237,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001238_0,001238,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001239_0,001239,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001240_0,001240,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001241_0,001241,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001242_0,001242,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001243_0,001243,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001244_0,001244,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001245_0,001245,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001246_0,001246,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001247_0,001247,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001248_0,001248,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001249_0,001249,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001250_0,001250,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001250_1,001250,fishing boat,passenger ship,passenger ship,passenger ship,fishing boat
+001251_0,001251,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001251_1,001251,fishing boat,passenger ship,passenger ship,passenger ship,passenger ship
+001252_0,001252,fishing boat,passenger ship,passenger ship,passenger ship,fishing boat
+001252_1,001252,ore carrier,ore carrier,ore carrier,ore carrier,fishing boat
+001253_0,001253,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001254_0,001254,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001255_0,001255,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001256_0,001256,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001257_0,001257,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001258_0,001258,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001259_0,001259,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001260_0,001260,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001261_0,001261,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001262_0,001262,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001263_0,001263,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001264_0,001264,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001265_0,001265,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001266_0,001266,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001267_0,001267,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001268_0,001268,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001269_0,001269,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001270_0,001270,ore carrier,ore carrier,ore carrier,general cargo ship,fishing boat
+001271_0,001271,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001272_0,001272,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001273_0,001273,ore carrier,general cargo ship,ore carrier,ore carrier,fishing boat
+001274_0,001274,ore carrier,bulk cargo carrier,ore carrier,ore carrier,bulk cargo carrier
+001275_0,001275,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001276_0,001276,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001277_0,001277,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+001278_0,001278,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001279_0,001279,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001280_0,001280,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001281_0,001281,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001282_0,001282,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001283_0,001283,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001284_0,001284,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001285_0,001285,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001286_0,001286,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001287_0,001287,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001288_0,001288,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001289_0,001289,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001290_0,001290,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001291_0,001291,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001292_0,001292,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001293_0,001293,bulk cargo carrier,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier
+001294_0,001294,bulk cargo carrier,ore carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier
+001295_0,001295,bulk cargo carrier,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier
+001296_0,001296,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001297_0,001297,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+001298_0,001298,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001299_0,001299,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001300_0,001300,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001301_0,001301,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001302_0,001302,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001303_0,001303,bulk cargo carrier,ore carrier,ore carrier,bulk cargo carrier,general cargo ship
+001304_0,001304,bulk cargo carrier,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier
+001305_0,001305,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001306_0,001306,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001307_0,001307,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001308_0,001308,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001309_0,001309,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001310_0,001310,bulk cargo carrier,ore carrier,ore carrier,bulk cargo carrier,bulk cargo carrier
+001311_0,001311,bulk cargo carrier,ore carrier,general cargo ship,bulk cargo carrier,fishing boat
+001312_0,001312,bulk cargo carrier,bulk cargo carrier,general cargo ship,bulk cargo carrier,fishing boat
+001313_0,001313,bulk cargo carrier,fishing boat,general cargo ship,bulk cargo carrier,fishing boat
+001314_0,001314,bulk cargo carrier,fishing boat,general cargo ship,bulk cargo carrier,bulk cargo carrier
+001315_0,001315,bulk cargo carrier,fishing boat,fishing boat,general cargo ship,fishing boat
+001316_0,001316,bulk cargo carrier,fishing boat,general cargo ship,fishing boat,fishing boat
+001317_0,001317,bulk cargo carrier,fishing boat,fishing boat,general cargo ship,fishing boat
+001318_0,001318,bulk cargo carrier,fishing boat,general cargo ship,bulk cargo carrier,fishing boat
+001319_0,001319,bulk cargo carrier,fishing boat,fishing boat,fishing boat,fishing boat
+001320_0,001320,bulk cargo carrier,fishing boat,fishing boat,fishing boat,fishing boat
+001321_0,001321,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001322_0,001322,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001323_0,001323,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001324_0,001324,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001325_0,001325,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001326_0,001326,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001327_0,001327,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001328_0,001328,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001329_0,001329,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001330_0,001330,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001331_0,001331,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001332_0,001332,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001333_0,001333,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001334_0,001334,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001335_0,001335,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001336_0,001336,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,fishing boat
+001337_0,001337,bulk cargo carrier,ore carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001338_0,001338,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+001339_0,001339,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001340_0,001340,bulk cargo carrier,fishing boat,bulk cargo carrier,general cargo ship,fishing boat
+001341_0,001341,bulk cargo carrier,fishing boat,fishing boat,bulk cargo carrier,fishing boat
+001342_0,001342,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+001343_0,001343,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship
+001344_0,001344,bulk cargo carrier,fishing boat,bulk cargo carrier,general cargo ship,general cargo ship
+001345_0,001345,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001346_0,001346,bulk cargo carrier,ore carrier,ore carrier,general cargo ship,bulk cargo carrier
+001347_0,001347,bulk cargo carrier,fishing boat,bulk cargo carrier,general cargo ship,fishing boat
+001348_0,001348,bulk cargo carrier,fishing boat,bulk cargo carrier,general cargo ship,fishing boat
+001349_0,001349,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001350_0,001350,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001351_0,001351,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001352_0,001352,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001353_0,001353,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001354_0,001354,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001355_0,001355,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001356_0,001356,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,ore carrier
+001357_0,001357,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+001358_0,001358,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001359_0,001359,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001360_0,001360,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001361_0,001361,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001362_0,001362,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001363_0,001363,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001364_0,001364,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001365_0,001365,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001366_0,001366,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001367_0,001367,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001368_0,001368,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001369_0,001369,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001370_0,001370,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001371_0,001371,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001372_0,001372,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001373_0,001373,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001374_0,001374,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001375_0,001375,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001376_0,001376,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001377_0,001377,bulk cargo carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001378_0,001378,bulk cargo carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001379_0,001379,bulk cargo carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001380_0,001380,bulk cargo carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001381_0,001381,bulk cargo carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+001382_0,001382,bulk cargo carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+001383_0,001383,bulk cargo carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001384_0,001384,bulk cargo carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001385_0,001385,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001386_0,001386,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001387_0,001387,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001388_0,001388,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001389_0,001389,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001390_0,001390,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001391_0,001391,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001392_0,001392,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001393_0,001393,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001393_1,001393,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+001394_0,001394,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001395_0,001395,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001396_0,001396,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001397_0,001397,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001398_0,001398,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001399_0,001399,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001400_0,001400,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001401_0,001401,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001402_0,001402,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001403_0,001403,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001404_0,001404,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001405_0,001405,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship
+001406_0,001406,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,bulk cargo carrier
+001407_0,001407,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001408_0,001408,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001409_0,001409,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001410_0,001410,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001411_0,001411,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001412_0,001412,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship
+001413_0,001413,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001414_0,001414,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001415_0,001415,bulk cargo carrier,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship
+001416_0,001416,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship
+001417_0,001417,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001418_0,001418,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001419_0,001419,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001420_0,001420,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001421_0,001421,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,bulk cargo carrier
+001422_0,001422,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001423_0,001423,bulk cargo carrier,ore carrier,general cargo ship,general cargo ship,general cargo ship
+001424_0,001424,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001425_0,001425,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001426_0,001426,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001427_0,001427,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001428_0,001428,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001428_1,001428,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001429_0,001429,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001429_1,001429,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001430_0,001430,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001430_1,001430,bulk cargo carrier,fishing boat,fishing boat,fishing boat,fishing boat
+001431_0,001431,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001432_0,001432,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001432_1,001432,bulk cargo carrier,ore carrier,fishing boat,bulk cargo carrier,fishing boat
+001433_0,001433,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001433_1,001433,bulk cargo carrier,ore carrier,bulk cargo carrier,ore carrier,bulk cargo carrier
+001434_0,001434,bulk cargo carrier,fishing boat,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001434_1,001434,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001435_0,001435,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001435_1,001435,bulk cargo carrier,fishing boat,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001436_0,001436,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001437_0,001437,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001438_0,001438,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001439_0,001439,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001440_0,001440,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001441_0,001441,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001442_0,001442,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001443_0,001443,bulk cargo carrier,ore carrier,bulk cargo carrier,fishing boat,fishing boat
+001443_1,001443,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001444_0,001444,bulk cargo carrier,fishing boat,bulk cargo carrier,bulk cargo carrier,fishing boat
+001444_1,001444,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001445_0,001445,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001445_1,001445,bulk cargo carrier,fishing boat,bulk cargo carrier,general cargo ship,fishing boat
+001446_0,001446,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001447_0,001447,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001448_0,001448,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001449_0,001449,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,bulk cargo carrier
+001450_0,001450,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001450_1,001450,bulk cargo carrier,bulk cargo carrier,fishing boat,ore carrier,general cargo ship
+001451_0,001451,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001452_0,001452,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001453_0,001453,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001454_0,001454,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001455_0,001455,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001456_0,001456,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001457_0,001457,bulk cargo carrier,ore carrier,general cargo ship,general cargo ship,general cargo ship
+001458_0,001458,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001459_0,001459,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,bulk cargo carrier
+001460_0,001460,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001460_1,001460,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,passenger ship
+001461_0,001461,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001462_0,001462,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001463_0,001463,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001464_0,001464,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001465_0,001465,bulk cargo carrier,ore carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001466_0,001466,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001467_0,001467,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001468_0,001468,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001469_0,001469,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,ore carrier
+001469_1,001469,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001470_0,001470,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001470_1,001470,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+001471_0,001471,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,ore carrier
+001471_1,001471,bulk cargo carrier,fishing boat,fishing boat,fishing boat,fishing boat
+001472_0,001472,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001473_0,001473,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001474_0,001474,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001475_0,001475,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001476_0,001476,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001477_0,001477,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001478_0,001478,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001479_0,001479,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001480_0,001480,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001481_0,001481,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+001482_0,001482,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001483_0,001483,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001484_0,001484,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001485_0,001485,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001486_0,001486,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001487_0,001487,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001488_0,001488,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001489_0,001489,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001490_0,001490,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001491_0,001491,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001492_0,001492,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001493_0,001493,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,bulk cargo carrier
+001494_0,001494,bulk cargo carrier,bulk cargo carrier,ore carrier,general cargo ship,general cargo ship
+001495_0,001495,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001496_0,001496,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001497_0,001497,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship,ore carrier
+001498_0,001498,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001499_0,001499,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001500_0,001500,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001501_0,001501,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001502_0,001502,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001503_0,001503,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001504_0,001504,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001505_0,001505,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship
+001506_0,001506,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001507_0,001507,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001508_0,001508,bulk cargo carrier,general cargo ship,general cargo ship,bulk cargo carrier,bulk cargo carrier
+001509_0,001509,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+001510_0,001510,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001511_0,001511,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001512_0,001512,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001512_1,001512,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+001512_2,001512,bulk cargo carrier,fishing boat,fishing boat,bulk cargo carrier,fishing boat
+001513_0,001513,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001513_1,001513,bulk cargo carrier,ore carrier,bulk cargo carrier,general cargo ship,fishing boat
+001514_0,001514,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001514_1,001514,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001515_0,001515,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001515_1,001515,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001516_0,001516,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001516_1,001516,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001517_0,001517,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001517_1,001517,bulk cargo carrier,ore carrier,general cargo ship,bulk cargo carrier,general cargo ship
+001518_0,001518,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001518_1,001518,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001519_0,001519,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001519_1,001519,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001520_0,001520,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001520_1,001520,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001521_0,001521,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001521_1,001521,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001522_0,001522,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001522_1,001522,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001523_0,001523,bulk cargo carrier,ore carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001523_1,001523,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001524_0,001524,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001524_1,001524,bulk cargo carrier,ore carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001525_0,001525,bulk cargo carrier,ore carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001525_1,001525,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001526_0,001526,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001526_1,001526,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001527_0,001527,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001527_1,001527,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship
+001528_0,001528,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001528_1,001528,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001529_0,001529,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001529_1,001529,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001530_0,001530,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001530_1,001530,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001531_0,001531,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001531_1,001531,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,fishing boat
+001531_2,001531,bulk cargo carrier,ore carrier,bulk cargo carrier,fishing boat,fishing boat
+001532_0,001532,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001532_1,001532,bulk cargo carrier,ore carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001533_0,001533,general cargo ship,general cargo ship,general cargo ship,bulk cargo carrier,bulk cargo carrier
+001533_1,001533,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship
+001534_0,001534,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+001534_1,001534,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001535_0,001535,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001536_0,001536,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001537_0,001537,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001538_0,001538,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship
+001539_0,001539,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001540_0,001540,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001541_0,001541,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001542_0,001542,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001543_0,001543,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001544_0,001544,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001545_0,001545,general cargo ship,general cargo ship,fishing boat,general cargo ship,fishing boat
+001546_0,001546,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001547_0,001547,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001548_0,001548,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001549_0,001549,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001550_0,001550,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001551_0,001551,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001552_0,001552,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001553_0,001553,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001554_0,001554,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001555_0,001555,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001556_0,001556,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001557_0,001557,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001558_0,001558,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001558_1,001558,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001559_0,001559,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001559_1,001559,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001560_0,001560,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001560_1,001560,general cargo ship,ore carrier,general cargo ship,general cargo ship,fishing boat
+001561_0,001561,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001562_0,001562,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001563_0,001563,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001564_0,001564,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001565_0,001565,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001566_0,001566,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001567_0,001567,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001568_0,001568,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001568_1,001568,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship
+001569_0,001569,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001569_1,001569,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001570_0,001570,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001570_1,001570,general cargo ship,ore carrier,general cargo ship,general cargo ship,general cargo ship
+001571_0,001571,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001571_1,001571,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001572_0,001572,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001572_1,001572,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001573_0,001573,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001573_1,001573,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship
+001574_0,001574,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001574_1,001574,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001575_0,001575,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001575_1,001575,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001576_0,001576,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001576_1,001576,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001577_0,001577,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001577_1,001577,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001578_0,001578,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001578_1,001578,general cargo ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+001579_0,001579,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001579_1,001579,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship
+001580_0,001580,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001580_1,001580,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001581_0,001581,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001581_1,001581,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship
+001582_0,001582,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001582_1,001582,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001583_0,001583,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001584_0,001584,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001585_0,001585,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001586_0,001586,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001587_0,001587,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001588_0,001588,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001589_0,001589,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001590_0,001590,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001591_0,001591,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001592_0,001592,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001593_0,001593,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001594_0,001594,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001595_0,001595,general cargo ship,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+001596_0,001596,container ship,general cargo ship,general cargo ship,fishing boat,container ship
+001597_0,001597,container ship,ore carrier,general cargo ship,container ship,container ship
+001598_0,001598,container ship,general cargo ship,ore carrier,container ship,container ship
+001599_0,001599,container ship,ore carrier,ore carrier,container ship,container ship
+001600_0,001600,container ship,container ship,general cargo ship,container ship,container ship
+001601_0,001601,container ship,ore carrier,ore carrier,container ship,container ship
+001602_0,001602,container ship,ore carrier,general cargo ship,container ship,general cargo ship
+001603_0,001603,container ship,fishing boat,general cargo ship,container ship,general cargo ship
+001604_0,001604,container ship,container ship,general cargo ship,container ship,general cargo ship
+001605_0,001605,container ship,container ship,container ship,container ship,container ship
+001606_0,001606,container ship,general cargo ship,container ship,container ship,container ship
+001607_0,001607,container ship,container ship,container ship,container ship,container ship
+001608_0,001608,container ship,general cargo ship,container ship,container ship,container ship
+001609_0,001609,container ship,general cargo ship,container ship,container ship,container ship
+001610_0,001610,container ship,general cargo ship,container ship,container ship,container ship
+001611_0,001611,container ship,general cargo ship,general cargo ship,container ship,container ship
+001612_0,001612,container ship,container ship,container ship,container ship,container ship
+001613_0,001613,container ship,general cargo ship,general cargo ship,container ship,container ship
+001614_0,001614,container ship,general cargo ship,ore carrier,container ship,container ship
+001615_0,001615,container ship,ore carrier,general cargo ship,container ship,container ship
+001616_0,001616,container ship,container ship,container ship,container ship,container ship
+001617_0,001617,container ship,ore carrier,general cargo ship,container ship,container ship
+001618_0,001618,container ship,ore carrier,ore carrier,container ship,container ship
+001619_0,001619,container ship,ore carrier,ore carrier,container ship,container ship
+001620_0,001620,container ship,container ship,ore carrier,container ship,general cargo ship
+001621_0,001621,container ship,container ship,container ship,container ship,container ship
+001622_0,001622,container ship,container ship,ore carrier,container ship,general cargo ship
+001623_0,001623,container ship,ore carrier,ore carrier,container ship,container ship
+001624_0,001624,container ship,fishing boat,general cargo ship,container ship,container ship
+001625_0,001625,container ship,fishing boat,container ship,container ship,general cargo ship
+001626_0,001626,container ship,container ship,container ship,container ship,container ship
+001627_0,001627,container ship,container ship,container ship,container ship,container ship
+001628_0,001628,container ship,container ship,container ship,container ship,container ship
+001629_0,001629,container ship,container ship,container ship,container ship,container ship
+001630_0,001630,container ship,container ship,container ship,container ship,container ship
+001631_0,001631,container ship,container ship,container ship,container ship,container ship
+001632_0,001632,container ship,container ship,container ship,container ship,container ship
+001633_0,001633,container ship,container ship,container ship,container ship,container ship
+001634_0,001634,container ship,container ship,container ship,container ship,container ship
+001635_0,001635,container ship,container ship,container ship,container ship,container ship
+001636_0,001636,container ship,container ship,container ship,container ship,container ship
+001637_0,001637,container ship,container ship,container ship,container ship,container ship
+001638_0,001638,container ship,container ship,container ship,container ship,container ship
+001639_0,001639,container ship,container ship,container ship,container ship,container ship
+001640_0,001640,container ship,container ship,container ship,container ship,container ship
+001641_0,001641,container ship,container ship,container ship,container ship,container ship
+001642_0,001642,container ship,container ship,container ship,container ship,container ship
+001643_0,001643,container ship,container ship,container ship,container ship,container ship
+001644_0,001644,container ship,container ship,container ship,container ship,container ship
+001645_0,001645,container ship,container ship,container ship,container ship,general cargo ship
+001646_0,001646,container ship,fishing boat,fishing boat,container ship,container ship
+001647_0,001647,container ship,container ship,container ship,container ship,container ship
+001648_0,001648,container ship,container ship,container ship,container ship,container ship
+001649_0,001649,container ship,container ship,container ship,container ship,container ship
+001650_0,001650,container ship,container ship,container ship,container ship,container ship
+001651_0,001651,container ship,container ship,container ship,container ship,container ship
+001652_0,001652,container ship,container ship,container ship,container ship,container ship
+001653_0,001653,container ship,container ship,container ship,container ship,container ship
+001654_0,001654,container ship,container ship,container ship,container ship,container ship
+001655_0,001655,container ship,container ship,container ship,container ship,container ship
+001656_0,001656,container ship,container ship,container ship,container ship,container ship
+001657_0,001657,container ship,container ship,container ship,container ship,container ship
+001658_0,001658,container ship,container ship,container ship,container ship,container ship
+001659_0,001659,container ship,container ship,container ship,container ship,container ship
+001660_0,001660,container ship,container ship,container ship,container ship,container ship
+001661_0,001661,container ship,container ship,container ship,container ship,container ship
+001662_0,001662,container ship,container ship,container ship,container ship,container ship
+001663_0,001663,container ship,container ship,container ship,container ship,container ship
+001664_0,001664,container ship,container ship,container ship,container ship,container ship
+001665_0,001665,container ship,container ship,container ship,container ship,container ship
+001666_0,001666,container ship,container ship,container ship,container ship,container ship
+001667_0,001667,container ship,container ship,container ship,container ship,container ship
+001668_0,001668,container ship,container ship,container ship,container ship,container ship
+001669_0,001669,container ship,container ship,container ship,container ship,container ship
+001670_0,001670,container ship,container ship,container ship,container ship,container ship
+001671_0,001671,container ship,container ship,container ship,container ship,container ship
+001672_0,001672,container ship,container ship,container ship,container ship,container ship
+001673_0,001673,container ship,container ship,container ship,container ship,container ship
+001674_0,001674,container ship,container ship,container ship,container ship,container ship
+001675_0,001675,container ship,container ship,container ship,container ship,container ship
+001676_0,001676,container ship,container ship,container ship,container ship,container ship
+001677_0,001677,container ship,container ship,container ship,container ship,container ship
+001678_0,001678,container ship,container ship,container ship,container ship,container ship
+001679_0,001679,container ship,container ship,container ship,container ship,container ship
+001680_0,001680,container ship,container ship,container ship,container ship,container ship
+001681_0,001681,container ship,container ship,container ship,container ship,container ship
+001682_0,001682,container ship,container ship,container ship,container ship,container ship
+001683_0,001683,container ship,container ship,container ship,container ship,container ship
+001684_0,001684,container ship,container ship,container ship,container ship,container ship
+001685_0,001685,container ship,container ship,container ship,container ship,container ship
+001686_0,001686,container ship,container ship,container ship,container ship,container ship
+001687_0,001687,container ship,container ship,container ship,container ship,container ship
+001688_0,001688,container ship,container ship,container ship,container ship,container ship
+001689_0,001689,container ship,container ship,container ship,container ship,container ship
+001690_0,001690,container ship,container ship,container ship,container ship,container ship
+001691_0,001691,container ship,container ship,container ship,container ship,container ship
+001692_0,001692,container ship,container ship,container ship,container ship,container ship
+001693_0,001693,container ship,container ship,container ship,container ship,container ship
+001694_0,001694,container ship,container ship,container ship,container ship,container ship
+001695_0,001695,container ship,container ship,container ship,container ship,container ship
+001696_0,001696,container ship,container ship,container ship,container ship,container ship
+001697_0,001697,container ship,container ship,container ship,container ship,container ship
+001698_0,001698,container ship,container ship,container ship,container ship,container ship
+001699_0,001699,container ship,container ship,container ship,container ship,container ship
+001700_0,001700,container ship,container ship,container ship,container ship,container ship
+001701_0,001701,container ship,container ship,container ship,container ship,container ship
+001702_0,001702,container ship,container ship,container ship,container ship,container ship
+001703_0,001703,container ship,container ship,container ship,container ship,container ship
+001704_0,001704,container ship,container ship,container ship,container ship,container ship
+001705_0,001705,container ship,container ship,container ship,container ship,container ship
+001706_0,001706,container ship,container ship,container ship,container ship,container ship
+001707_0,001707,container ship,container ship,container ship,container ship,container ship
+001708_0,001708,container ship,container ship,container ship,container ship,container ship
+001709_0,001709,container ship,container ship,container ship,container ship,container ship
+001710_0,001710,container ship,container ship,container ship,container ship,container ship
+001711_0,001711,container ship,container ship,container ship,container ship,container ship
+001712_0,001712,container ship,container ship,container ship,container ship,container ship
+001713_0,001713,container ship,container ship,container ship,container ship,container ship
+001714_0,001714,container ship,container ship,container ship,container ship,container ship
+001715_0,001715,container ship,container ship,container ship,container ship,container ship
+001716_0,001716,container ship,container ship,container ship,container ship,container ship
+001717_0,001717,container ship,container ship,container ship,container ship,container ship
+001718_0,001718,container ship,container ship,container ship,container ship,container ship
+001719_0,001719,container ship,container ship,container ship,container ship,container ship
+001720_0,001720,container ship,container ship,container ship,container ship,container ship
+001721_0,001721,container ship,container ship,container ship,container ship,container ship
+001722_0,001722,container ship,container ship,container ship,container ship,container ship
+001723_0,001723,container ship,container ship,container ship,container ship,container ship
+001724_0,001724,container ship,container ship,container ship,container ship,container ship
+001725_0,001725,container ship,container ship,container ship,container ship,container ship
+001726_0,001726,container ship,container ship,container ship,container ship,container ship
+001727_0,001727,container ship,container ship,container ship,container ship,container ship
+001728_0,001728,container ship,container ship,container ship,container ship,container ship
+001729_0,001729,container ship,container ship,container ship,container ship,container ship
+001730_0,001730,container ship,container ship,container ship,container ship,container ship
+001731_0,001731,container ship,container ship,container ship,container ship,container ship
+001732_0,001732,container ship,container ship,container ship,container ship,container ship
+001732_1,001732,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001733_0,001733,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001733_1,001733,container ship,container ship,container ship,container ship,container ship
+001734_0,001734,container ship,container ship,container ship,container ship,container ship
+001734_1,001734,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001735_0,001735,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001735_1,001735,container ship,container ship,container ship,container ship,container ship
+001736_0,001736,container ship,container ship,container ship,container ship,container ship
+001736_1,001736,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001737_0,001737,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001737_1,001737,container ship,container ship,container ship,container ship,container ship
+001738_0,001738,container ship,container ship,container ship,container ship,container ship
+001738_1,001738,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001739_0,001739,container ship,container ship,container ship,container ship,container ship
+001739_1,001739,ore carrier,ore carrier,ore carrier,ore carrier,fishing boat
+001740_0,001740,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001740_1,001740,container ship,container ship,container ship,container ship,container ship
+001741_0,001741,container ship,container ship,container ship,container ship,container ship
+001741_1,001741,ore carrier,ore carrier,fishing boat,ore carrier,fishing boat
+001742_0,001742,container ship,container ship,container ship,container ship,container ship
+001742_1,001742,ore carrier,ore carrier,ore carrier,fishing boat,fishing boat
+001743_0,001743,container ship,container ship,container ship,container ship,container ship
+001743_1,001743,ore carrier,fishing boat,fishing boat,fishing boat,fishing boat
+001744_0,001744,container ship,container ship,container ship,container ship,general cargo ship
+001745_0,001745,container ship,container ship,container ship,container ship,container ship
+001745_1,001745,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001746_0,001746,container ship,container ship,container ship,container ship,container ship
+001746_1,001746,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001747_0,001747,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001747_1,001747,container ship,container ship,container ship,container ship,container ship
+001748_0,001748,container ship,container ship,container ship,container ship,container ship
+001748_1,001748,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001749_0,001749,container ship,container ship,container ship,container ship,container ship
+001749_1,001749,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001750_0,001750,container ship,container ship,container ship,container ship,container ship
+001750_1,001750,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001751_0,001751,container ship,container ship,container ship,container ship,container ship
+001751_1,001751,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001752_0,001752,container ship,container ship,container ship,container ship,container ship
+001752_1,001752,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001753_0,001753,container ship,container ship,container ship,container ship,container ship
+001753_1,001753,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001754_0,001754,container ship,general cargo ship,container ship,container ship,general cargo ship
+001755_0,001755,container ship,container ship,container ship,container ship,general cargo ship
+001756_0,001756,container ship,container ship,container ship,container ship,container ship
+001757_0,001757,container ship,container ship,container ship,container ship,container ship
+001758_0,001758,container ship,container ship,container ship,container ship,container ship
+001759_0,001759,container ship,general cargo ship,container ship,container ship,general cargo ship
+001760_0,001760,container ship,general cargo ship,container ship,container ship,container ship
+001761_0,001761,container ship,container ship,container ship,container ship,container ship
+001762_0,001762,container ship,container ship,container ship,container ship,general cargo ship
+001763_0,001763,container ship,container ship,container ship,container ship,general cargo ship
+001764_0,001764,container ship,general cargo ship,container ship,container ship,general cargo ship
+001765_0,001765,container ship,general cargo ship,container ship,container ship,general cargo ship
+001766_0,001766,container ship,container ship,container ship,container ship,general cargo ship
+001767_0,001767,container ship,container ship,container ship,container ship,container ship
+001768_0,001768,container ship,container ship,container ship,container ship,container ship
+001769_0,001769,container ship,container ship,general cargo ship,container ship,general cargo ship
+001770_0,001770,container ship,container ship,container ship,container ship,general cargo ship
+001771_0,001771,container ship,container ship,container ship,container ship,general cargo ship
+001772_0,001772,container ship,container ship,container ship,container ship,general cargo ship
+001773_0,001773,container ship,general cargo ship,general cargo ship,container ship,general cargo ship
+001774_0,001774,container ship,container ship,container ship,container ship,general cargo ship
+001775_0,001775,container ship,container ship,container ship,container ship,container ship
+001776_0,001776,container ship,container ship,container ship,container ship,container ship
+001777_0,001777,container ship,container ship,container ship,container ship,general cargo ship
+001778_0,001778,container ship,container ship,container ship,container ship,container ship
+001779_0,001779,container ship,container ship,container ship,container ship,general cargo ship
+001780_0,001780,container ship,container ship,container ship,container ship,general cargo ship
+001781_0,001781,container ship,general cargo ship,container ship,container ship,general cargo ship
+001782_0,001782,container ship,general cargo ship,container ship,container ship,general cargo ship
+001783_0,001783,container ship,general cargo ship,container ship,container ship,general cargo ship
+001784_0,001784,container ship,general cargo ship,container ship,container ship,general cargo ship
+001785_0,001785,container ship,general cargo ship,container ship,container ship,general cargo ship
+001786_0,001786,container ship,container ship,container ship,container ship,container ship
+001787_0,001787,container ship,container ship,container ship,container ship,container ship
+001788_0,001788,container ship,container ship,container ship,container ship,container ship
+001789_0,001789,container ship,container ship,container ship,container ship,container ship
+001790_0,001790,container ship,container ship,container ship,container ship,container ship
+001791_0,001791,container ship,container ship,container ship,container ship,container ship
+001791_1,001791,bulk cargo carrier,ore carrier,ore carrier,ore carrier,general cargo ship
+001792_0,001792,container ship,container ship,container ship,container ship,container ship
+001792_1,001792,bulk cargo carrier,bulk cargo carrier,ore carrier,ore carrier,general cargo ship
+001793_0,001793,container ship,container ship,container ship,container ship,container ship
+001793_1,001793,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001794_0,001794,container ship,container ship,container ship,container ship,container ship
+001794_1,001794,bulk cargo carrier,bulk cargo carrier,ore carrier,bulk cargo carrier,ore carrier
+001795_0,001795,container ship,container ship,container ship,container ship,container ship
+001795_1,001795,bulk cargo carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001796_0,001796,container ship,container ship,container ship,container ship,container ship
+001796_1,001796,bulk cargo carrier,ore carrier,ore carrier,ore carrier,ore carrier
+001797_0,001797,container ship,container ship,container ship,container ship,container ship
+001797_1,001797,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+001798_0,001798,container ship,container ship,container ship,container ship,container ship
+001798_1,001798,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001799_0,001799,container ship,container ship,container ship,container ship,container ship
+001799_1,001799,bulk cargo carrier,fishing boat,bulk cargo carrier,bulk cargo carrier,fishing boat
+001800_0,001800,container ship,container ship,container ship,container ship,container ship
+001800_1,001800,bulk cargo carrier,fishing boat,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+001801_0,001801,container ship,container ship,container ship,container ship,container ship
+001801_1,001801,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+001802_0,001802,container ship,container ship,container ship,container ship,container ship
+001803_0,001803,container ship,container ship,container ship,container ship,container ship
+001803_1,001803,bulk cargo carrier,fishing boat,fishing boat,fishing boat,fishing boat
+001804_0,001804,container ship,container ship,container ship,container ship,container ship
+001805_0,001805,container ship,container ship,container ship,container ship,container ship
+001805_1,001805,bulk cargo carrier,fishing boat,fishing boat,fishing boat,fishing boat
+001806_0,001806,container ship,container ship,container ship,container ship,container ship
+001806_1,001806,bulk cargo carrier,fishing boat,fishing boat,bulk cargo carrier,fishing boat
+001807_0,001807,bulk cargo carrier,fishing boat,fishing boat,bulk cargo carrier,fishing boat
+001807_1,001807,container ship,container ship,container ship,container ship,container ship
+001808_0,001808,container ship,container ship,container ship,container ship,container ship
+001808_1,001808,bulk cargo carrier,passenger ship,fishing boat,bulk cargo carrier,fishing boat
+001809_0,001809,bulk cargo carrier,fishing boat,fishing boat,fishing boat,fishing boat
+001809_1,001809,container ship,container ship,container ship,container ship,container ship
+001810_0,001810,container ship,container ship,container ship,container ship,container ship
+001810_1,001810,bulk cargo carrier,fishing boat,fishing boat,fishing boat,fishing boat
+001811_0,001811,container ship,container ship,container ship,container ship,container ship
+001812_0,001812,container ship,container ship,container ship,container ship,container ship
+001813_0,001813,container ship,container ship,container ship,container ship,container ship
+001813_1,001813,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+001814_0,001814,container ship,container ship,container ship,container ship,container ship
+001815_0,001815,container ship,container ship,container ship,container ship,container ship
+001816_0,001816,container ship,container ship,container ship,container ship,container ship
+001817_0,001817,container ship,container ship,container ship,container ship,container ship
+001818_0,001818,container ship,container ship,container ship,container ship,container ship
+001819_0,001819,container ship,container ship,container ship,container ship,container ship
+001820_0,001820,container ship,container ship,container ship,container ship,container ship
+001821_0,001821,container ship,container ship,container ship,container ship,container ship
+001822_0,001822,container ship,container ship,container ship,container ship,container ship
+001823_0,001823,container ship,container ship,container ship,container ship,container ship
+001824_0,001824,container ship,container ship,container ship,container ship,container ship
+001825_0,001825,container ship,container ship,container ship,container ship,container ship
+001826_0,001826,container ship,container ship,container ship,container ship,container ship
+001827_0,001827,container ship,container ship,container ship,container ship,container ship
+001828_0,001828,container ship,container ship,container ship,container ship,container ship
+001829_0,001829,container ship,container ship,container ship,container ship,container ship
+001830_0,001830,container ship,container ship,container ship,container ship,container ship
+001831_0,001831,container ship,container ship,container ship,container ship,container ship
+001832_0,001832,container ship,container ship,container ship,container ship,container ship
+001833_0,001833,container ship,container ship,container ship,container ship,container ship
+001834_0,001834,container ship,container ship,container ship,container ship,container ship
+001835_0,001835,container ship,container ship,container ship,container ship,container ship
+001836_0,001836,container ship,container ship,container ship,container ship,container ship
+001837_0,001837,container ship,container ship,container ship,container ship,container ship
+001838_0,001838,container ship,container ship,container ship,container ship,container ship
+001839_0,001839,container ship,container ship,container ship,container ship,container ship
+001840_0,001840,container ship,container ship,container ship,container ship,container ship
+001841_0,001841,container ship,container ship,container ship,container ship,container ship
+001842_0,001842,container ship,container ship,container ship,container ship,container ship
+001843_0,001843,container ship,container ship,container ship,container ship,container ship
+001844_0,001844,container ship,container ship,container ship,container ship,container ship
+001845_0,001845,container ship,container ship,container ship,container ship,container ship
+001846_0,001846,container ship,container ship,container ship,container ship,container ship
+001847_0,001847,container ship,container ship,container ship,container ship,container ship
+001848_0,001848,container ship,container ship,container ship,container ship,container ship
+001849_0,001849,container ship,container ship,container ship,container ship,container ship
+001850_0,001850,container ship,container ship,container ship,container ship,container ship
+001851_0,001851,container ship,container ship,container ship,container ship,container ship
+001852_0,001852,container ship,container ship,container ship,container ship,container ship
+001853_0,001853,container ship,container ship,general cargo ship,container ship,general cargo ship
+001854_0,001854,container ship,container ship,container ship,container ship,container ship
+001855_0,001855,container ship,container ship,container ship,container ship,general cargo ship
+001856_0,001856,container ship,container ship,general cargo ship,container ship,container ship
+001857_0,001857,container ship,container ship,general cargo ship,container ship,container ship
+001858_0,001858,container ship,container ship,container ship,container ship,container ship
+001859_0,001859,container ship,container ship,general cargo ship,container ship,container ship
+001860_0,001860,container ship,container ship,container ship,container ship,general cargo ship
+001861_0,001861,container ship,container ship,container ship,container ship,container ship
+001862_0,001862,container ship,container ship,container ship,container ship,container ship
+001863_0,001863,container ship,container ship,container ship,container ship,container ship
+001864_0,001864,container ship,container ship,general cargo ship,container ship,container ship
+001865_0,001865,container ship,container ship,container ship,container ship,container ship
+001866_0,001866,container ship,container ship,container ship,container ship,container ship
+001867_0,001867,container ship,container ship,container ship,container ship,container ship
+001868_0,001868,container ship,container ship,container ship,container ship,container ship
+001869_0,001869,container ship,container ship,container ship,container ship,container ship
+001870_0,001870,container ship,container ship,container ship,container ship,container ship
+001871_0,001871,container ship,container ship,container ship,container ship,container ship
+001872_0,001872,container ship,container ship,container ship,container ship,container ship
+001873_0,001873,container ship,container ship,container ship,container ship,container ship
+001874_0,001874,container ship,container ship,container ship,container ship,container ship
+001875_0,001875,container ship,container ship,container ship,container ship,container ship
+001876_0,001876,container ship,container ship,container ship,container ship,container ship
+001877_0,001877,container ship,container ship,container ship,container ship,container ship
+001878_0,001878,container ship,container ship,container ship,container ship,container ship
+001879_0,001879,container ship,container ship,container ship,container ship,container ship
+001880_0,001880,container ship,container ship,container ship,container ship,container ship
+001881_0,001881,container ship,container ship,container ship,container ship,container ship
+001882_0,001882,container ship,container ship,general cargo ship,container ship,container ship
+001883_0,001883,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001884_0,001884,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001885_0,001885,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001886_0,001886,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001887_0,001887,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001888_0,001888,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001889_0,001889,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001890_0,001890,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001891_0,001891,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001892_0,001892,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001893_0,001893,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001894_0,001894,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001895_0,001895,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001896_0,001896,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001897_0,001897,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001898_0,001898,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001899_0,001899,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001900_0,001900,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001901_0,001901,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001901_1,001901,bulk cargo carrier,ore carrier,general cargo ship,bulk cargo carrier,fishing boat
+001902_0,001902,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001903_0,001903,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001904_0,001904,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001905_0,001905,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001906_0,001906,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001907_0,001907,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001908_0,001908,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001909_0,001909,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001910_0,001910,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001911_0,001911,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001912_0,001912,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001913_0,001913,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001914_0,001914,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001915_0,001915,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001916_0,001916,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001917_0,001917,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001918_0,001918,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001919_0,001919,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001920_0,001920,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001921_0,001921,fishing boat,ore carrier,bulk cargo carrier,fishing boat,fishing boat
+001922_0,001922,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001923_0,001923,fishing boat,ore carrier,ore carrier,fishing boat,fishing boat
+001924_0,001924,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001925_0,001925,fishing boat,fishing boat,ore carrier,fishing boat,fishing boat
+001926_0,001926,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001927_0,001927,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001928_0,001928,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001929_0,001929,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001930_0,001930,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001931_0,001931,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001932_0,001932,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001933_0,001933,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001934_0,001934,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+001935_0,001935,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+005405_0,005405,ore carrier,ore carrier,general cargo ship,ore carrier,ore carrier
+005406_0,005406,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005407_0,005407,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005408_0,005408,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005409_0,005409,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005410_0,005410,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005411_0,005411,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005412_0,005412,ore carrier,ore carrier,general cargo ship,general cargo ship,ore carrier
+005413_0,005413,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005414_0,005414,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005415_0,005415,ore carrier,ore carrier,ore carrier,ore carrier,fishing boat
+005416_0,005416,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+005417_0,005417,ore carrier,ore carrier,ore carrier,ore carrier,fishing boat
+005418_0,005418,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005419_0,005419,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005420_0,005420,ore carrier,ore carrier,general cargo ship,ore carrier,fishing boat
+005421_0,005421,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+005422_0,005422,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+005423_0,005423,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005424_0,005424,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005425_0,005425,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005426_0,005426,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+005427_0,005427,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006322_0,006322,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006323_0,006323,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006324_0,006324,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006325_0,006325,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006326_0,006326,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006327_0,006327,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006328_0,006328,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006329_0,006329,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006330_0,006330,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006331_0,006331,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006332_0,006332,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+006333_0,006333,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006334_0,006334,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006335_0,006335,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+006336_0,006336,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006337_0,006337,ore carrier,ore carrier,ore carrier,ore carrier,bulk cargo carrier
+006338_0,006338,ore carrier,ore carrier,ore carrier,general cargo ship,ore carrier
+006339_0,006339,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006340_0,006340,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006341_0,006341,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006342_0,006342,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006343_0,006343,ore carrier,ore carrier,ore carrier,general cargo ship,ore carrier
+006344_0,006344,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006345_0,006345,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006346_0,006346,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006347_0,006347,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006348_0,006348,ore carrier,ore carrier,ore carrier,general cargo ship,ore carrier
+006349_0,006349,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006350_0,006350,ore carrier,ore carrier,ore carrier,bulk cargo carrier,ore carrier
+006351_0,006351,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006351_1,006351,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006352_0,006352,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006352_1,006352,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006353_0,006353,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006353_1,006353,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006354_0,006354,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006354_1,006354,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006355_0,006355,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006355_1,006355,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006356_0,006356,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006356_1,006356,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006357_0,006357,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006357_1,006357,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006358_0,006358,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006358_1,006358,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006359_0,006359,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006359_1,006359,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006360_0,006360,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006360_1,006360,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006361_0,006361,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+006362_0,006362,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006363_0,006363,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006364_0,006364,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006365_0,006365,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006366_0,006366,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006367_0,006367,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006368_0,006368,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006369_0,006369,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006370_0,006370,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006371_0,006371,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006372_0,006372,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006373_0,006373,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006374_0,006374,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006375_0,006375,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006376_0,006376,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006377_0,006377,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006378_0,006378,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006379_0,006379,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006380_0,006380,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006381_0,006381,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006382_0,006382,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006383_0,006383,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006383_1,006383,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006384_0,006384,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006384_1,006384,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006385_0,006385,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006385_1,006385,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+006386_0,006386,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006386_1,006386,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006387_0,006387,bulk cargo carrier,ore carrier,general cargo ship,general cargo ship,general cargo ship
+006388_0,006388,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006389_0,006389,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship,bulk cargo carrier
+006390_0,006390,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006391_0,006391,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006392_0,006392,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006393_0,006393,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006394_0,006394,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006395_0,006395,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,ore carrier
+006396_0,006396,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006397_0,006397,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006398_0,006398,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship,fishing boat
+006399_0,006399,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,fishing boat
+006400_0,006400,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+006401_0,006401,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+006402_0,006402,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+006403_0,006403,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,fishing boat
+006404_0,006404,bulk cargo carrier,fishing boat,fishing boat,bulk cargo carrier,fishing boat
+006405_0,006405,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,fishing boat
+006406_0,006406,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006407_0,006407,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006408_0,006408,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006409_0,006409,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006410_0,006410,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006411_0,006411,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006412_0,006412,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006413_0,006413,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006414_0,006414,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006415_0,006415,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006416_0,006416,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+006417_0,006417,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+006418_0,006418,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+006419_0,006419,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+006420_0,006420,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+006421_0,006421,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+006422_0,006422,bulk cargo carrier,container ship,bulk cargo carrier,general cargo ship,general cargo ship
+006423_0,006423,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006424_0,006424,bulk cargo carrier,container ship,general cargo ship,general cargo ship,general cargo ship
+006425_0,006425,bulk cargo carrier,general cargo ship,general cargo ship,bulk cargo carrier,general cargo ship
+006426_0,006426,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship
+006427_0,006427,bulk cargo carrier,container ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006428_0,006428,bulk cargo carrier,container ship,bulk cargo carrier,general cargo ship,fishing boat
+006429_0,006429,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006430_0,006430,bulk cargo carrier,container ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006431_0,006431,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006432_0,006432,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006433_0,006433,bulk cargo carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006434_0,006434,bulk cargo carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006435_0,006435,bulk cargo carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006436_0,006436,bulk cargo carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+006437_0,006437,bulk cargo carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+006438_0,006438,bulk cargo carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+006439_0,006439,bulk cargo carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+006440_0,006440,bulk cargo carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006441_0,006441,bulk cargo carrier,ore carrier,ore carrier,general cargo ship,bulk cargo carrier
+006441_1,006441,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006441_2,006441,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006442_0,006442,bulk cargo carrier,ore carrier,ore carrier,bulk cargo carrier,bulk cargo carrier
+006443_0,006443,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,general cargo ship
+006443_1,006443,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006443_2,006443,ore carrier,bulk cargo carrier,ore carrier,ore carrier,fishing boat
+006444_0,006444,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006444_1,006444,bulk cargo carrier,bulk cargo carrier,ore carrier,general cargo ship,bulk cargo carrier
+006444_2,006444,ore carrier,general cargo ship,ore carrier,ore carrier,ore carrier
+006445_0,006445,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006445_1,006445,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship,bulk cargo carrier
+006445_2,006445,ore carrier,ore carrier,ore carrier,ore carrier,fishing boat
+006446_0,006446,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006446_1,006446,bulk cargo carrier,ore carrier,general cargo ship,general cargo ship,bulk cargo carrier
+006447_0,006447,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006447_1,006447,bulk cargo carrier,ore carrier,ore carrier,general cargo ship,bulk cargo carrier
+006448_0,006448,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006448_1,006448,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship,bulk cargo carrier
+006449_0,006449,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006450_0,006450,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006451_0,006451,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006452_0,006452,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006453_0,006453,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship
+006454_0,006454,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006455_0,006455,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006456_0,006456,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006457_0,006457,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006458_0,006458,bulk cargo carrier,ore carrier,bulk cargo carrier,general cargo ship,general cargo ship
+006459_0,006459,bulk cargo carrier,ore carrier,bulk cargo carrier,general cargo ship,general cargo ship
+006460_0,006460,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006461_0,006461,bulk cargo carrier,ore carrier,bulk cargo carrier,general cargo ship,general cargo ship
+006462_0,006462,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006463_0,006463,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006464_0,006464,ore carrier,bulk cargo carrier,ore carrier,ore carrier,ore carrier
+006465_0,006465,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006466_0,006466,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006467_0,006467,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006468_0,006468,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006469_0,006469,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006470_0,006470,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006471_0,006471,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006472_0,006472,ore carrier,ore carrier,ore carrier,ore carrier,ore carrier
+006473_0,006473,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006474_0,006474,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006475_0,006475,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006476_0,006476,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006477_0,006477,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006478_0,006478,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006479_0,006479,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006480_0,006480,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006481_0,006481,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006482_0,006482,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006483_0,006483,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006484_0,006484,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006485_0,006485,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006486_0,006486,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006487_0,006487,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006488_0,006488,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006489_0,006489,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,bulk cargo carrier
+006490_0,006490,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,bulk cargo carrier
+006491_0,006491,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship
+006492_0,006492,bulk cargo carrier,container ship,bulk cargo carrier,general cargo ship,general cargo ship
+006493_0,006493,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+006494_0,006494,bulk cargo carrier,container ship,general cargo ship,general cargo ship,general cargo ship
+006495_0,006495,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+006496_0,006496,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+006497_0,006497,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+006498_0,006498,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,fishing boat
+006499_0,006499,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship
+006500_0,006500,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,bulk cargo carrier
+006501_0,006501,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006501_1,006501,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006502_0,006502,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006502_1,006502,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,fishing boat
+006503_0,006503,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006504_0,006504,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006505_0,006505,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006506_0,006506,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006507_0,006507,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006508_0,006508,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006509_0,006509,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006510_0,006510,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006511_0,006511,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006512_0,006512,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,fishing boat
+006513_0,006513,bulk cargo carrier,general cargo ship,general cargo ship,general cargo ship,fishing boat
+006514_0,006514,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006515_0,006515,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006516_0,006516,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+006517_0,006517,bulk cargo carrier,general cargo ship,bulk cargo carrier,general cargo ship,general cargo ship
+006518_0,006518,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006519_0,006519,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006520_0,006520,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006521_0,006521,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006522_0,006522,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,ore carrier
+006523_0,006523,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006524_0,006524,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006525_0,006525,bulk cargo carrier,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier
+006526_0,006526,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006527_0,006527,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006528_0,006528,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006529_0,006529,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006530_0,006530,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier
+006531_0,006531,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006532_0,006532,bulk cargo carrier,fishing boat,ore carrier,ore carrier,general cargo ship
+006533_0,006533,bulk cargo carrier,bulk cargo carrier,ore carrier,bulk cargo carrier,fishing boat
+006534_0,006534,bulk cargo carrier,fishing boat,general cargo ship,general cargo ship,fishing boat
+006535_0,006535,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006536_0,006536,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006537_0,006537,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006538_0,006538,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006539_0,006539,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006540_0,006540,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006541_0,006541,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006542_0,006542,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship,general cargo ship
+006543_0,006543,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,fishing boat
+006544_0,006544,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006545_0,006545,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006546_0,006546,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006547_0,006547,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006548_0,006548,bulk cargo carrier,general cargo ship,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006549_0,006549,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006550_0,006550,bulk cargo carrier,ore carrier,bulk cargo carrier,bulk cargo carrier,general cargo ship
+006971_0,006971,passenger ship,fishing boat,container ship,passenger ship,passenger ship
+006972_0,006972,passenger ship,container ship,general cargo ship,passenger ship,passenger ship
+006973_0,006973,passenger ship,general cargo ship,general cargo ship,general cargo ship,fishing boat
+006974_0,006974,passenger ship,general cargo ship,container ship,passenger ship,passenger ship
+006975_0,006975,passenger ship,container ship,container ship,fishing boat,fishing boat
+006975_1,006975,passenger ship,passenger ship,passenger ship,passenger ship,passenger ship
+006976_0,006976,passenger ship,general cargo ship,passenger ship,passenger ship,passenger ship
+006976_1,006976,passenger ship,container ship,container ship,passenger ship,fishing boat
+006977_0,006977,fishing boat,passenger ship,container ship,fishing boat,fishing boat
+006978_0,006978,fishing boat,general cargo ship,container ship,container ship,passenger ship
+006979_0,006979,fishing boat,passenger ship,passenger ship,container ship,fishing boat
+006980_0,006980,fishing boat,passenger ship,passenger ship,passenger ship,fishing boat
+006981_0,006981,fishing boat,fishing boat,general cargo ship,fishing boat,fishing boat
+006981_1,006981,fishing boat,fishing boat,passenger ship,passenger ship,fishing boat
+006982_0,006982,fishing boat,passenger ship,container ship,passenger ship,passenger ship
+006983_0,006983,fishing boat,general cargo ship,container ship,passenger ship,passenger ship
+006983_1,006983,fishing boat,passenger ship,passenger ship,fishing boat,fishing boat
+006984_0,006984,fishing boat,container ship,container ship,passenger ship,fishing boat
+006984_1,006984,fishing boat,general cargo ship,general cargo ship,passenger ship,passenger ship
+006985_0,006985,fishing boat,fishing boat,passenger ship,passenger ship,fishing boat
+006986_0,006986,fishing boat,fishing boat,fishing boat,passenger ship,fishing boat
+006987_0,006987,fishing boat,fishing boat,passenger ship,passenger ship,fishing boat
+006988_0,006988,fishing boat,fishing boat,passenger ship,passenger ship,fishing boat
+006989_0,006989,fishing boat,fishing boat,passenger ship,passenger ship,fishing boat
+006990_0,006990,fishing boat,ore carrier,passenger ship,passenger ship,passenger ship
+006991_0,006991,fishing boat,ore carrier,passenger ship,passenger ship,fishing boat
+006992_0,006992,fishing boat,ore carrier,passenger ship,passenger ship,fishing boat
+006993_0,006993,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006994_0,006994,fishing boat,fishing boat,fishing boat,fishing boat,general cargo ship
+006995_0,006995,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006996_0,006996,fishing boat,fishing boat,fishing boat,fishing boat,general cargo ship
+006997_0,006997,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006998_0,006998,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+006999_0,006999,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat
+007000_0,007000,fishing boat,fishing boat,fishing boat,fishing boat,fishing boat

@@ -1,0 +1,13 @@
+{
+ "n": 100,
+ "median_ms": 101.23540001222864,
+ "p90_ms": 105.30905998311937,
+ "peak_gb": 3.802678108215332,
+ "weights_gb": {
+  "siglip": 1.6574792861938477,
+  "dino": 2.1168603897094727
+ },
+ "gpu": "NVIDIA GeForce RTX 3060",
+ "siglip": "google/siglip-so400m-patch14-384",
+ "dino": "facebook/dinov2-giant"
+}
