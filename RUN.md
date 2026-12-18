@@ -12,10 +12,13 @@ set O=%R%\outputs
 set AN=%R%\data\annotations
 set S=%R%\data\splits\block\clean
 set G=%R%\data\splits\block\groups.csv
+set VOC=%R%\data\SeaShips7000
 ```
 
 Place SeaShips in `%R%\data\SeaShips7000` (folders `JPEGImages`, `Annotations`, `ImageSets\Main`) and copy the
-repository's `data` folder into `%R%\data`. The annotation batches go to `%R%\data\annotations\<batch>`.
+repository's `data` folder into `%R%\data`. If the SeaShips archive unpacks into a subfolder, set `VOC` to the
+folder that holds `JPEGImages`, `Annotations` and `ImageSets`; the official split is `%VOC%\ImageSets\Main`.
+The annotation batches go to `%R%\data\annotations\<batch>`.
 
 ## 1. Crops, embeddings and leakage in the official split (GPU)
 
@@ -154,7 +157,7 @@ for %%K in (0 1 2 3 4) do python scripts\22_evidence_model.py --out %O%\seeds\se
     --split %S%\seed%%K --groups %G% --ann %A% --only-mode ia50 --hard %H% --dump-decision
 python scripts\22_evidence_model.py --out %O%\seeds\official\%E% ^
     --readout %O%\readout_qwen3vl2b --layers %O%\layers_qwen3vl2b --verify %V% --dino %DV% ^
-    --split %R%\data\SeaShips7000\ImageSets\Main --groups %G% --ann %A% --only-mode ia50
+    --split %VOC%\ImageSets\Main --groups %G% --ann %A% --only-mode ia50 --hard %H% --dump-decision
 ```
 
 Step 23 expects each run folder to hold `evidence\evidence_summary.json`, so the summaries are first copied into
@@ -224,7 +227,7 @@ python scripts\32_figure_data.py --out %O%\figure_data
 python scripts\33_annotation_counts.py --out %O%\annotation_counts.md
 python figures\make_figures.py --per-crop %O%\figure_data\per_crop_figures.csv ^
     --logit-lens %O%\figure_data\fig4_logit_lens.csv --extra %O%\seeds\seed0\%E%\evidence_per_crop_extra.csv ^
-    --frames %R%\data\SeaShips7000\JPEGImages --out %R%\figures_out
+    --frames %VOC%\JPEGImages --out %R%\figures_out
 ```
 
 Step 28 must run before Step 30, which reads `conditions.csv`. Step 34 applies the confidence threshold that keeps a
@@ -419,3 +422,181 @@ The four folds can run in parallel (one window each; set `OMP_NUM_THREADS`, `MKL
 `OPENBLAS_NUM_THREADS` to share the CPU). Step 29 `pooled` compares each held-out vessel with the same vessel on the
 five block splits; `cluster` and `assign` of Step 39 are the tools used to read the camera names and are not needed
 to reproduce the splits.
+
+## 11. Further analyses: leakage per method, citers without the image, flags, cue source and suggested types
+
+These steps use the outputs of §§4–10 and the variables set there (`E`, `V`, `DV`, `H`, `A`, `RS`, `SR`). `F` holds
+the arguments shared by the Step 22 runs of FIDES, `SG` those of the contrastive-cue runs (§10).
+
+```bat
+set F=--readout %O%\readout_qwen3vl2b --layers %O%\layers_qwen3vl2b --groups %G% --ann %A% --only-mode ia50 --hard %H%
+set SG=%F% --verify %O%\siglip\siglip_cues.jsonl --dino %DV% --direct-cues
+set ZS=%O%\expert_prompt\cue_none_Qwen3-VL-2B-Instruct.jsonl
+set ZL=%O%\zeroshot\cue_ft_qwen3vl2b_merged.jsonl
+if not exist %O%\audit mkdir %O%\audit
+if not exist %O%\additional mkdir %O%\additional
+```
+
+**Leakage and shift for every method** (CPU, under an hour). Step 51 fits the 1-NN lookup and the three linear
+probes on every split and keeps their per-vessel answers; Step 52 compares them with FIDES, the feature-matched
+repair and the evidence route alone on the official split, the block splits, the held-out campaigns (§8) and the
+held-out cameras (§10), with block-bootstrap intervals for FIDES against the DINOv2-giant probe (Table 2). Step 11
+gives the LLM-state probe on the official split and each block split.
+
+```bat
+set SPL=--split "official=%VOC%\ImageSets\Main"
+set RUN=--run "official=%O%\seeds\official\%E%"
+set CAMP=
+set LOCO=
+for %%K in (0 1 2 3 4) do call set SPL=%%SPL%% --split "seed%%K=%S%\seed%%K"
+for %%K in (0 1 2 3 4) do call set RUN=%%RUN%% --run "seed%%K=%O%\seeds\seed%%K\%E%"
+for /d %%D in (%R%\data\splits_campaign\hold_*) do (call set SPL=%%SPL%% --split "camp_%%~nxD=%%D"& ^
+    call set RUN=%%RUN%% --run "camp_%%~nxD=%O%\campaign\%%~nxD"& call set CAMP=%%CAMP%% camp_%%~nxD)
+for /d %%D in (%R%\data\splits\loco\hold_*) do (call set SPL=%%SPL%% --split "loco_%%~nxD=%%D"& ^
+    call set RUN=%%RUN%% --run "loco_%%~nxD=%O%\loco\%%~nxD"& call set LOCO=%%LOCO%% loco_%%~nxD)
+python scripts\51_split_baselines.py --out %O%\audit\baselines --leak %O%\leakage --layers %O%\layers_qwen3vl2b ^
+    --giant %O%\dino_variants\emb_giant_224_cls.npy %SPL%
+python scripts\52_leak_shift_report.py --out %O%\audit --baselines %O%\audit\baselines ^
+    --block seed0 seed1 seed2 seed3 seed4 --campaign %CAMP% --loco %LOCO% %SPL% %RUN% ^
+    --zs %O%\zeroshot\plain_Qwen3-VL-2B-Instruct.jsonl --timestamps %O%\timestamps\timestamps.csv --groups %G%
+python scripts\11_layer_probe.py probe --out %O%\layers_qwen3vl2b --split %VOC%\ImageSets\Main --leak %O%\leakage ^
+    --report-out %O%\additional\probe_official
+for %%K in (0 1 2 3 4) do python scripts\11_layer_probe.py probe --out %O%\layers_qwen3vl2b --split %S%\seed%%K ^
+    --leak %O%\leakage --report-out %O%\additional\probe_seed%%K
+```
+
+The official-split row of FIDES reads the official run of §7. The contrastive-cue scorer on the official split:
+
+```bat
+python scripts\22_evidence_model.py --out %O%\official_siglip %SG% --res-dino-only --split %VOC%\ImageSets\Main ^
+    --dump-decision
+```
+
+**Near-duplicate frames returned to training** (CPU; Table E.1). Step 54 `build` takes every fifth image of each test
+block (hand-annotated images excluded) out of the test set and writes three splits per block split that share the
+remaining test images: `ctrl` (training unchanged), `leak` (the taken images added to training) and `size` (as many
+validation images moved to training). The released lists are in `data/splits/injection`. Steps 51 and 22 are run on
+them and `report` compares the three:
+
+```bat
+set J=%R%\data\splits\injection
+python scripts\54_leak_injection.py build --out %J% --split-root %S% --groups %G% ^
+    --timestamps %O%\timestamps\timestamps.csv --ann %A%
+set SPJ=
+for %%K in (0 1 2 3 4) do for %%C in (ctrl leak size) do call set SPJ=%%SPJ%% --split "inj%%K_%%C=%J%\seed%%K_%%C"
+python scripts\51_split_baselines.py --out %O%\audit\baselines --leak %O%\leakage --layers %O%\layers_qwen3vl2b ^
+    --giant %O%\dino_variants\emb_giant_224_cls.npy %SPJ%
+for %%C in (ctrl leak size) do python scripts\22_evidence_model.py --out %O%\inject\seed0_%%C %F% --verify %V% ^
+    --dino %DV% --split %J%\seed0_%%C
+python scripts\54_leak_injection.py report --out %O%\audit --splits %J% --baselines %O%\audit\baselines ^
+    --run "inj0_ctrl=%O%\inject\seed0_ctrl" --run "inj0_leak=%O%\inject\seed0_leak" --run "inj0_size=%O%\inject\seed0_size"
+```
+
+**Citations against citers that do not look at the image** (CPU, seconds; Table G.3). Step 47 gives the shares of
+cited features annotated present, absent and not visible on the annotated test crops answered by every source;
+Step 49 adds a class-prior citer (the cues most often present for the answered class, or for the true class) and a
+random citer, each citing as many cues as FIDES on every crop:
+
+```bat
+python scripts\47_citation_shares.py --out %O%\additional --zs "Zero-shot free text=%ZS%" ^
+    --zs "LoRA free text=%ZL%" --per-crop %O%\seeds\seed0\%E%\evidence_per_crop.csv --ann %AN%\test300
+python scripts\49_citation_baselines.py --out %O%\audit --zs "Zero-shot free text=%ZS%" --zs "LoRA free text=%ZL%" ^
+    --per-crop "FIDES=%O%\seeds\seed0\%E%\evidence_per_crop.csv" ^
+    --per-crop "Contrastive cues=%O%\seeds\seed0\siglip_cbm\evidence_per_crop.csv" ^
+    --summary %O%\seeds\seed0\%E%\evidence_summary.json --ann %A% --test-ann %AN%\test300 --split %S%\seed0 --groups %G%
+```
+
+**Contrastive cues on unfamiliar footage** (CPU): the runs of §10 on the held-out campaigns and cameras, their
+vessel-by-vessel comparison with the block splits and their tier B errors:
+
+```bat
+for /d %%D in (%R%\data\splits_campaign\hold_*) do python scripts\22_evidence_model.py ^
+    --out %O%\campaign_siglip\%%~nxD %SG% --res-dino-only --split %%D --dump-decision
+for /d %%D in (%R%\data\splits\loco\hold_*) do python scripts\22_evidence_model.py ^
+    --out %O%\loco_siglip\%%~nxD %SG% --res-dino-only --split %%D --dump-decision
+for %%W in (campaign loco) do (
+  set RUNS=
+  set NAMES=
+  for /d %%D in (%O%\%%W_siglip\hold_*) do (call set RUNS=%%RUNS%% %%D& call set NAMES=%%NAMES%% %%~nxD)
+  call python scripts\29_temporal_split.py pooled --leak %O%\leakage --clean %S%\seed0 --groups %G% ^
+      --out %O%\%%W_siglip --runs %%RUNS%% --names %%NAMES%% --clean-runs %SR% )
+```
+
+and `tier_error_share.py` as in §10 on the `evidence_per_crop.csv` files of `%SR%` and of `%O%\campaign_siglip\hold_*`
+and `%O%\loco_siglip\hold_*` (written to `%O%\additional\tier_siglip_block.txt`, `tier_siglip_campaign.txt` and
+`tier_siglip_loco.txt`).
+
+**Tier B flags against a confidence flag of the same size** (CPU, seconds; Table H.2):
+
+```bat
+python scripts\50_flags_vs_confidence.py --out %O%\audit --leak %O%\leakage --groups %G% ^
+    --set "FIDES, block splits=%O%\seeds\seed*\%E%" --set "FIDES, unseen campaigns=%O%\campaign\hold_*" ^
+    --set "FIDES, unseen cameras=%O%\loco\hold_*" --set "Contrastive cues, block splits=%O%\seeds\seed*\siglip_cbm" ^
+    --set "Contrastive cues, unseen campaigns=%O%\campaign_siglip\hold_*" ^
+    --set "Contrastive cues, unseen cameras=%O%\loco_siglip\hold_*"
+```
+
+**Cue source against residual** (CPU, overnight; Table G.1). LLM cues with the DINOv2-only residual of the
+contrastive-cue baseline, and contrastive cues with the full residual of FIDES; Step 46 then recomputes the simulated
+correction for the four combinations, and for the main variants with selective review and wrong edits (Table G.4):
+
+```bat
+for %%K in (0 1 2 3 4) do python scripts\22_evidence_model.py --out %O%\seeds\seed%%K\evidence_v3_dinores %F% ^
+    --verify %V% --dino %DV% --split %S%\seed%%K --res-dino-only --dump-decision
+for %%K in (0 1 2 3 4) do python scripts\22_evidence_model.py --out %O%\seeds\seed%%K\siglip_fullres %SG% ^
+    --split %S%\seed%%K --dump-decision
+set P=%O%\seeds\seed{seed}
+python scripts\46_selective_correction.py --out %O%\audit\factorial --set "FIDES=%P%\%E%" ^
+    --set "LLM cues, DINOv2-only residual=%P%\evidence_v3_dinores" ^
+    --set "Contrastive cues, full residual=%P%\siglip_fullres" ^
+    --set "Contrastive cues, DINOv2-only residual=%P%\siglip_cbm"
+python scripts\46_selective_correction.py --out %O%\additional --set "FIDES=%P%\%E%" ^
+    --set "SigLIP cues=%P%\siglip_cbm" --set "No annotations=%P%\evidence_noann" --ann %A% --ann-for "No annotations"
+```
+
+The annotation-free run (`evidence_noann`, §7) needs `--dump-decision` for Step 46.
+
+**Calibration on training annotations only** (CPU, long: all four route modes are fitted). Platt calibration and the
+cue gates are fitted on training annotations only, and the route mode is chosen on validation:
+
+```bat
+for %%K in (0 1 2 3 4) do python scripts\22_evidence_model.py --out %O%\seeds\seed%%K\evidence_v3_caltrain ^
+    --readout %O%\readout_qwen3vl2b --layers %O%\layers_qwen3vl2b --groups %G% --ann %A% --hard %H% ^
+    --verify %V% --dino %DV% --split %S%\seed%%K --cal-train-only --dump-decision
+```
+
+**A suggested type in the prompt** (GPU, then CPU; Section 5.2, Table F.1). Step 53 passes each of the 600 test crops
+of Step 14 once with the plain prompt and once with each suggestion sentence, and measures how far the image-token
+state that the cue heads read and the final-token state move; Step 14 runs the misleading verdict on the LoRA-tuned
+Qwen3-VL-2B and on Qwen2.5-VL-3B; Step 55 gives the paired adoption and accuracy of all three models:
+
+```bat
+python scripts\53_hint_invariance.py extract --out %O%\audit\hint --hints %O%\expert_prompt\hints.csv ^
+    --crops %R%\data\crops
+python scripts\53_hint_invariance.py score --out %O%\audit\hint --hints %O%\expert_prompt\hints.csv ^
+    --layers %O%\layers_qwen3vl2b --cue-heads %O%\seeds\seed0\%E%\cue_heads.npz --split %S%\seed0 --leak %O%\leakage
+for %%F in (expert_prompt_lora expert_prompt_q25) do (
+  if not exist %O%\%%F mkdir %O%\%%F
+  copy /y %O%\expert_prompt\hints.csv %O%\%%F\hints.csv > nul )
+for %%M in (plain cue) do for %%H in (none mislead) do (
+  python scripts\14_expert_prompt.py run --out %O%\expert_prompt_lora --mode %%M --hint %%H ^
+      --model %O%\ft_qwen3vl2b\merged --crops %R%\data\crops --test-ann %AN%\test300
+  python scripts\14_expert_prompt.py run --out %O%\expert_prompt_q25 --mode %%M --hint %%H ^
+      --model %Q25% --crops %R%\data\crops --test-ann %AN%\test300 )
+python scripts\14_expert_prompt.py score --out %O%\expert_prompt_lora --model %O%\ft_qwen3vl2b\merged --test-ann %AN%\test300
+python scripts\14_expert_prompt.py score --out %O%\expert_prompt_q25 --model %Q25% --test-ann %AN%\test300
+python scripts\55_adoption_paired.py --out %O%\audit ^
+    --model "Qwen3-VL-2B (zero-shot)=%O%\expert_prompt|Qwen3-VL-2B-Instruct" ^
+    --model "Qwen3-VL-2B (LoRA)=%O%\expert_prompt_lora|ft_qwen3vl2b_merged" ^
+    --model "Qwen2.5-VL-3B (zero-shot)=%O%\expert_prompt_q25|Qwen2.5-VL-3B-Instruct"
+```
+
+Keep the `extract` and `score` calls of Step 53 as separate commands (PyTorch and NumPy load different OpenMP runtimes
+on Windows).
+
+**Runtime of the contrastive-cue baseline** (GPU; SigLIP and DINOv2-giant only, so the peak memory is that of the
+baseline alone):
+
+```bat
+python scripts\48_siglip_runtime.py --out %O%\additional --n 100 --split %S%\seed0 --leak %O%\leakage
+```

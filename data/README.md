@@ -17,6 +17,7 @@ padding of the box width and height on each side.
 | `splits/block/clean/seed0` ... `seed4` | Image-id lists `train.txt`, `val.txt`, `trainval.txt`, `test.txt` (VOC style). |
 | `splits/campaign/` | Leave-one-campaign-out splits: one folder per held-out campaign with the same four lists, and `campaign_summary.json`. |
 | `splits/loco/` | Leave-one-camera-out splits: one folder per held-out camera fold (`hold_HJ005`, `hold_HQ002`, `hold_HQ010_HQ011`, `hold_HQ211`) with the same lists. |
+| `splits/injection/` | Near-duplicate frames returned to training (Step 54): for each block split, `seedK_ctrl` (training unchanged), `seedK_leak` (every fifth image of each test block moved into training) and `seedK_size` (as many validation images moved into training), with the same remaining test images; `inject_build.json` gives the counts. |
 | `annotations/<batch>/` | Cue annotations of one batch: the key file (crop id and class) and the filled sheet. File names: `pilot/pilot_key.csv`, `pilot/pilot_cues_filled.csv`; `pilot2/pilot_key.csv`, `pilot2/pilot_cues.csv`; all other batches `key.csv`, `cues_filled.csv`. The scripts select batches by these names, so keep them unchanged. |
 | `blind_check/gold2/` | Blind review: `gold2_key.csv` (crop, cue and hidden stratum of each item) and `gold2_filled.csv` (judgements). |
 

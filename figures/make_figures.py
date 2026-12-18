@@ -124,8 +124,8 @@ def hbars(ax, labels, vals, colors, highlight_mask, xlabel, xmax, fmt="{:.1f}%")
     style_bar_axes(ax, xmax)
 
 
-# ------------------------------------------------------------------ Fig. 1 (double column)
-def fig1(out: Path):
+# ------------------------------------------------------------------ fig4_summary (double column)
+def fig4_summary(out: Path):
     """Headline findings on the proposed capture-time block split."""
     fig, axs = plt.subplots(
         2, 2, figsize=(COL2, 2.95),
@@ -181,8 +181,8 @@ def fig1(out: Path):
     save(fig, out, "fig4_summary")
 
 
-# ------------------------------------------------------------------ Fig. 2 (double column)
-def fig2(out: Path):
+# ------------------------------------------------------------------ fig1_leakage (double column)
+def fig1_leakage(out: Path):
     """(a) Official vs. capture-time block split schematic; (b) test accuracy and rank inversion."""
     fig = plt.figure(figsize=(COL2, 2.65))
     gs = fig.add_gridspec(1, 2, width_ratios=[1.22, 1.18], wspace=0.24)
@@ -256,29 +256,33 @@ def fig2(out: Path):
     axb.set_axisbelow(True)
     axb.yaxis.grid(True, color=GRID, lw=0.55)
     data = [
-        ("1-NN lookup", 97.2, 78.5, ORANGE, 1.65, 4),
-        ("FIDES", 95.8, 83.3, BLUE, 1.80, 5),
-        ("LLM-state probe", 95.2, 80.7, GREY, 1.0, 2),
-        ("DINOv2 probe", 93.6, 80.7, GREY, 1.0, 2),
-        ("Cue-only", 82.8, 74.8, GREY, 1.0, 2),
+        ("1-NN lookup", 97.2, 78.5, ORANGE, 1.65, 4, "-"),
+        ("FIDES", 96.2, 83.3, BLUE, 1.80, 5, "-"),
+        ("LLM-state probe", 90.5, 82.3, GREY, 1.0, 2, "-"),
+        ("DINOv2 probe", 93.6, 80.7, GREY, 1.0, 2, "-"),
+        ("Cue-only", 82.8, 74.8, GREY, 1.0, 2, "--"),
     ]
-    for name, a, b, c, lw, zo in data:
-        axb.plot([0, 1], [a, b], "-o", color=c, lw=lw, ms=3.8, mec="white", mew=0.4, zorder=zo)
+    for name, a, b, c, lw, zo, ls in data:
+        axb.plot([0, 1], [a, b], ls=ls, marker="o", color=c, lw=lw, ms=3.8, mec="white", mew=0.4, zorder=zo)
 
     # Left labels (official split)
-    axb.text(-0.09, 97.7, "1-NN (97.2%)", ha="right", va="center", fontsize=6.4, color=ORANGE, fontweight="bold")
-    axb.text(-0.09, 95.4, "FIDES (95.8%)", ha="right", va="center", fontsize=6.4, color=BLUE, fontweight="bold")
-    axb.text(-0.09, 92.8, "Probes (93.6–95.2%)", ha="right", va="center", fontsize=6.0, color=GREY)
-    axb.text(-0.09, 82.8, "Cue-only (82.8%)", ha="right", va="center", fontsize=6.2, color=GREY)
+    axb.text(-0.09, 98.1, "1-NN (97.2%)", ha="right", va="center", fontsize=6.3, color=ORANGE, fontweight="bold")
+    axb.text(-0.09, 95.7, "FIDES (96.2%)", ha="right", va="center", fontsize=6.3, color=BLUE, fontweight="bold")
+    axb.text(-0.09, 92.0, "Probes (90.5–93.6%)", ha="right", va="center", fontsize=5.9, color=GREY)
+    axb.text(-0.09, 82.8, "Cue-only† (82.8%)", ha="right", va="center", fontsize=6.1, color=GREY)
 
-    # Right labels (block split)
-    axb.text(1.09, 83.5, "FIDES (83.3%)", ha="left", va="center", fontsize=6.4, color=BLUE, fontweight="bold")
-    axb.text(1.09, 80.8, "Both probes (80.7%)", ha="left", va="center", fontsize=6.1, color=GREY)
-    axb.text(1.09, 78.2, "1-NN (78.5%)", ha="left", va="center", fontsize=6.4, color=ORANGE, fontweight="bold")
-    axb.text(1.09, 74.8, "Cue-only (74.8%)", ha="left", va="center", fontsize=6.2, color=GREY)
+    # Right labels (block split) — nudged vertically for clean separation with short leader ticks where needed
+    axb.plot([1.03, 1.08], [83.3, 84.5], color=BLUE, lw=0.5, zorder=2)
+    axb.text(1.10, 84.6, "FIDES (83.3%)", ha="left", va="center", fontsize=6.2, color=BLUE, fontweight="bold")
+    axb.text(1.10, 82.3, "LLM-state probe (82.3%)", ha="left", va="center", fontsize=5.8, color=GREY)
+    axb.plot([1.03, 1.08], [80.7, 80.3], color=GREY, lw=0.45, zorder=2)
+    axb.text(1.10, 80.2, "DINOv2 probe (80.7%)", ha="left", va="center", fontsize=5.8, color=GREY)
+    axb.plot([1.03, 1.08], [78.5, 78.1], color=ORANGE, lw=0.5, zorder=2)
+    axb.text(1.10, 78.0, "1-NN (78.5%)", ha="left", va="center", fontsize=6.2, color=ORANGE, fontweight="bold")
+    axb.text(1.10, 74.8, "Cue-only† (74.8%)", ha="left", va="center", fontsize=6.1, color=GREY)
 
     axb.set_xticks([0, 1], ["Official split", "Block split"])
-    axb.set_xlim(-1.55, 2.55)
+    axb.set_xlim(-1.60, 2.85)
     axb.set_ylim(72, 100.5)
     axb.set_ylabel("Test accuracy (%)")
     axb.tick_params(axis="x", top=False)
@@ -287,7 +291,7 @@ def fig2(out: Path):
     save(fig, out, "fig1_leakage")
 
 
-# ------------------------------------------------------------------ Fig. 3 (double column)
+# ------------------------------------------------------------------ fig2_architecture (double column)
 def _rbox(ax, x, y, w, h, text, fc="white", ec=INK, lw=0.7, fs=6.4, weight="normal", ls="-", r=0.8):
     ax.add_patch(FancyBboxPatch(
         (x, y), w, h,
@@ -308,7 +312,7 @@ def _arr(ax, *pts, color=INK, lw=0.75, ls="-"):
     ))
 
 
-def fig3(out: Path):
+def fig2_architecture(out: Path):
     """End-to-end FIDES architecture schematic (zero label/border collisions)."""
     fig, ax = plt.subplots(figsize=(COL2, 3.75))
     ax.set_xlim(0, 102)
@@ -407,7 +411,7 @@ def fig3(out: Path):
     save(fig, out, "fig2_architecture")
 
 
-# ------------------------------------------------------------------ Worked-example row helper (Figs. 4 & 9)
+# ------------------------------------------------------------------ worked-example row helper (fig3, fig9)
 def _draw_worked_row(fig, gs_row, cues_df: pd.DataFrame, ann_df: pd.DataFrame,
                      crop_img: Image.Image, crop_id: str, letters=("a", "b", "c"),
                      show_xlabels=True, row_header=None):
@@ -537,8 +541,8 @@ def _draw_worked_row(fig, gs_row, cues_df: pd.DataFrame, ann_df: pd.DataFrame,
     plabel(axc, letters[2], x=-0.04, y=1.03)
 
 
-# ------------------------------------------------------------------ Fig. 4 (double column): nominal worked example
-def fig4_worked(out: Path, cues_df: pd.DataFrame, ann_df: pd.DataFrame, crop_img: Image.Image, crop_id="003863_0"):
+# ------------------------------------------------------------------ fig3_worked_example (double column)
+def fig3_worked_example(out: Path, cues_df: pd.DataFrame, ann_df: pd.DataFrame, crop_img: Image.Image, crop_id="003863_0"):
     """Nominal Tier A worked example (frame 003863): FIDES and all decidable cues correct."""
     fig = plt.figure(figsize=(COL2, 3.15))
     gs_outer = fig.add_gridspec(1, 1)
@@ -547,7 +551,7 @@ def fig4_worked(out: Path, cues_df: pd.DataFrame, ann_df: pd.DataFrame, crop_img
     save(fig, out, "fig3_worked_example")
 
 
-# ------------------------------------------------------------------ Fig. 9 (double column, 2 rows): Appendix D failure examples
+# ------------------------------------------------------------------ fig9_failure_examples (double column, 2 rows)
 def fig9_failures(out: Path, cues_df: pd.DataFrame, ann_df: pd.DataFrame,
                   crop_recovered: Image.Image, crop_unrecovered: Image.Image,
                   cid_recovered="004075_0", cid_unrecovered="006437_0"):
@@ -563,7 +567,7 @@ def fig9_failures(out: Path, cues_df: pd.DataFrame, ann_df: pd.DataFrame,
     save(fig, out, "fig9_failure_examples")
 
 
-# ------------------------------------------------------------------ Fig. 5 (double column): logit lens
+# ------------------------------------------------------------------ fig5_logit_lens (double column)
 def fig5_logit_lens(out: Path, path: Path):
     """(a) Linear-probe vs. class-word readout accuracy across layers; (b) predicted class distribution."""
     ll = pd.read_csv(path)
@@ -610,7 +614,7 @@ def fig5_logit_lens(out: Path, path: Path):
     save(fig, out, "fig5_logit_lens")
 
 
-# ------------------------------------------------------------------ Fig. 6 (single column): evidence dial
+# ------------------------------------------------------------------ fig6_dial (single column)
 def fig6_dial(out: Path):
     """Accuracy vs. tier A share across residual L2 penalty lambda (mean of five block splits)."""
     acc = [84.3, 84.2, 83.7, 83.0, 80.7, 76.5, 73.3]
@@ -629,7 +633,7 @@ def fig6_dial(out: Path):
     ax.scatter([tA[2], tA[3]], [acc[2], acc[3]], s=58, facecolors="none", edgecolors=BLUE,
                linewidths=0.9, zorder=5)
 
-    ax.annotate("$\\lambda=0$", (tA[0], acc[0]), xytext=(-4, -10), textcoords="offset points", ha="center", fontsize=6.4)
+    ax.annotate("$\\lambda=0$", (tA[0], acc[0]), xytext=(-6, -12), textcoords="offset points", ha="center", fontsize=6.4)
     ax.annotate("$\\lambda=10^{-3}$", (tA[4], acc[4]), xytext=(5, 3), textcoords="offset points", ha="left", fontsize=6.4)
     ax.annotate("$\\lambda=10^{-1}$", (tA[6], acc[6]), xytext=(-5, -2), textcoords="offset points", ha="right", va="top", fontsize=6.4)
     ax.annotate(
@@ -639,7 +643,7 @@ def fig6_dial(out: Path):
         arrowprops=dict(arrowstyle="-|>", lw=0.65, color=BLUE, mutation_scale=6),
     )
 
-    ax.set_xlabel("Tier A share: answers decided by the evidence route alone (%)", fontsize=6.7)
+    ax.set_xlabel("Tier A share: answers the evidence route gives on its own (%)", fontsize=6.7)
     ax.set_ylabel("Accuracy (%)")
     ax.set_xlim(76, 100)
     ax.set_ylim(70, 90)
@@ -677,7 +681,7 @@ def voc_boxes(xml_path):
     return out
 
 
-# ------------------------------------------------------------------ Fig. 7 (double column): overlap
+# ------------------------------------------------------------------ fig7_overlap (double column)
 def fig7_overlap(out: Path, bins_data, examples_records):
     """(a) FIDES accuracy vs. target box covered share; (b-d) three coastal overlap examples."""
     point, lo, hi, n_labels = bins_data
@@ -752,7 +756,7 @@ def fig7_overlap(out: Path, bins_data, examples_records):
     save(fig, out, "fig7_overlap")
 
 
-# ------------------------------------------------------------------ Fig. 8 (single column): risk-coverage
+# ------------------------------------------------------------------ fig8_risk_coverage (single column)
 def fig8_risk_coverage(out: Path, cov_pct, cc, ct, cd):
     """Risk-coverage curves for three selective abstention scores (mean of five block splits)."""
     fig, ax = plt.subplots(figsize=(COL1, 2.65))
@@ -792,17 +796,17 @@ def main():
     p.add_argument("--logit-lens", type=Path, default=here / "fig4_logit_lens.csv")
     p.add_argument("--frames", type=Path, default=None, help="SeaShips frames/XML directory (optional if frames_cache exists)")
     p.add_argument("--examples", type=Path, default=here / "examples_fig7_cached.csv")
-    p.add_argument("--extra", type=Path, default=None, help="Seed-0 extra metrics CSV for Figs. 4 & 9 (optional)")
+    p.add_argument("--extra", type=Path, default=None, help="Seed-0 evidence_per_crop_extra.csv for the worked examples (optional)")
     p.add_argument("--ann", type=Path, default=here / "worked_examples_ann.csv")
     p.add_argument("--worked-cues", type=Path, default=here / "worked_examples_cues.csv")
     p.add_argument("--cache", type=Path, default=here / "frames_cache")
     p.add_argument("--out", type=Path, default=here / "figures")
     a = p.parse_args()
 
-    # Figs. 1, 2, 3, 5, 6
-    fig1(a.out)
-    fig2(a.out)
-    fig3(a.out)
+    # figures without image panels
+    fig1_leakage(a.out)
+    fig2_architecture(a.out)
+    fig4_summary(a.out)
     fig5_logit_lens(a.out, a.logit_lens)
     fig6_dial(a.out)
 
@@ -826,12 +830,12 @@ def main():
     else:
         cues_df = pd.read_csv(a.worked_cues, dtype={"crop_id": str})
 
-    # Fig. 4 (nominal working example, Section 4.8) & Fig. 9 (failure & recovery examples, Appendix D)
-    fig4_worked(a.out, cues_df, ann_df, load_crop("003863_0"), crop_id="003863_0")
+    # worked example and failure examples
+    fig3_worked_example(a.out, cues_df, ann_df, load_crop("003863_0"), crop_id="003863_0")
     fig9_failures(a.out, cues_df, ann_df, load_crop("004075_0"), load_crop("006437_0"),
                   cid_recovered="004075_0", cid_unrecovered="006437_0")
 
-    # Fig. 7 & Fig. 8
+    # overlap and risk-coverage
     if a.per_crop and a.frames:
         pc = pd.read_csv(a.per_crop)
         bins_data = overlap_bins(pc)

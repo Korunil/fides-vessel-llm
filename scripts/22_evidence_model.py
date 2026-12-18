@@ -198,6 +198,8 @@ def main():
     ap.add_argument("--routing", choices=["sequential", "joint"], default="sequential",
                     help="sequential (v3, default): fit the cue bottleneck first, freeze it, then the residual on top "
                          "(as PCBM-h, Yuksekgonul et al. 2023); joint: both routes together (v2)")
+    ap.add_argument("--cal-train-only", action="store_true",
+                    help="Platt calibration and cue gates on training annotations only (validation annotations left out)")
     ap.add_argument("--only-mode", help="fit only this evidence-route mode (soft, hard, ia25, ia50); default: all, chosen on VAL")
     ap.add_argument("--quick", action="store_true", help="smaller grids (smoke test)")
     ap.add_argument("--dump-decision", action="store_true",
@@ -323,7 +325,7 @@ def main():
             if Path(d).exists():
                 ann.update(Z5.read_ann_folder(d)[1])
     ann = {(c, q): v for (c, q), v in ann.items() if c in pos_of}
-    ann_cal = {k: v for k, v in ann.items() if not te[pos_of[k[0]]]}
+    ann_cal = {k: v for k, v in ann.items() if not te[pos_of[k[0]]] and not (a.cal_train_only and va[pos_of[k[0]]])}
     ann_te = {k: v for k, v in ann.items() if te[pos_of[k[0]]]}
     print(f"annotated crops: calibration {len({c for c, _ in ann_cal})}, test {len({c for c, _ in ann_te})}")
 
@@ -401,7 +403,7 @@ def main():
     def ann_rows(d):
         cs_ = sorted({c for c, _ in d})
         return np.array([pos_of[c] for c in cs_], int)
-    va_ann = {k: v for k, v in ann_cal.items() if va[pos_of[k[0]]]}
+    va_ann = {k: v for k, v in ann.items() if va[pos_of[k[0]]]}
     ti_va, ti_te = ann_rows(va_ann), ann_rows(ann_te)
 
     def with_ann(Pm, d):
@@ -687,6 +689,8 @@ def main():
                             "auroc_test": te_auc(SL, j)[0], "n_test_P_A": list(te_auc(SL, j)[1:]),
                             "distill_r_cv": best[3][j], "usable": q in usable, "citable": q in citable}
                         for j, q in enumerate(CUES)}}
+    if a.cal_train_only:
+        summ["cal_train_only"] = True
     (out / "evidence_summary.json").write_text(json.dumps(summ, indent=1, default=lambda o: o.tolist() if hasattr(o, "tolist") else float(o)),
                                                encoding="utf-8")
     with open(out / "evidence_per_crop.csv", "w", newline="", encoding="utf-8") as fh:

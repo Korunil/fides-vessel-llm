@@ -67,15 +67,18 @@ the official split frames captured seconds apart fall on both sides of the train
 
 | | Result |
 | --- | --- |
-| Leakage in the official split | 99.0% of timed test vessels have a training or validation frame within 60 s; nearest-neighbour lookup reaches 97.2% there and 78.5% on the block split; trained models lose up to 14.5 points |
+| Leakage in the official split | 99.0% of timed test vessels have a training or validation frame within 60 s; nearest-neighbour lookup reaches 97.2% there and 78.5% on the block split; linear probes lose 8.2–12.9 points and FIDES 12.9 (96.2% → 83.3%) |
+| Leakage put back | returning near-duplicate frames to training restores 6.4–15.7 points (FIDES +10.4, seed 0); moving the same number of other images into training changes accuracy by −0.8 to +1.5 points |
 | Off-the-shelf LLM (Qwen3-VL-2B) | names 41.5% of vessels (seed 0); a linear probe on its hidden state identifies 81.9%; cites absent features in 40.2% of free-text citations |
 | **FIDES** | **83.3%** accuracy (95% CI 80.6–84.7), macro-F1 82.0%, 146 ms per vessel; 2.1 points below a feature-matched repair without an evidence route; DINOv2-giant probe 83.7% |
-| Tiers | the evidence route decides 80.9% of answers (tier A), 85.4% accurate against 74.1% for tier B |
+| Tiers | the evidence route on its own gives the final answer for 80.9% of vessels (tier A), 85.4% accurate against 74.1% for tier B |
 | Causal test | switching the cited cues changes 36.9% of answers, against 1.6% for other present cues |
-| Visibility | 11.6% absent citations against 40.2% for free text on the same 296 annotated vessels; blind review confirms 81% of cited cues visible (95% CI 71–89%) |
+| Visibility | 11.6% absent citations against 40.2% for free text on the same 296 annotated vessels; blind review confirms 81% of cited cues visible (95% CI 71–89%); an image-blind citer that cites the cues typical of the answered class reaches 4.7% |
 | Simulated operator correction | 82.0% → 87.2% on annotated test vessels (85.9% when only misread cues are corrected) |
 | Abstention | 90.4% accuracy at 80% coverage (AURC 0.049) |
 | Unseen capture campaigns / cameras | 77.1% / 82.4%; on unseen campaigns tier B answers (23.7%) hold 49.9% of the errors |
+| Deferral | at the same coverage, the lowest-confidence answers hold more errors than tier B (52.3% against 29.7% on the block splits): confidence is the deferral signal, and tier B marks answers whose cited evidence was overruled |
+| Suggested type in the prompt | leaves the cue readings of FIDES unchanged (image tokens precede the prompt; cue logits move by at most 0.049 SD), while a LoRA-tuned Qwen3-VL-2B names a suggested wrong class in 40.2% of answers, against 19.0% without the suggestion |
 | Contrastive cues without an LLM (SigLIP) | 84.2% accuracy, but switching its cited cues changes 14.8% of answers (FIDES 36.9%) and operator correction raises accuracy from 84.8% to 86.2% (FIDES 82.0% to 87.2%) |
 | Main remaining challenge | overlap between vessels: −13.5 points within class |
 
@@ -106,12 +109,18 @@ fides-vessel-llm/
 │   ├── splits/block/        groups.csv and clean/seed0 … seed4 (train/val/trainval/test lists)
 │   ├── splits/campaign/     leave-one-campaign-out splits
 │   ├── splits/loco/         leave-one-camera-out splits
+│   ├── splits/injection/    block splits with near-duplicate frames returned to training (and controls)
 │   ├── annotations/         hand cue-annotation batches (P / A / N per crop and cue)
 │   └── blind_check/         blind-review strata and judgements
 └── results/
     ├── block_splits/seed0 … seed4/   per-crop predictions and summaries of FIDES
     ├── campaign/, cameras/           held-out campaigns and cameras, pooled comparisons
-    ├── contrastive_cues/             the SigLIP baseline
+    ├── contrastive_cues/             the SigLIP baseline, also on unseen campaigns and cameras
+    ├── official_split/               FIDES and the SigLIP baseline on the official split
+    ├── leakage/                      leakage and shift per method; near-duplicate frames returned to training
+    ├── citations/, flags/            citers that do not look at the image; tier B against a confidence flag
+    ├── cue_residual/                 cue source against residual (LLM or SigLIP cues, full or DINOv2-only residual)
+    ├── prompt_suggestion/            a suggested type in the prompt: cue inputs, and answers of three models
     ├── paired_free_text/             free-text citations against FIDES on the same vessels
     ├── audits/                       citations by tier, correction variants, blind visibility
     ├── per_cue/, variants/           per-cue diagnostics; variants of FIDES
@@ -177,6 +186,14 @@ keep the same layout under another root. The released splits can be used directl
 | 40 | `40_variant_table.py` | Side-by-side table of FIDES variants |
 | 42 | `42_citation_correction_audit.py` | Citations by tier and against Eq. 7; operator-correction variants (misread cues only, cited cues only, edit budgets) |
 | 43 | `43_siglip_cues.py` | Cue scores from a contrastive encoder (SigLIP) for the baseline without an LLM |
+| 46, 47 | `46_selective_correction.py`, `47_citation_shares.py` | Operator correction with selective review and wrong edits; shares of cited features present, absent and not visible |
+| 48 | `48_siglip_runtime.py` | Runtime and peak memory of the SigLIP baseline |
+| 49 | `49_citation_baselines.py` | Citations against citers that do not look at the image (class prior, random) |
+| 50 | `50_flags_vs_confidence.py` | Tier B flags against a confidence flag of the same size |
+| 51, 52 | `51_split_baselines.py`, `52_leak_shift_report.py` | Baselines on every split; leakage, shift and paired comparisons per method |
+| 53 | `53_hint_invariance.py` | Whether a type suggested in the prompt reaches the inputs of the cue heads and of the residual |
+| 54 | `54_leak_injection.py` | Near-duplicate frames returned to training, with a control of the same training size |
+| 55 | `55_adoption_paired.py` | Paired adoption of a misleading verdict and accuracy, per model |
 | — | `tier_error_share.py`, `check_modes.py`, `count_untimed_blocks.py` | Share of errors in tier B; evidence-route training modes on validation; images left out of the campaign design |
 
 ## From the paper to the code
@@ -193,6 +210,10 @@ keep the same layout under another root. The released splits can be used directl
 | Sec. 5.3, Tables 10–12, Figs. 4–5 | Accuracy, cost, tiers, evidence dial, runtime | 20, 22, 23, 30, 31, `macro_f1.py` | `results/block_splits/`, `results/significance/`, `results/runtime/`, `results/macro_f1.txt` |
 | Sec. 5.4 | Causal tests, visibility, correction, citations by tier | 22, 36, 42, 44 | `results/block_splits/`, `results/paired_free_text/`, `results/audits/` |
 | Sec. 5.5, Table 15, Fig. 6, App. G | Shift, tier B flags, robustness, contrastive cues, abstention | 22, 29, 34, 38, 39, 40, 43, `tier_error_share.py` | `results/campaign/`, `results/cameras/`, `results/variants/`, `results/contrastive_cues/` |
+| Sec. 3.2, Table 2, Table E.1 | Leakage per method; near-duplicate frames returned to training | 22, 51, 52, 54 | `results/leakage/`, `results/official_split/`, `data/splits/injection/` |
+| Sec. 5.2, Table F.1 | A suggested type in the prompt: cue inputs; paired adoption by three models | 14, 53, 55 | `results/prompt_suggestion/` |
+| Sec. 5.4, Tables G.3–G.4 | Citers that do not look at the image; citation shares; selective review and wrong edits | 46, 47, 49 | `results/citations/`, `results/audits/` |
+| Sec. 5.5, Tables G.1, H.2, App. G | Cue source against residual; SigLIP baseline under shift; calibration on training annotations; tier B against confidence | 22, 29, 46, 48, 50 | `results/cue_residual/`, `results/contrastive_cues/`, `results/variants/`, `results/flags/`, `results/runtime/` |
 | Sec. 5.6, Fig. 7, Fig. D.1, App. H | Overlap and failures; per-class recall and F1; confusions; context crops | 19, 28, 32, 34, 35, 38, `macro_f1.py` | `results/figures/`, `results/variants/` |
 
 Analyses that need the SeaShips images (feature extraction, free text, figures with image panels) are reproduced by

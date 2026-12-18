@@ -1,0 +1,21 @@
+{
+ "common_crops": 296,
+ "Zero-shot free text": {
+  "citations": 1007,
+  "P": 468,
+  "A": 405,
+  "N": 134
+ },
+ "LoRA free text": {
+  "citations": 939,
+  "P": 730,
+  "A": 131,
+  "N": 78
+ },
+ "FIDES": {
+  "citations": 448,
+  "P": 372,
+  "A": 52,
+  "N": 24
+ }
+}
