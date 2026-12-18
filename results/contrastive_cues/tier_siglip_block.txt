@@ -1,0 +1,11 @@
+  D:\FIDES\outputs\seeds\seed0\siglip_cbm\evidence_per_crop.csv: split values {'test': 4600, 'train': 2342, 'val': 2279}; tier values {'A': 7395, 'B': 1826}
+  D:\FIDES\outputs\seeds\seed0\siglip_cbm\evidence_per_crop.csv: n=4600  accuracy=83.2%  tier A share=81.5%  acc A=86.3%  acc B=70.0%  errors=771 (A 515, B 256)  share of errors in tier B=33.2%
+  D:\FIDES\outputs\seeds\seed1\siglip_cbm\evidence_per_crop.csv: split values {'test': 4599, 'train': 2342, 'val': 2280}; tier values {'A': 6957, 'B': 2264}
+  D:\FIDES\outputs\seeds\seed1\siglip_cbm\evidence_per_crop.csv: n=4599  accuracy=83.8%  tier A share=76.2%  acc A=86.9%  acc B=73.6%  errors=747 (A 458, B 289)  share of errors in tier B=38.7%
+  D:\FIDES\outputs\seeds\seed2\siglip_cbm\evidence_per_crop.csv: split values {'test': 4606, 'train': 2344, 'val': 2271}; tier values {'A': 6904, 'B': 2317}
+  D:\FIDES\outputs\seeds\seed2\siglip_cbm\evidence_per_crop.csv: n=4606  accuracy=84.1%  tier A share=75.5%  acc A=87.6%  acc B=73.2%  errors=733 (A 431, B 302)  share of errors in tier B=41.2%
+  D:\FIDES\outputs\seeds\seed3\siglip_cbm\evidence_per_crop.csv: split values {'test': 4606, 'train': 2346, 'val': 2269}; tier values {'A': 6876, 'B': 2345}
+  D:\FIDES\outputs\seeds\seed3\siglip_cbm\evidence_per_crop.csv: n=4606  accuracy=85.1%  tier A share=75.0%  acc A=87.4%  acc B=78.2%  errors=686 (A 435, B 251)  share of errors in tier B=36.6%
+  D:\FIDES\outputs\seeds\seed4\siglip_cbm\evidence_per_crop.csv: split values {'test': 4603, 'train': 2346, 'val': 2272}; tier values {'A': 6994, 'B': 2227}
+  D:\FIDES\outputs\seeds\seed4\siglip_cbm\evidence_per_crop.csv: n=4603  accuracy=84.9%  tier A share=76.4%  acc A=88.1%  acc B=74.6%  errors=694 (A 418, B 276)  share of errors in tier B=39.8%
+SigLIP, block splits: n=23014  accuracy=84.2%  tier A share=76.9%  acc A=87.2%  acc B=74.1%  errors=3631 (A 2257, B 1374)  share of errors in tier B=37.8%

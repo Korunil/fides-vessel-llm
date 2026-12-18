@@ -1,0 +1,9 @@
+  D:\FIDES\outputs\loco_siglip\hold_HJ005\evidence_per_crop.csv: split values {'train': 3898, 'val': 3850, 'test': 1256}; tier values {'A': 7041, 'B': 1963}
+  D:\FIDES\outputs\loco_siglip\hold_HJ005\evidence_per_crop.csv: n=1256  accuracy=88.7%  tier A share=76.9%  acc A=91.6%  acc B=79.0%  errors=142 (A 81, B 61)  share of errors in tier B=43.0%
+  D:\FIDES\outputs\loco_siglip\hold_HQ002\evidence_per_crop.csv: split values {'train': 3675, 'val': 3589, 'test': 1054}; tier values {'A': 6481, 'B': 1837}
+  D:\FIDES\outputs\loco_siglip\hold_HQ002\evidence_per_crop.csv: n=1054  accuracy=93.1%  tier A share=80.4%  acc A=95.7%  acc B=82.1%  errors=73 (A 36, B 37)  share of errors in tier B=50.7%
+  D:\FIDES\outputs\loco_siglip\hold_HQ010_HQ011\evidence_per_crop.csv: split values {'train': 4049, 'val': 3876, 'test': 1275}; tier values {'A': 7185, 'B': 2015}
+  D:\FIDES\outputs\loco_siglip\hold_HQ010_HQ011\evidence_per_crop.csv: n=1275  accuracy=90.2%  tier A share=74.6%  acc A=91.0%  acc B=88.0%  errors=125 (A 86, B 39)  share of errors in tier B=31.2%
+  D:\FIDES\outputs\loco_siglip\hold_HQ211\evidence_per_crop.csv: split values {'test': 5287, 'val': 1989, 'train': 1897}; tier values {'A': 6360, 'B': 2813}
+  D:\FIDES\outputs\loco_siglip\hold_HQ211\evidence_per_crop.csv: n=5287  accuracy=80.2%  tier A share=66.7%  acc A=85.8%  acc B=68.9%  errors=1049 (A 501, B 548)  share of errors in tier B=52.2%
+SigLIP, unseen cameras: n=8872  accuracy=84.3%  tier A share=70.9%  acc A=88.8%  acc B=73.5%  errors=1389 (A 704, B 685)  share of errors in tier B=49.3%

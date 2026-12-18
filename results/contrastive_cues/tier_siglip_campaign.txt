@@ -1,0 +1,7 @@
+  D:\FIDES\outputs\campaign_siglip\hold_20170103-0105\evidence_per_crop.csv: split values {'val': 3707, 'train': 2466, 'test': 1754}; tier values {'A': 5869, 'B': 2058}
+  D:\FIDES\outputs\campaign_siglip\hold_20170103-0105\evidence_per_crop.csv: n=1754  accuracy=82.0%  tier A share=66.9%  acc A=87.5%  acc B=71.0%  errors=315 (A 147, B 168)  share of errors in tier B=53.3%
+  D:\FIDES\outputs\campaign_siglip\hold_20170818-0822\evidence_per_crop.csv: split values {'test': 5279, 'train': 1690, 'val': 958}; tier values {'A': 5661, 'B': 2266}
+  D:\FIDES\outputs\campaign_siglip\hold_20170818-0822\evidence_per_crop.csv: n=5279  accuracy=73.8%  tier A share=70.7%  acc A=77.7%  acc B=64.4%  errors=1382 (A 831, B 551)  share of errors in tier B=39.9%
+  D:\FIDES\outputs\campaign_siglip\hold_20171012-1012\evidence_per_crop.csv: split values {'train': 4805, 'val': 2285, 'test': 837}; tier values {'A': 6120, 'B': 1807}
+  D:\FIDES\outputs\campaign_siglip\hold_20171012-1012\evidence_per_crop.csv: n=837  accuracy=92.2%  tier A share=83.6%  acc A=95.1%  acc B=77.4%  errors=65 (A 34, B 31)  share of errors in tier B=47.7%
+SigLIP, unseen campaigns: n=7870  accuracy=77.6%  tier A share=71.2%  acc A=81.9%  acc B=66.9%  errors=1762 (A 1012, B 750)  share of errors in tier B=42.6%
